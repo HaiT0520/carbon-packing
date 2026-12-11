@@ -12,6 +12,8 @@
 
 当前原目录的 `.git/info/attributes` 设有 `PhysBrain/** -filter -diff -merge`，覆盖本地仍保留的上游 LFS 属性文件，保证暂存的是实际文件。克隆后的仓库不包含那两个上游属性文件，因此不需要此覆盖；若重新下载上游目录，先运行提交检查，防止只提交 LFS 指针。
 
+首次暂存时自动生成的纯 LFS 上传钩子已备份为 `.git/hooks/pre-push.lfs-unused.bak`；正式历史没有 LFS 指针，不需要该钩子访问 LFS 锁接口。
+
 ## 常用流程
 
 ```powershell
@@ -25,3 +27,12 @@ git push
 ```
 
 示例提交命令按实际变更改写。未取得实验结果时不要使用表示已通过的提交信息。
+
+当前 Windows 网络若需要系统代理，可读取其当前地址，仅对本次推送覆盖，不写入全局 Git 配置。以下适用于系统代理启用且地址为单一 `host:port` 的情况：
+
+```powershell
+$taskProxy = (Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings').ProxyServer
+git -c "http.proxy=http://$taskProxy" -c http.sslBackend=openssl -c http.lowSpeedLimit=1024 -c http.lowSpeedTime=45 push
+```
+
+推送遇到超时先核对远程提交，避免把本地打包完成误认为上传成功。网络不稳定时保留本地提交，换网后续传；不关闭证书校验。

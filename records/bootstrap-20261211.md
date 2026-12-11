@@ -25,4 +25,8 @@
 
 ## 远程同步
 
-用户确认仓库名暂用 `carbon-packing`，先私有整理。首版归档时 GitHub 插件在启动工具列表阶段超时，内置浏览器到达登录页后读取超时；命令行访问 GitHub API 成功，但本机尚无可用的已登录 GitHub 账号。远程创建与推送结果待后续补录。
+已创建 [HaiT0520/carbon-packing](https://github.com/HaiT0520/carbon-packing)，保持私有，默认分支为 `main`。
+
+首次归档时连接入口超时，随后完成 Git Credential Manager 登录。整包传输多次断连，改用临时分支分块传输；换网后传完所有资料，再用 GitHub API 写入原有正式提交。两次提交的哈希均保持不变，没有把分块过程混入正式开发历史。
+
+首轮同步核对：远程 `main` 为 `97acba03e9e9b3c6fbc05b7360aa091c716e2f2c`，74 个文件的路径、模式和 Git blob SHA 与本地完全一致。本条同步记录作为后续文档提交追加。
