@@ -1,0 +1,549 @@
+{
+  "snapshot_time": "2026-12-11T19:15:26+08:00",
+  "note": "首次归档文件快照；included 是本轮选中文件。生成清单本身不计算自己的哈希，后续修改以 Git 历史为准。",
+  "entries": [
+    {
+      "path": ".gitattributes",
+      "bytes": 258,
+      "action": "included",
+      "sha256": "fe5fe8b4b3a6ff6c87f5ab57043bb98de980c3ec085ef376499ee7ba9d19be90"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1458,
+      "action": "included",
+      "sha256": "c275ee259b86fed9b2b5e52a87aa139d0736f40011cc56d678124d84a4f29080"
+    },
+    {
+      "path": "docs/assets.md",
+      "bytes": 2669,
+      "action": "included",
+      "sha256": "61977f24893dc4bb614e524d96f870b5cf95a912237de93915069192d5525d64"
+    },
+    {
+      "path": "docs/idea.md",
+      "bytes": 2758,
+      "action": "included",
+      "sha256": "5afbdaa9d1257c661deaefe4a229013d671ac650a7992212e9a4b0a4323653ef"
+    },
+    {
+      "path": "docs/maintenance.md",
+      "bytes": 2082,
+      "action": "included",
+      "sha256": "1f1b7b9b71035f1b36e3d796ce59fabfe4ef42f6e79759db656443a1d8c4d07f"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "bytes": 1044,
+      "action": "included",
+      "sha256": "3a5491264c0a18d3078b999772b721bf74442bc3bcc8103fa38275182682b708"
+    },
+    {
+      "path": "docs/setup.md",
+      "bytes": 2242,
+      "action": "included",
+      "sha256": "a50140751d9f2b13ccf539dba44d3c4f9863bd2ad94882ebcd8060ae86ebe898"
+    },
+    {
+      "path": "output/pdf/Prime-Lite机器人组装图解.pdf",
+      "bytes": 22252115,
+      "action": "included",
+      "sha256": "34210a9271e0da520e8fcd6af0241df564e8d107007f1603d9e651b10fab2823"
+    },
+    {
+      "path": "PhysBrain/demo/.gitattributes",
+      "bytes": 1834,
+      "action": "local_only",
+      "reason": "缓存或上游LFS规则"
+    },
+    {
+      "path": "PhysBrain/demo/app.py",
+      "bytes": 13172,
+      "action": "included",
+      "sha256": "969856af095045244351854237a5426b1fbb853773ac46bcf9cedff2ae8dc38a"
+    },
+    {
+      "path": "PhysBrain/demo/examples/bathroom_shelf.png",
+      "bytes": 325196,
+      "action": "included",
+      "sha256": "f58507634746672b23a61e70e39a8d12f5f30c4f5b461fda06de4e8c39051b39"
+    },
+    {
+      "path": "PhysBrain/demo/examples/kitchen_counter.png",
+      "bytes": 370627,
+      "action": "included",
+      "sha256": "34c7753544ad58df1d7472c1e4cc6d13e3c09c87f06f2981b84ce5fe43b5996f"
+    },
+    {
+      "path": "PhysBrain/demo/examples/robot_table.png",
+      "bytes": 404272,
+      "action": "included",
+      "sha256": "b9a39283f37a7e6594b5390c4533bb7651d47dd48c52c3c9968ad42e8f66ef4f"
+    },
+    {
+      "path": "PhysBrain/demo/examples/shelf_mugs.png",
+      "bytes": 507963,
+      "action": "included",
+      "sha256": "93cba22162b77b3f7532b979e377107dde90afd5572ae52ea2fa6efc1e36e474"
+    },
+    {
+      "path": "PhysBrain/demo/examples/so101_pickplace.png",
+      "bytes": 108699,
+      "action": "included",
+      "sha256": "07755215c58204de7d37297460c6150a06330dca9730f015f7d8a09a3e52f552"
+    },
+    {
+      "path": "PhysBrain/demo/README.md",
+      "bytes": 1419,
+      "action": "included",
+      "sha256": "fb366eda80683de283140b2d5d66ff052cd8a5fe459c43f23300cee6279fc9fb"
+    },
+    {
+      "path": "PhysBrain/demo/requirements.txt",
+      "bytes": 57,
+      "action": "included",
+      "sha256": "a1acee846736005f449161c23f77956e208e84acb981f0f21454c05d49ea1d4b"
+    },
+    {
+      "path": "PhysBrain/model/.gitattributes",
+      "bytes": 2038,
+      "action": "local_only",
+      "reason": "缓存或上游LFS规则"
+    },
+    {
+      "path": "PhysBrain/model/assets/.DS_Store",
+      "bytes": 6148,
+      "action": "local_only",
+      "reason": "缓存或上游LFS规则"
+    },
+    {
+      "path": "PhysBrain/model/assets/case-action-trajectory.png",
+      "bytes": 1324382,
+      "action": "included",
+      "sha256": "3418ab85093a4d9e5a525c1f3ec582c9d7885a9bec0c43080e490135d1314afc"
+    },
+    {
+      "path": "PhysBrain/model/assets/case-future-prediction-v2.png",
+      "bytes": 898014,
+      "action": "included",
+      "sha256": "d440cad1fa2bd32f1a9508056f40f18dbaa091153b1de38d6b81019e322e6a76"
+    },
+    {
+      "path": "PhysBrain/model/assets/case-future-prediction.png",
+      "bytes": 804133,
+      "action": "included",
+      "sha256": "8b59dfb17f25432eb3a177baf742faa9fdb2981c6077158e33440d85362287f7"
+    },
+    {
+      "path": "PhysBrain/model/assets/embodied_benchmarks.png",
+      "bytes": 1363281,
+      "action": "included",
+      "sha256": "05a830e46784a45394120a20e0d6749e4295c7969dee3f6e262a1751e85f25df"
+    },
+    {
+      "path": "PhysBrain/model/assets/evaluation-cases-v6.png",
+      "bytes": 2324429,
+      "action": "included",
+      "sha256": "225d603055a4ce005912fc07c367d1e334efbf7135446d99b0d837ba174b7831"
+    },
+    {
+      "path": "PhysBrain/model/assets/leaderboard.svg",
+      "bytes": 5982,
+      "action": "included",
+      "sha256": "be44e96f9216f1065a215b71de63631d41ae89ba7f1e5ebd5d9641de42cacedd"
+    },
+    {
+      "path": "PhysBrain/model/assets/logo.png",
+      "bytes": 518961,
+      "action": "included",
+      "sha256": "0ac8a5625f533f237f65e9cd9d2843cf7b3dd345246cbff9fb9729b33328e00f"
+    },
+    {
+      "path": "PhysBrain/model/assets/model-architecture-v2.png",
+      "bytes": 368029,
+      "action": "included",
+      "sha256": "fdc4a123e4841570112ea8bce45a2daacc59b868dbf049bb81af1909b6c9769a"
+    },
+    {
+      "path": "PhysBrain/model/chat_template.jinja",
+      "bytes": 5292,
+      "action": "included",
+      "sha256": "3636d0f0bd6bef02654cdffdc447b79cb2cef8ab02cc75267345946291a489e4"
+    },
+    {
+      "path": "PhysBrain/model/config.json",
+      "bytes": 1578,
+      "action": "included",
+      "sha256": "417d3984469fc29d37d244b03f929ba6da70dfc65019cbeae8162ba6665b23d5"
+    },
+    {
+      "path": "PhysBrain/model/model.safetensors.index.json",
+      "bytes": 67758,
+      "action": "included",
+      "sha256": "2032a853387941a5d7e7c31bebc27555ff60d7c4480f0e1f5b3857576d9ba768"
+    },
+    {
+      "path": "PhysBrain/model/preprocessor_config.json",
+      "bytes": 390,
+      "action": "included",
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    {
+      "path": "PhysBrain/model/processor_config.json",
+      "bytes": 1191,
+      "action": "included",
+      "sha256": "d89ef49ce9cd37fbf510158e13c1ef063d9286411c1ec9049932dbe0487143b1"
+    },
+    {
+      "path": "PhysBrain/model/README.md",
+      "bytes": 10731,
+      "action": "included",
+      "sha256": "f7a681e7126387eb4f71a686e33889166da7f0f44d5066c22d880dde022fbc23"
+    },
+    {
+      "path": "PhysBrain/model/tokenizer.json",
+      "bytes": 14639187,
+      "action": "included",
+      "sha256": "3e9461fb3fbcf6f9e93eabcc5621217c7cc1a628cdd8d1717b5ba80702e9ba9c"
+    },
+    {
+      "path": "PhysBrain/model/tokenizer_config.json",
+      "bytes": 360887,
+      "action": "included",
+      "sha256": "73af5d680a26d7a3525e612baf89caa7e1f5b7c93dd8295376e707bec5c1ae00"
+    },
+    {
+      "path": "PhysBrain/models-metadata.json",
+      "bytes": 8791,
+      "action": "included",
+      "sha256": "15df41406029f6f40a154ca765a68daae1a647e5cd653d2dd38ee12518a6ec63"
+    },
+    {
+      "path": "PhysBrain/spaces-metadata.json",
+      "bytes": 2328,
+      "action": "included",
+      "sha256": "a46c6bab5e9672672475be1552a2ed169f9ee3c9b65266a43a527cc5b10beed0"
+    },
+    {
+      "path": "PhysBrain/windows_probe.py",
+      "bytes": 4155,
+      "action": "included",
+      "sha256": "e7e1e0c2a9e85a6a049280b4c766bf89d7d44549db4c8c61907292efbdfffc22"
+    },
+    {
+      "path": "PhysBrain/本地检查.py",
+      "bytes": 713,
+      "action": "included",
+      "sha256": "33f263d4f1b6f03375a602d455d4730fb745f803468e7a7dc4a38e6c28c8d174"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3149,
+      "action": "included",
+      "sha256": "014305728930ba27567d0b4ea44a7b0bef1b7d7cdf532f91904fb964ce55bc1c"
+    },
+    {
+      "path": "records/inventory-template.md",
+      "bytes": 975,
+      "action": "included",
+      "sha256": "a376323849401949bc84a4f6f6480c7c8f5c407649da16d761d3e95406b5d93f"
+    },
+    {
+      "path": "records/run-template.md",
+      "bytes": 1282,
+      "action": "included",
+      "sha256": "bfa55ef6d31282ab21fd6892d71144511a2191c17a12834887851ad702d5268c"
+    },
+    {
+      "path": "records/timeline.md",
+      "bytes": 1048,
+      "action": "included",
+      "sha256": "89f65424af25ce1a34221afefe0b65314f70c01959e59fa75a1e24800849713f"
+    },
+    {
+      "path": "scripts/check_repository.py",
+      "bytes": 3296,
+      "action": "included",
+      "sha256": "ab82fa0cc475a51da3c63eea16bd75c13c2bea4200f72973b4b29101e730b3e2"
+    },
+    {
+      "path": "tmp/",
+      "action": "local_only",
+      "reason": "临时产物"
+    },
+    {
+      "path": "whale-linux-port/",
+      "action": "local_only",
+      "reason": "与装箱项目无关的代理软件分析"
+    },
+    {
+      "path": "会前资料导航.html",
+      "bytes": 7855,
+      "action": "included",
+      "sha256": "b54216a90637dac368b2feebe7d54ec492a0b52396f718a8611210eb8c078d60"
+    },
+    {
+      "path": "工具解压/",
+      "action": "local_only",
+      "reason": "第三方工具安装与运行文件"
+    },
+    {
+      "path": "整理记录/1.lite电机标号教程.jpg",
+      "bytes": 130168,
+      "action": "included",
+      "sha256": "4e3827eaf87f5fba616e6bb0cb59ad5e478be7ab1224b2dd732c6aee61ca2248"
+    },
+    {
+      "path": "整理记录/26120713592005113.jpg",
+      "bytes": 130694,
+      "action": "included",
+      "sha256": "21c63ff40ea3a8c84a17f1a32de64eea9824bab6a971d7c47532be3ab7e710ea"
+    },
+    {
+      "path": "整理记录/Carbon Large Model群聊原始记录.json",
+      "bytes": 179574,
+      "action": "local_only",
+      "reason": "聊天内容与身份信息"
+    },
+    {
+      "path": "整理记录/Carbon Large Model群聊记录.txt",
+      "bytes": 19444,
+      "action": "local_only",
+      "reason": "聊天内容与身份信息"
+    },
+    {
+      "path": "整理记录/mcp教程.txt",
+      "bytes": 54762,
+      "action": "included",
+      "sha256": "381a5a945d5c87bb6a3bb42f68400b5af307539120b184e64c644243a477e040"
+    },
+    {
+      "path": "整理记录/PhysBrain-Windows-连通检查.txt",
+      "bytes": 910,
+      "action": "local_only",
+      "reason": "重复转录/旧清单或未纳入本轮的调试产物"
+    },
+    {
+      "path": "整理记录/Prime Lite拼装教程全程.jpg",
+      "bytes": 114822,
+      "action": "included",
+      "sha256": "142203929d5785856c37f10d5a84f56198182193bce96fb4b8a005bf56d1b787"
+    },
+    {
+      "path": "整理记录/报名手册-1.png",
+      "bytes": 104108,
+      "action": "included",
+      "sha256": "4ac7aa1bdd9199f7b62dc6479bfdd25fd6a1770f1cb95b97d7bd0a644a3445ea"
+    },
+    {
+      "path": "整理记录/报名手册-2.png",
+      "bytes": 106193,
+      "action": "included",
+      "sha256": "5f413f2494b1a742aa5ca63560249d42278abfb76a5f69eb0d8dd62a65c78ab2"
+    },
+    {
+      "path": "整理记录/报名手册-3.png",
+      "bytes": 84892,
+      "action": "included",
+      "sha256": "7426e6ef179c2d602a7da52a6ce074d8be3906a27d7a28f53debc3ec5da324b4"
+    },
+    {
+      "path": "整理记录/报名手册-4.png",
+      "bytes": 59504,
+      "action": "included",
+      "sha256": "732f4ff74ccef899f1263c4ed2905695d3c378f2474f090492476782787b161b"
+    },
+    {
+      "path": "整理记录/提交要求.png",
+      "bytes": 89572,
+      "action": "included",
+      "sha256": "55009afd63628b16d4e1675219f157409a01c7e3f6979dc52262db35b632cdf9"
+    },
+    {
+      "path": "整理记录/整理.py",
+      "bytes": 6412,
+      "action": "included",
+      "sha256": "4f77cc4979c5584a2643de0584d66613c02c68652661c6a9c622d587dde0f24b"
+    },
+    {
+      "path": "整理记录/文件清单.json",
+      "bytes": 1985,
+      "action": "local_only",
+      "reason": "重复转录/旧清单或未纳入本轮的调试产物"
+    },
+    {
+      "path": "整理记录/深度机智_Prime Lite小卓机器人接线教程 vf.jpg",
+      "bytes": 110967,
+      "action": "included",
+      "sha256": "9e6c286e7e71f682a9b95c383ced84491862424cc2b35f4e0cd196e2685192d6"
+    },
+    {
+      "path": "整理记录/深度机智_Prime Lite小卓机器人接线教程 vf.txt",
+      "bytes": 4721,
+      "action": "included",
+      "sha256": "c073dd4564686cc2552044fba628f742364af2bb353ad8a627f77fd371afe599"
+    },
+    {
+      "path": "整理记录/深度机智_Prime Lite小卓硬件安装手册(1).jpg",
+      "bytes": 106437,
+      "action": "included",
+      "sha256": "521131f073cc7901c15ed175430d09f973318d36b77279c2740a386f67c1a32b"
+    },
+    {
+      "path": "整理记录/深度机智_Prime Lite小卓硬件安装手册(1).txt",
+      "bytes": 4442,
+      "action": "included",
+      "sha256": "eaddf24945d08bc19188ffe2a46e9b0bedc31a0a9043e1192bee3c2288c260cd"
+    },
+    {
+      "path": "整理记录/深度机智_小卓Prime Lite具身智能教育机器人操作教程vf.jpg",
+      "bytes": 255408,
+      "action": "included",
+      "sha256": "dd213720f145a499a8383bc2cb3119701227a4026b5f99f8d4e4a73b692afdfa"
+    },
+    {
+      "path": "整理记录/深度机智_小卓Prime Lite具身智能教育机器人操作教程vf.txt",
+      "bytes": 28370,
+      "action": "included",
+      "sha256": "ba494f97e168eadfc5564f050fd0ef1c850c358ca5775f6898c0fa6a825e6680"
+    },
+    {
+      "path": "整理记录/深度机智_电机标号教程.jpg",
+      "bytes": 29154,
+      "action": "included",
+      "sha256": "2a5910fcfc1ecbd51aa97697f147d555ea6126a3e98ac429082646a4d42c0d7e"
+    },
+    {
+      "path": "整理记录/深度机智_电机标号教程.txt",
+      "bytes": 1543,
+      "action": "included",
+      "sha256": "9d641177f5d51bf5dc62a2817c88a647915767e1b62b89e504c8bd9f9ac08823"
+    },
+    {
+      "path": "整理记录/群聊原始记录.json",
+      "bytes": 53376,
+      "action": "local_only",
+      "reason": "聊天内容与身份信息"
+    },
+    {
+      "path": "整理记录/群聊可读记录.txt",
+      "bytes": 10245,
+      "action": "local_only",
+      "reason": "聊天内容与身份信息"
+    },
+    {
+      "path": "整理记录/黑客松学生参赛手册 (1).jpg",
+      "bytes": 157177,
+      "action": "local_only",
+      "reason": "重复转录/旧清单或未纳入本轮的调试产物"
+    },
+    {
+      "path": "整理记录/黑客松学生参赛手册 (1).txt",
+      "bytes": 19729,
+      "action": "local_only",
+      "reason": "重复转录/旧清单或未纳入本轮的调试产物"
+    },
+    {
+      "path": "赛前分发文件/0659c423db91bbe0e150db28f67bf050_7036655905398633042_m.zip",
+      "bytes": 21391561,
+      "action": "local_only",
+      "reason": "工具分发压缩包"
+    },
+    {
+      "path": "赛前分发文件/26120713592005113.mp4",
+      "bytes": 14620896,
+      "action": "local_only",
+      "reason": "视频大文件"
+    },
+    {
+      "path": "赛前分发文件/LITE-0002_ASM-头.STEP",
+      "bytes": 307985,
+      "action": "included",
+      "sha256": "b3ad77f9b16ef2cac8a01c99e508cb240422c688a05ad67e6a9440d38ce0ef8b"
+    },
+    {
+      "path": "赛前分发文件/lite-000_asm.stp",
+      "bytes": 40326533,
+      "action": "included",
+      "sha256": "c73bfbd9434aefcc1884e944260299d37f90efdf3236d138ee7adbc1c1e78ce3"
+    },
+    {
+      "path": "赛前分发文件/lite教学视频/1.lite电机标号教程.mp4",
+      "bytes": 103254886,
+      "action": "local_only",
+      "reason": "视频大文件"
+    },
+    {
+      "path": "赛前分发文件/lite教学视频/Prime Lite拼装教程全程.mov",
+      "bytes": 12788840321,
+      "action": "local_only",
+      "reason": "视频大文件"
+    },
+    {
+      "path": "赛前分发文件/prime-lite-mcp-guide.en.pdf",
+      "bytes": 729066,
+      "action": "included",
+      "sha256": "bc780bafbe0524ed11d080e341a943c8b985d6f3f13127dcecc42457d7426b24"
+    },
+    {
+      "path": "赛前分发文件/prime-lite-mcp-guide.zh.pdf",
+      "bytes": 2198065,
+      "action": "included",
+      "sha256": "7367af8cbe57c3b76ca76f020b3cde9daf38f1248dc46207493134cf18bcecd5"
+    },
+    {
+      "path": "赛前分发文件/少年有AI，机智不凡 ｜ 首届物理智能黑客松，报名开启！.pdf",
+      "bytes": 291217,
+      "action": "included",
+      "sha256": "7f1d1c5357ad97454462b6134ac23b6b27a9159b68ce65c9a1fd0af9b77ba19a"
+    },
+    {
+      "path": "赛前分发文件/深度机智_Prime Lite小卓机器人接线教程 vf.pdf",
+      "bytes": 32592523,
+      "action": "included",
+      "sha256": "09654aee97d2e6d7f921cfca3dea8e04fc2fa596186377991a953f8316f16cf8"
+    },
+    {
+      "path": "赛前分发文件/深度机智_Prime Lite小卓硬件安装手册(1).pdf",
+      "bytes": 7269712,
+      "action": "included",
+      "sha256": "8ab5afb5a1e03e675608be2cc7324c5edd09f9511c911d5c85524e5bf5220d55"
+    },
+    {
+      "path": "赛前分发文件/深度机智_小卓Prime Lite具身智能教育机器人操作教程vf.pdf",
+      "bytes": 2849268,
+      "action": "included",
+      "sha256": "4a141d1080877d7336a5de6669a4796beea8ce28a843b7b452d7fe765fb96833"
+    },
+    {
+      "path": "赛前分发文件/深度机智_电机标号教程.pdf",
+      "bytes": 1174693,
+      "action": "included",
+      "sha256": "2a92836c0dc3ad31ecd589bb105b44cd82681b4b1fa7946db1565daa5b450c6d"
+    },
+    {
+      "path": "赛前分发文件/黑客松学生参赛手册 (1).pdf",
+      "bytes": 1224231,
+      "action": "included",
+      "sha256": "a5c5910c654f88944b366e5ae0cd13a152bf51949d561b7d057379e8c4a6f8b4"
+    },
+    {
+      "path": "赛时文件/PhysBrain1.5_选手使用说明.pdf",
+      "bytes": 610538,
+      "action": "included",
+      "sha256": "89390b84a9e69f8d171f54f55f92e478071e890d7171361222409c1a46b4c150"
+    },
+    {
+      "path": "赛时文件/接入卡_08_CarbonLargeModel.pdf",
+      "bytes": 154112,
+      "action": "local_only",
+      "reason": "队伍接入凭据"
+    },
+    {
+      "path": "连接PrimeLite.ps1",
+      "bytes": 1516,
+      "action": "included",
+      "sha256": "3af6cd0a28b62d3cf8fce9987f567be186b9ea2e468ea1f3197db9b6a9cf0490"
+    }
+  ]
+}

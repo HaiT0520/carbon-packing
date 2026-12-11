@@ -1,0 +1,97 @@
+{
+  "_id": "6aa0c68bbd127db8a44c86b2",
+  "id": "DeepCybo/physbrain1-5-8b-demo",
+  "sdk": "gradio",
+  "likes": 12,
+  "tags": [
+    "gradio",
+    "mcp-server",
+    "region:us"
+  ],
+  "private": false,
+  "author": "DeepCybo",
+  "sha": "1b3bf31b579eb99da3967c8e75cbb3ac4cedc3fc",
+  "lastModified": "2026-09-09T02:48:28.000Z",
+  "cardData": {
+    "title": "PhysBrain 1.5-8B",
+    "emoji": "🦾",
+    "colorFrom": "indigo",
+    "colorTo": "blue",
+    "sdk": "gradio",
+    "sdk_version": "6.26.0",
+    "app_file": "app.py",
+    "short_description": "Embodied spatial reasoning, pointing and arm traces",
+    "python_version": "3.12",
+    "startup_duration_timeout": "1h"
+  },
+  "subdomain": "deepcybo-physbrain1-5-8b-demo",
+  "gated": false,
+  "disabled": false,
+  "host": "https://deepcybo-physbrain1-5-8b-demo.hf.space",
+  "models": [
+    "DeepCybo/PhysBrain1.5-8B"
+  ],
+  "datasets": [
+    "BAAI/RefSpatial-Bench",
+    "lerobot/svla_so101_pickplace"
+  ],
+  "region": "us",
+  "visibility": "public",
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "app.py"
+    },
+    {
+      "rfilename": "examples/bathroom_shelf.png"
+    },
+    {
+      "rfilename": "examples/kitchen_counter.png"
+    },
+    {
+      "rfilename": "examples/robot_table.png"
+    },
+    {
+      "rfilename": "examples/shelf_mugs.png"
+    },
+    {
+      "rfilename": "examples/so101_pickplace.png"
+    },
+    {
+      "rfilename": "requirements.txt"
+    }
+  ],
+  "createdAt": "2026-09-09T02:38:03.000Z",
+  "usedStorage": 1716757,
+  "runtime": {
+    "stage": "RUNNING",
+    "hardware": {
+      "current": "zero-a10g",
+      "requested": "zero-a10g"
+    },
+    "gcTimeout": 172800,
+    "replicas": {
+      "current": 1,
+      "requested": 1
+    },
+    "devMode": false,
+    "domains": [
+      {
+        "domain": "hugging-apps-physbrain1-5-8b-demo.hf.space",
+        "stage": "READY"
+      },
+      {
+        "domain": "deepcybo-physbrain1-5-8b-demo.hf.space",
+        "stage": "READY"
+      }
+    ],
+    "sha": "1b3bf31b579eb99da3967c8e75cbb3ac4cedc3fc",
+    "pySpacesVersion": "0.51.3"
+  },
+  "agentInstructions": "https://huggingface.co/spaces/DeepCybo/physbrain1-5-8b-demo/agents.md"
+}
