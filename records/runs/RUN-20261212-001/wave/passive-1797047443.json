@@ -1,0 +1,18 @@
+{
+  "left_shoulder_pitch": -0.0015442298981440672,
+  "left_shoulder_roll": -1.515764371008398,
+  "left_shoulder_yaw": 0.0017418335155108267,
+  "left_elbow_pitch": -0.0015323348792843916,
+  "left_wrist_yaw": 0.04359697386834993,
+  "left_wrist_roll": -0.002241381820223043,
+  "left_wrist_pitch": -0.03783778934302173,
+  "right_shoulder_pitch": -0.008505799119410545,
+  "right_shoulder_roll": 1.512081871008398,
+  "right_shoulder_yaw": -0.02901327591456626,
+  "right_elbow_pitch": -0.0013478306959733288,
+  "right_wrist_yaw": -0.10218447234112604,
+  "right_wrist_roll": 0.00104947207550099,
+  "right_wrist_pitch": 0.1358573158475629,
+  "left_gripper": 0.00494370489703572,
+  "right_gripper": 0.0076155855994381886
+}
