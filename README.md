@@ -62,4 +62,8 @@ python scripts/check_repository.py
 
 ## 资料与许可
 
-赛事分发的 PDF、CAD、教程截图与 PhysBrain 上游文件保留各自来源和权利归属，不因入库而获得新的开源许可。项目原创代码的公开许可待团队确认。详见[维护约定](docs/maintenance.md)。原始聊天、接入卡、凭据、模型权重、视频和无关工具目录留在本地。
+本项目由 Carbon Large Model 团队编写的原创代码采用 [MIT 许可证](LICENSE) 开源。
+
+赛事分发的 PDF、CAD、教程截图、PhysBrain 上游文件及其他第三方代码和素材不在上述授权范围内，仍按各自的许可或使用条款处理。详见[维护约定](docs/maintenance.md)。
+
+原始聊天、接入卡、凭据、模型权重、视频和无关工具目录留在本地。
