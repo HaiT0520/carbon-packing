@@ -1,0 +1,11 @@
+{
+  "execution_allowed": false,
+  "proximal_m": 0.12879549944990631,
+  "distal_m": 0.2551538237649671,
+  "interpolation_error_m": 0.0001721024994180587,
+  "forward_upper_m": 0.3841214257142915,
+  "step_deg": 2.0,
+  "nominal_target_forward_m": 0.40784168522949266,
+  "nominal_excess_m": 0.02372025951520118,
+  "scope": "URDF left tip frame +Z vertically down, no collision or height constraints. Camera offset uncalibrated. Visible surface median is not a measured grasp centre."
+}

@@ -1,0 +1,18 @@
+{
+  "frame": "head RGB, projected horizontally onto table",
+  "execution_allowed": false,
+  "table_drop_m": 0.6079481763610086,
+  "edge_angle_deg": 0.3155618617823635,
+  "slope": 0.005507649170854644,
+  "far_m": 0.7246404735958151,
+  "near_inferred_m": 0.13463152507485632,
+  "strips": 25,
+  "far_fit_rms_mm": 1.1911574589370164,
+  "near_outside_view": true,
+  "yellow_visible_surface": {
+    "left_m": 0.013364962726813742,
+    "forward_m": 0.3346328172184028,
+    "above_table_m": 0.08113754572748115,
+    "rgb_clipped": false
+  }
+}

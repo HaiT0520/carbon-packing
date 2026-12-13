@@ -1,0 +1,66 @@
+{
+  "source_log": "output/prime-lite/gripper-speed12.5-retest-20261212/20261212-165953.jsonl",
+  "completed": true,
+  "cycles_completed_by_side": {
+    "right": true,
+    "left": true
+  },
+  "all_goals_done": false,
+  "segments": [
+    {
+      "side": "left",
+      "target_gap_mm": 5.0,
+      "phase": "aborted",
+      "reason": "endpoint 3.4 mm != target 2.5 mm",
+      "within_user_endpoint_accuracy": true,
+      "measured_gap_mm": 6.766053429586958,
+      "duration_s": 1.671
+    },
+    {
+      "side": "left",
+      "target_gap_mm": 94.0,
+      "phase": "aborted",
+      "reason": "endpoint 46.1 mm != target 47.0 mm",
+      "within_user_endpoint_accuracy": true,
+      "measured_gap_mm": 92.45896508959964,
+      "duration_s": 3.91
+    },
+    {
+      "side": "left",
+      "target_gap_mm": 5.0,
+      "phase": "aborted",
+      "reason": "endpoint 3.5 mm != target 2.5 mm",
+      "within_user_endpoint_accuracy": true,
+      "measured_gap_mm": 6.859939462374934,
+      "duration_s": 3.911
+    },
+    {
+      "side": "right",
+      "target_gap_mm": 5.0,
+      "phase": "done",
+      "reason": null,
+      "within_user_endpoint_accuracy": false,
+      "measured_gap_mm": 5.445389901702591,
+      "duration_s": 0.62
+    },
+    {
+      "side": "right",
+      "target_gap_mm": 94.0,
+      "phase": "aborted",
+      "reason": "endpoint 46.1 mm != target 47.0 mm",
+      "within_user_endpoint_accuracy": true,
+      "measured_gap_mm": 92.64047808632293,
+      "duration_s": 3.911
+    },
+    {
+      "side": "right",
+      "target_gap_mm": 5.0,
+      "phase": "aborted",
+      "reason": "endpoint 3.7 mm != target 2.5 mm",
+      "within_user_endpoint_accuracy": true,
+      "measured_gap_mm": 7.122820354181108,
+      "duration_s": 3.916
+    }
+  ],
+  "duration_s": 17.988
+}

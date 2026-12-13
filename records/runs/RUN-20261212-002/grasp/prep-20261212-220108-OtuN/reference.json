@@ -1,0 +1,124 @@
+{
+  "execution_allowed": false,
+  "frames": 11,
+  "median": {
+    "grid_center_px": [
+      306.1441302572958,
+      302.8004274665376
+    ],
+    "grid_rms_px": 0.2641094728539989,
+    "optical_depth_mm": 126.6687102893794
+  },
+  "measurements": [
+    {
+      "grid_center_px": [
+        318.2870933157934,
+        283.5519344796272
+      ],
+      "grid_rms_px": 0.31306195050440117,
+      "optical_depth_mm": 146.65839961329908,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        306.1441302572958,
+        297.63370739618034
+      ],
+      "grid_rms_px": 0.5321552123299644,
+      "optical_depth_mm": 146.29812417880984,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        304.49745759690717,
+        301.58779694498395
+      ],
+      "grid_rms_px": 0.20748167280387317,
+      "optical_depth_mm": 144.2854766715743,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        303.84152213105403,
+        302.8004274665376
+      ],
+      "grid_rms_px": 0.15588320340208744,
+      "optical_depth_mm": 135.9292497126219,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        305.8176409497153,
+        305.02760176828997
+      ],
+      "grid_rms_px": 0.16462948519141932,
+      "optical_depth_mm": 131.2983073501534,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        300.330566691246,
+        302.97822728771655
+      ],
+      "grid_rms_px": 0.2641094728539989,
+      "optical_depth_mm": 126.6687102893794,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        299.8376270399538,
+        291.0658881408995
+      ],
+      "grid_rms_px": 0.29666472563875723,
+      "optical_depth_mm": 122.52025612449654,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        308.1206120751728,
+        299.62143677351247
+      ],
+      "grid_rms_px": 0.4699851327099834,
+      "optical_depth_mm": 122.80736750181856,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        316.4398454522377,
+        313.5709281457458
+      ],
+      "grid_rms_px": 0.29504160940172686,
+      "optical_depth_mm": 123.89520245484582,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        323.7202459243954,
+        325.6477215104873
+      ],
+      "grid_rms_px": 0.20228460638540838,
+      "optical_depth_mm": 125.14661832218273,
+      "gap_mm": null,
+      "execution_allowed": false
+    },
+    {
+      "grid_center_px": [
+        325.72471935923795,
+        327.52869472556256
+      ],
+      "grid_rms_px": 0.20332367983342783,
+      "optical_depth_mm": 124.00017647561201,
+      "gap_mm": null,
+      "execution_allowed": false
+    }
+  ]
+}

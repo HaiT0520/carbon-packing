@@ -1,0 +1,45 @@
+{
+  "execution_allowed": false,
+  "model_only": true,
+  "checks": [
+    {
+      "power": 5.0,
+      "first_overlap_net_gap_mm": {
+        "left_gripper": 77.5,
+        "left_gripper_passive_joint": 74.5
+      }
+    },
+    {
+      "power": 4.0,
+      "first_overlap_net_gap_mm": {
+        "left_gripper": 78.5,
+        "left_gripper_passive_joint": 75.0
+      }
+    },
+    {
+      "power": 3.0,
+      "first_overlap_net_gap_mm": {
+        "left_gripper": 79.5,
+        "left_gripper_passive_joint": 76.0
+      }
+    }
+  ],
+  "lift": [
+    {
+      "lift_mm": 5,
+      "gripper_to_neighbors": [],
+      "model_body_to_visible_neighbors": false
+    },
+    {
+      "lift_mm": 10,
+      "gripper_to_neighbors": [],
+      "model_body_to_visible_neighbors": false
+    },
+    {
+      "lift_mm": 15,
+      "gripper_to_neighbors": [],
+      "model_body_to_visible_neighbors": false
+    }
+  ],
+  "limitations": "Hypothetical gripper closure on a fixed body, no deformation/friction or contact force. Object swept vertically against visible neighbor proxies, opened gripper for arm checks. Not a successful grasp."
+}

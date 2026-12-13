@@ -1,0 +1,104 @@
+{
+  "t0": 1797074099.1665735,
+  "description": "From command dispatch until end of mode 2, includes shutdown. Scale from observed 0.0003835069 rad step.",
+  "axes": {
+    "left_shoulder_pitch": {
+      "mode_2_samples": 387,
+      "initial_count": 37152,
+      "minimum_count": 37151,
+      "maximum_count": 37153,
+      "range_deg": 0.0439
+    },
+    "left_shoulder_roll": {
+      "mode_2_samples": 387,
+      "initial_count": 40350,
+      "minimum_count": 40349,
+      "maximum_count": 40351,
+      "range_deg": 0.0439
+    },
+    "left_shoulder_yaw": {
+      "mode_2_samples": 387,
+      "initial_count": 35020,
+      "minimum_count": 35020,
+      "maximum_count": 35021,
+      "range_deg": 0.022
+    },
+    "left_elbow_pitch": {
+      "mode_2_samples": 387,
+      "initial_count": 44502,
+      "minimum_count": 44502,
+      "maximum_count": 44503,
+      "range_deg": 0.022
+    },
+    "left_wrist_yaw": {
+      "mode_2_samples": 387,
+      "initial_count": 39951,
+      "minimum_count": 39950,
+      "maximum_count": 39951,
+      "range_deg": 0.022
+    },
+    "left_wrist_roll": {
+      "mode_2_samples": 387,
+      "initial_count": 34453,
+      "minimum_count": 34451,
+      "maximum_count": 34453,
+      "range_deg": 0.0439
+    },
+    "left_wrist_pitch": {
+      "mode_2_samples": 387,
+      "initial_count": 39431,
+      "minimum_count": 39430,
+      "maximum_count": 39432,
+      "range_deg": 0.0439
+    },
+    "right_shoulder_pitch": {
+      "mode_2_samples": 477,
+      "initial_count": 40761,
+      "minimum_count": 40742,
+      "maximum_count": 40762,
+      "range_deg": 0.4395
+    },
+    "right_shoulder_roll": {
+      "mode_2_samples": 477,
+      "initial_count": 42576,
+      "minimum_count": 42574,
+      "maximum_count": 42577,
+      "range_deg": 0.0659
+    },
+    "right_shoulder_yaw": {
+      "mode_2_samples": 477,
+      "initial_count": 38976,
+      "minimum_count": 38973,
+      "maximum_count": 38976,
+      "range_deg": 0.0659
+    },
+    "right_elbow_pitch": {
+      "mode_2_samples": 477,
+      "initial_count": 45453,
+      "minimum_count": 45452,
+      "maximum_count": 45483,
+      "range_deg": 0.6812
+    },
+    "right_wrist_yaw": {
+      "mode_2_samples": 477,
+      "initial_count": 36562,
+      "minimum_count": 36561,
+      "maximum_count": 36563,
+      "range_deg": 0.0439
+    },
+    "right_wrist_roll": {
+      "mode_2_samples": 477,
+      "initial_count": 40601,
+      "minimum_count": 40594,
+      "maximum_count": 40609,
+      "range_deg": 0.3296
+    },
+    "right_wrist_pitch": {
+      "mode_2_samples": 477,
+      "initial_count": 46608,
+      "minimum_count": 46605,
+      "maximum_count": 46621,
+      "range_deg": 0.3516
+    }
+  }
+}

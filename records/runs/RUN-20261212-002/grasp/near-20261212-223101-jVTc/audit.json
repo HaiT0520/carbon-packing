@@ -1,0 +1,176 @@
+{
+  "source": "~/.local/share/prime-lite-console/logs/20261212-224235-486649-vendor",
+  "execution_allowed": false,
+  "driver_faults": [],
+  "motor_fault_seen": false,
+  "bridge_fault": false,
+  "move_log_present": true,
+  "mcp_log_present": true,
+  "disable_receipts_8": 2,
+  "hardware_shutdown_both": true,
+  "both_buses_quiet": true,
+  "shutdown_evidence_complete": true,
+  "passive": {
+    "21": {
+      "frames": 10303,
+      "first_s": 1797086556.236091,
+      "last_s": 1797086659.2344382,
+      "min_C": 31.0,
+      "max_C": 31.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "22": {
+      "frames": 10303,
+      "first_s": 1797086556.236341,
+      "last_s": 1797086659.2344913,
+      "min_C": 27.0,
+      "max_C": 28.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "23": {
+      "frames": 10303,
+      "first_s": 1797086556.236452,
+      "last_s": 1797086659.2346795,
+      "min_C": 24.0,
+      "max_C": 24.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "24": {
+      "frames": 10303,
+      "first_s": 1797086556.236736,
+      "last_s": 1797086659.2348144,
+      "min_C": 26.0,
+      "max_C": 26.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "25": {
+      "frames": 10302,
+      "first_s": 1797086556.236885,
+      "last_s": 1797086659.2350082,
+      "min_C": 32.0,
+      "max_C": 33.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "26": {
+      "frames": 10302,
+      "first_s": 1797086556.2373123,
+      "last_s": 1797086659.2351215,
+      "min_C": 32.0,
+      "max_C": 32.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "27": {
+      "frames": 10302,
+      "first_s": 1797086556.237713,
+      "last_s": 1797086659.2353857,
+      "min_C": 31.0,
+      "max_C": 31.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "28": {
+      "frames": 10304,
+      "first_s": 1797086556.2378256,
+      "last_s": 1797086659.2355254,
+      "min_C": 28.0,
+      "max_C": 28.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.998
+    },
+    "11": {
+      "frames": 10303,
+      "first_s": 1797086556.2526913,
+      "last_s": 1797086659.234478,
+      "min_C": 32.0,
+      "max_C": 33.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.982
+    },
+    "12": {
+      "frames": 10303,
+      "first_s": 1797086556.2527387,
+      "last_s": 1797086659.2345326,
+      "min_C": 28.0,
+      "max_C": 29.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.982
+    },
+    "13": {
+      "frames": 10303,
+      "first_s": 1797086556.2530587,
+      "last_s": 1797086659.234812,
+      "min_C": 25.0,
+      "max_C": 25.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.982
+    },
+    "14": {
+      "frames": 10303,
+      "first_s": 1797086556.2531872,
+      "last_s": 1797086659.2348428,
+      "min_C": 27.0,
+      "max_C": 34.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.982
+    },
+    "15": {
+      "frames": 10302,
+      "first_s": 1797086556.2536583,
+      "last_s": 1797086659.2350783,
+      "min_C": 32.0,
+      "max_C": 32.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.981
+    },
+    "16": {
+      "frames": 10302,
+      "first_s": 1797086556.253757,
+      "last_s": 1797086659.2351835,
+      "min_C": 32.0,
+      "max_C": 34.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.981
+    },
+    "17": {
+      "frames": 10302,
+      "first_s": 1797086556.2542193,
+      "last_s": 1797086659.235483,
+      "min_C": 30.0,
+      "max_C": 31.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.981
+    },
+    "18": {
+      "frames": 10304,
+      "first_s": 1797086556.254365,
+      "last_s": 1797086659.235581,
+      "min_C": 28.0,
+      "max_C": 29.0,
+      "fault_frames": 0,
+      "bits_or": 0,
+      "duration_s": 102.981
+    }
+  },
+  "all_16_sampled": true
+}

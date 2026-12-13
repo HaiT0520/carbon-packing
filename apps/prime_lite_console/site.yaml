@@ -1,0 +1,6 @@
+# 只读接入先用现场驱动真实的完整节点名，禁止选择补全节点。
+joint_publisher: ""
+gripper_project: "~/物理智能黑客松"
+# 仅用于只读显示和状态查询节奏；不作为受控保护参数。
+display_age_s: 1.0
+status_period_s: 0.25

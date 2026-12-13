@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "user_approved",
+  "date": "2026-12-12",
+  "control_chain": "vendor_mcp",
+  "configuration": "config/gripper/motion_server.yaml",
+  "default_gap_mm": 5.0,
+  "maximum_gap_mm": 94.0,
+  "api_default_opening_m": 0.0025,
+  "api_maximum_opening_m": 0.047,
+  "finger_speed_m_s": 0.0125,
+  "gap_rate_mm_s": 25.0,
+  "motor_torque_limit_Nm": 0.25,
+  "motor_current_limit_A": 1.0,
+  "mcp_url": "http://127.0.0.1:8765/mcp",
+  "credentials_location": ".private/robot-mcp.env",
+  "tool": "set_gripper",
+  "arguments": {
+    "arm": [
+      "left",
+      "right"
+    ],
+    "opening_m": "single-finger meters; gap_mm/2000"
+  },
+  "feedback_tool": "get_gripper_state",
+  "native_protection_changes": false,
+  "additional_protection_thresholds": false,
+  "empty_cycle_acceptance": {
+    "total_gap_accuracy_mm": 5.0,
+    "native_done_required": false,
+    "accepted_stopped_endpoint": "only native endpoint reason and total-gap error <= 5 mm; stop, preserve aborted state, then arm next reverse leg",
+    "other_native_abort": "stop"
+  },
+  "baseline_profile": "profiles/verified-1mm-s.yaml",
+  "approved_profile": "profiles/verified-12.5mm-s.yaml",
+  "result": "records/gripper-speed-20261212/result-12.5.json",
+  "handoff_document": "docs/夹爪软件交付.md",
+  "final_state_record": "records/gripper-speed-20261212/final-state.json"
+}

@@ -1,0 +1,205 @@
+{
+  "created_at": "2026-12-12T17:02:11.856891+08:00",
+  "approved_finger_speed_mm_s": 12.5,
+  "files": {
+    "config/gripper/motion_server.yaml": "1c7a18f4e45ae3c2a94c991aeddad0b244e883d41ad3b1d90b06f1069d86b80d",
+    "config/gripper/settings.json": "7c2ae23081e781b82fa1b87b7355cd02ac5c22950481c1b1c15f979c5cb75f5b",
+    "config/gripper/handoff.json": "a48db405f3c32d57ee3f26e377f5bcffdf71f11efcd0870a2dc35faec176786a",
+    "config/gripper/robot.urdf": "fdae9b562f1995997e6076d2ce366369274de80ada3af46f040cef57ddb00fbe",
+    "config/gripper/calibration.yaml": "f00b463c83966cf7a0c9df37e2c814460e5fcdb529bd87bf608d4e3965c035f2",
+    "config/gripper/profiles/verified-12.5mm-s.yaml": "1c7a18f4e45ae3c2a94c991aeddad0b244e883d41ad3b1d90b06f1069d86b80d",
+    "scripts/test_grippers_mcp.py": "49638c02f8ad31167906d1a1ca3291b3f08f382734fbcb427064e412e0acbed0",
+    "scripts/start_gripper_hardware.sh": "347263ed65e99e7ae49b3e00ec6ec2a3132ac470af2ea99293786672f7616ca7",
+    "scripts/start_gripper_move.sh": "581a9a522a80dd22333e1a2b182cfbec819d50709751d4995b74f3442929ae0f",
+    "scripts/start_gripper_mcp.sh": "0f429b5a213ecf4e761b434d62a116d28af78c9e8f2cb5090788d333e7fc0e76"
+  },
+  "vendor_files_unchanged": [
+    {
+      "path": "/home/zcrcomputer/Projects/lite_hackthon_repo/lite_ws/src/lite_mcp_server/service_as_policy/gripper.py",
+      "sha256": "818301860d5d8f5ba4d888b4adcf66e5280992547a14bcb71d87eb440aa96f72"
+    },
+    {
+      "path": "/home/zcrcomputer/Projects/lite_hackthon_repo/lite_ws/src/lite_mcp_server/scripts/verify_gripper_on_robot.py",
+      "sha256": "3378aa4c5d2f7836d0b59fc68caf6aede0e1fe0e71c9982c5096cda315a9a20d"
+    },
+    {
+      "path": "/home/zcrcomputer/Projects/lite_hackthon_repo/lite_ws/src/lite_mcp_server/config/motion_server.yaml",
+      "sha256": "00e8b1a76e92def87aa607e19be7a55fbacf63e91b7f8643860bc946bf87cde9"
+    }
+  ],
+  "right_elbow_limit_update": {
+    "updated_at": "2026-12-12T20:58:18.636442+08:00",
+    "axis": "right_elbow_pitch",
+    "id": 24,
+    "lower_deg": -10,
+    "previous_lower_deg": -2.5,
+    "source": "用户转述现场 staff 建议，维修后确认机械行程、零位和走线",
+    "scope": "本机 16 轴模型和硬件接口范围，未修改标定、增益或力矩"
+  },
+  "left_elbow_limit_update": {
+    "updated_at": "2026-12-12T20:58:18.636384+08:00",
+    "axis": "left_elbow_pitch",
+    "id": 14,
+    "upper_deg": 10,
+    "previous_upper_deg": 2.5,
+    "source": "用户转述现场 staff 建议，维修后确认机械行程、零位和走线",
+    "scope": "本机 16 轴模型和硬件接口范围，未修改标定、增益或力矩"
+  },
+  "elbow_limit_history": [
+    {
+      "updated_at": "2026-12-12T18:26:48.882141+08:00",
+      "axis": "left_elbow_pitch",
+      "id": 14,
+      "upper_deg": 2.5,
+      "previous_upper_deg": 0,
+      "source": "用户指定",
+      "scope": "本机 16 轴配置，标定偏移不变"
+    },
+    {
+      "updated_at": "2026-12-12T18:07:10.376965+08:00",
+      "axis": "right_elbow_pitch",
+      "id": 24,
+      "lower_deg": -2.5,
+      "previous_lower_deg": 0,
+      "source": "用户转述现场 staff 确认",
+      "scope": "本机 16 轴配置，标定偏移不变"
+    }
+  ],
+  "left_shoulder_roll_limit_update": {
+    "updated_at": "2026-12-12T21:01:10.780556+08:00",
+    "axis": "left_shoulder_roll",
+    "id": 12,
+    "lower_deg": -100,
+    "previous_lower_deg": -90,
+    "source": "现场 staff 建议，保留碰撞检查",
+    "scope": "仅本机关节模型与硬件接口范围，不代表全程无碰撞"
+  },
+  "right_shoulder_roll_limit_update": {
+    "updated_at": "2026-12-12T21:01:10.781523+08:00",
+    "axis": "right_shoulder_roll",
+    "id": 22,
+    "upper_deg": 100,
+    "previous_upper_deg": 90,
+    "source": "现场 staff 建议，保留碰撞检查",
+    "scope": "仅本机关节模型与硬件接口范围，不代表全程无碰撞"
+  },
+  "arm_range_update": {
+    "updated_at": "2026-12-12T21:08:12.434718+08:00",
+    "source": "用户确认现场 staff 已核实全部新增行程，相对变更前各端扩大 10°。夹爪行程不变。",
+    "previous_model_sha256": "0e891c231b2d7f61063c74141f15777c46d0215b4cf84fb4c19877d99e2d0d23",
+    "axes": [
+      {
+        "axis": "left_shoulder_pitch",
+        "id": 11,
+        "previous_lower_deg": -180,
+        "lower_deg": -190,
+        "previous_upper_deg": 45,
+        "upper_deg": 55
+      },
+      {
+        "axis": "left_shoulder_roll",
+        "id": 12,
+        "previous_lower_deg": -100,
+        "lower_deg": -110,
+        "previous_upper_deg": 110,
+        "upper_deg": 120
+      },
+      {
+        "axis": "left_shoulder_yaw",
+        "id": 13,
+        "previous_lower_deg": -90,
+        "lower_deg": -100,
+        "previous_upper_deg": 90,
+        "upper_deg": 100
+      },
+      {
+        "axis": "left_elbow_pitch",
+        "id": 14,
+        "previous_lower_deg": -135,
+        "lower_deg": -145,
+        "previous_upper_deg": 10,
+        "upper_deg": 20
+      },
+      {
+        "axis": "left_wrist_yaw",
+        "id": 15,
+        "previous_lower_deg": -90,
+        "lower_deg": -100,
+        "previous_upper_deg": 90,
+        "upper_deg": 100
+      },
+      {
+        "axis": "left_wrist_roll",
+        "id": 16,
+        "previous_lower_deg": -40,
+        "lower_deg": -50,
+        "previous_upper_deg": 40,
+        "upper_deg": 50
+      },
+      {
+        "axis": "left_wrist_pitch",
+        "id": 17,
+        "previous_lower_deg": -45,
+        "lower_deg": -55,
+        "previous_upper_deg": 45,
+        "upper_deg": 55
+      },
+      {
+        "axis": "right_shoulder_pitch",
+        "id": 21,
+        "previous_lower_deg": -180,
+        "lower_deg": -190,
+        "previous_upper_deg": 45,
+        "upper_deg": 55
+      },
+      {
+        "axis": "right_shoulder_roll",
+        "id": 22,
+        "previous_lower_deg": -110,
+        "lower_deg": -120,
+        "previous_upper_deg": 100,
+        "upper_deg": 110
+      },
+      {
+        "axis": "right_shoulder_yaw",
+        "id": 23,
+        "previous_lower_deg": -90,
+        "lower_deg": -100,
+        "previous_upper_deg": 90,
+        "upper_deg": 100
+      },
+      {
+        "axis": "right_elbow_pitch",
+        "id": 24,
+        "previous_lower_deg": -10,
+        "lower_deg": -20,
+        "previous_upper_deg": 135,
+        "upper_deg": 145
+      },
+      {
+        "axis": "right_wrist_yaw",
+        "id": 25,
+        "previous_lower_deg": -90,
+        "lower_deg": -100,
+        "previous_upper_deg": 90,
+        "upper_deg": 100
+      },
+      {
+        "axis": "right_wrist_roll",
+        "id": 26,
+        "previous_lower_deg": -40,
+        "lower_deg": -50,
+        "previous_upper_deg": 40,
+        "upper_deg": 50
+      },
+      {
+        "axis": "right_wrist_pitch",
+        "id": 27,
+        "previous_lower_deg": -45,
+        "lower_deg": -55,
+        "previous_upper_deg": 45,
+        "upper_deg": 55
+      }
+    ]
+  }
+}

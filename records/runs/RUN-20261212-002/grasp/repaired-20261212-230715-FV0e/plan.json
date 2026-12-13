@@ -1,0 +1,238 @@
+{
+  "scope": "empty high observation only",
+  "execution_allowed": false,
+  "nominal_goal_mm": [
+    34.92,
+    -411.82,
+    435.74
+  ],
+  "choice": {
+    "distance_m": {
+      "right": 0.491688540809754,
+      "left": 0.47325283434938165
+    },
+    "primary": "left",
+    "observer": "right",
+    "execution_allowed": false
+  },
+  "checks": {
+    "right": {
+      "verified": true,
+      "observer": "left",
+      "camera": "hand_b",
+      "target_mid_tip_px": [
+        [
+          256.2,
+          201.7
+        ],
+        [
+          401.8,
+          236.4
+        ],
+        [
+          376.2,
+          209.1
+        ]
+      ],
+      "angle_to_head_deg": 39.83,
+      "min_clearance_mm": 17.87,
+      "peak_static_Nm": 2.099,
+      "samples": 5948,
+      "legs": [
+        {
+          "stage": "observer_out",
+          "arm": "left",
+          "samples": 828,
+          "clearance_mm": 67.33,
+          "static_Nm": 1.195
+        },
+        {
+          "stage": "observer_out",
+          "arm": "left",
+          "samples": 622,
+          "clearance_mm": 17.87,
+          "static_Nm": 2.099
+        },
+        {
+          "stage": "primary_out",
+          "arm": "right",
+          "samples": 887,
+          "clearance_mm": 42.26,
+          "static_Nm": 1.711
+        },
+        {
+          "stage": "primary_out",
+          "arm": "right",
+          "samples": 191,
+          "clearance_mm": 54.11,
+          "static_Nm": 1.711
+        },
+        {
+          "stage": "primary_out",
+          "arm": "right",
+          "samples": 315,
+          "clearance_mm": 54.06,
+          "static_Nm": 2.045
+        },
+        {
+          "stage": "primary_out",
+          "arm": "right",
+          "samples": 131,
+          "clearance_mm": 125.08,
+          "static_Nm": 2.045
+        },
+        {
+          "stage": "primary_back",
+          "arm": "right",
+          "samples": 131,
+          "clearance_mm": 125.08,
+          "static_Nm": 2.045
+        },
+        {
+          "stage": "primary_back",
+          "arm": "right",
+          "samples": 315,
+          "clearance_mm": 54.06,
+          "static_Nm": 2.045
+        },
+        {
+          "stage": "primary_back",
+          "arm": "right",
+          "samples": 191,
+          "clearance_mm": 54.11,
+          "static_Nm": 1.711
+        },
+        {
+          "stage": "primary_back",
+          "arm": "right",
+          "samples": 887,
+          "clearance_mm": 42.26,
+          "static_Nm": 1.711
+        },
+        {
+          "stage": "observer_back",
+          "arm": "left",
+          "samples": 622,
+          "clearance_mm": 17.87,
+          "static_Nm": 2.099
+        },
+        {
+          "stage": "observer_back",
+          "arm": "left",
+          "samples": 828,
+          "clearance_mm": 67.33,
+          "static_Nm": 1.195
+        }
+      ]
+    },
+    "left": {
+      "verified": true,
+      "observer": "right",
+      "camera": "hand_a",
+      "target_mid_tip_px": [
+        [
+          364.7,
+          198.6
+        ],
+        [
+          238.3,
+          236.5
+        ],
+        [
+          257.4,
+          212.5
+        ]
+      ],
+      "angle_to_head_deg": 41.13,
+      "min_clearance_mm": 30.56,
+      "peak_static_Nm": 2.104,
+      "samples": 5944,
+      "legs": [
+        {
+          "stage": "observer_out",
+          "arm": "right",
+          "samples": 887,
+          "clearance_mm": 42.26,
+          "static_Nm": 1.711
+        },
+        {
+          "stage": "observer_out",
+          "arm": "right",
+          "samples": 471,
+          "clearance_mm": 66.05,
+          "static_Nm": 2.104
+        },
+        {
+          "stage": "primary_out",
+          "arm": "left",
+          "samples": 828,
+          "clearance_mm": 67.33,
+          "static_Nm": 1.195
+        },
+        {
+          "stage": "primary_out",
+          "arm": "left",
+          "samples": 382,
+          "clearance_mm": 30.56,
+          "static_Nm": 1.773
+        },
+        {
+          "stage": "primary_out",
+          "arm": "left",
+          "samples": 233,
+          "clearance_mm": 122.66,
+          "static_Nm": 1.827
+        },
+        {
+          "stage": "primary_out",
+          "arm": "left",
+          "samples": 171,
+          "clearance_mm": 123.97,
+          "static_Nm": 1.883
+        },
+        {
+          "stage": "primary_back",
+          "arm": "left",
+          "samples": 171,
+          "clearance_mm": 123.97,
+          "static_Nm": 1.883
+        },
+        {
+          "stage": "primary_back",
+          "arm": "left",
+          "samples": 233,
+          "clearance_mm": 122.66,
+          "static_Nm": 1.827
+        },
+        {
+          "stage": "primary_back",
+          "arm": "left",
+          "samples": 382,
+          "clearance_mm": 30.56,
+          "static_Nm": 1.773
+        },
+        {
+          "stage": "primary_back",
+          "arm": "left",
+          "samples": 828,
+          "clearance_mm": 67.33,
+          "static_Nm": 1.195
+        },
+        {
+          "stage": "observer_back",
+          "arm": "right",
+          "samples": 471,
+          "clearance_mm": 66.05,
+          "static_Nm": 2.104
+        },
+        {
+          "stage": "observer_back",
+          "arm": "right",
+          "samples": 887,
+          "clearance_mm": 42.26,
+          "static_Nm": 1.711
+        }
+      ]
+    }
+  }
+}

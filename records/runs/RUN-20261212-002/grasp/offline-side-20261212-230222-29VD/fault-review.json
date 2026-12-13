@@ -1,0 +1,129 @@
+{
+  "execution_allowed": false,
+  "first_fault": {
+    "detail": "待命中 /joint_states 不新鲜",
+    "host_ns": 1797087463796479169,
+    "prior_state": "STANDBY"
+  },
+  "joint_times": null,
+  "can": {
+    "11": {
+      "samples": 143,
+      "max_gap_ms": 11.024,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "12": {
+      "samples": 143,
+      "max_gap_ms": 10.342,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "13": {
+      "samples": 143,
+      "max_gap_ms": 10.38,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "14": {
+      "samples": 143,
+      "max_gap_ms": 10.377,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "15": {
+      "samples": 143,
+      "max_gap_ms": 10.339,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "16": {
+      "samples": 143,
+      "max_gap_ms": 10.273,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "17": {
+      "samples": 143,
+      "max_gap_ms": 10.311,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "18": {
+      "samples": 143,
+      "max_gap_ms": 10.346,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "21": {
+      "samples": 143,
+      "max_gap_ms": 10.828,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "22": {
+      "samples": 143,
+      "max_gap_ms": 10.302,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "23": {
+      "samples": 143,
+      "max_gap_ms": 10.424,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "24": {
+      "samples": 143,
+      "max_gap_ms": 10.458,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "25": {
+      "samples": 143,
+      "max_gap_ms": 10.35,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "26": {
+      "samples": 143,
+      "max_gap_ms": 10.335,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "27": {
+      "samples": 143,
+      "max_gap_ms": 10.382,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "28": {
+      "samples": 143,
+      "max_gap_ms": 10.377,
+      "backwards": 0,
+      "flagged": 0
+    }
+  },
+  "move_log": {
+    "joint_max_age_ms": 204.0,
+    "tick_max_ms": 464.2,
+    "bridge_warning_age_ms": 249.0
+  },
+  "move_status": {
+    "samples": 21,
+    "max_gap_ms": 516.856,
+    "backwards": 0
+  },
+  "states": [
+    "LOADING",
+    "ARMING",
+    "SWITCHING",
+    "STANDBY",
+    "FAULT"
+  ],
+  "stamp_gap": {
+    "samples": 21,
+    "max_gap_ms": 513.875,
+    "backwards": 0
+  }
+}

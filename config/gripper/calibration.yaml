@@ -1,0 +1,71 @@
+# Prime Lite 210 mm symmetric hanging pose, 2026-12-12. Verify powered return target separately.
+left_shoulder_pitch:
+  id: 11
+  direction: -1
+  homing_offset: 1.710057270101856
+left_shoulder_roll:
+  id: 12
+  direction: -1
+  homing_offset: 1.3881956289916022
+left_shoulder_yaw:
+  id: 13
+  direction: 1
+  homing_offset: 0.7317311664844892
+left_elbow_pitch:
+  id: 14
+  direction: -1
+  homing_offset: 4.455199665120715
+left_wrist_yaw:
+  id: 15
+  direction: 1
+  homing_offset: 2.75242902613165
+left_wrist_roll:
+  id: 16
+  direction: -1
+  homing_offset: 0.7290466181797769
+left_wrist_pitch:
+  id: 17
+  direction: -1
+  homing_offset: 2.595958210656978
+right_shoulder_pitch:
+  id: 21
+  direction: 1
+  homing_offset: 3.077265
+right_shoulder_roll:
+  id: 22
+  direction: -1
+  homing_offset: 5.238179371008398
+right_shoulder_yaw:
+  id: 23
+  direction: 1
+  homing_offset: 2.5717972759145664
+right_elbow_pitch:
+  id: 24
+  direction: -1
+  homing_offset: 4.844459169304026
+right_wrist_yaw:
+  id: 25
+  direction: 1
+  homing_offset: 1.2766944723411262
+right_wrist_roll:
+  id: 26
+  direction: 1
+  homing_offset: 2.919254527924499
+right_wrist_pitch:
+  id: 27
+  direction: -1
+  homing_offset: 5.324993315847562
+left_gripper:
+  id: 18
+  direction: -1
+  homing_offset: 0.0
+  interface_type: gripper_opening
+  closed_position: -5.269768322150625
+  open_position: 0.4898182094306618
+right_gripper:
+  id: 28
+  direction: -1
+  homing_offset: 0.0
+  interface_type: gripper_opening
+  closed_position: -0.9905983244389063
+  open_position: 4.768988207142381

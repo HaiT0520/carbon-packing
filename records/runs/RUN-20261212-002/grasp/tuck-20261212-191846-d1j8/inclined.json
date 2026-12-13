@@ -1,0 +1,19 @@
+{
+  "execution_allowed": false,
+  "assumptions": "nominal camera pose, open gripper, no load, no vegetables, cable or furniture collision model, no approach from hanging pose",
+  "x_m": 0.24,
+  "forward_m": 0.28,
+  "heights_above_table_mm": [
+    107.88400466257441,
+    40
+  ],
+  "samples": 15,
+  "clearance_bound_mm": 18.4,
+  "elbow_peak_mm": 791.9230967241857,
+  "elbow_rearward_mm": -102.27471093719315,
+  "max_xy_deviation_mm": 0.041118516500986774,
+  "max_tilt_deg": 5.005136663457129,
+  "min_limit_margin_deg": 1.0000000000000013,
+  "gap_mm": 94,
+  "finger_axis_vertical_component": 0.07376318504503937
+}

@@ -1,0 +1,119 @@
+{
+  "execution_allowed": false,
+  "uniform_density": true,
+  "registered_points": 1125,
+  "axes": "left, forward, above table; xy relative to camera unless marked nominal_base",
+  "nominal_base_mm": [
+    16.09,
+    432.84,
+    39.76
+  ],
+  "best": {
+    "power": 5.0,
+    "cost": 133.62,
+    "centre_mm": [
+      16.09,
+      358.84,
+      39.76
+    ],
+    "body_height_mm": 74.89,
+    "span_at_centre_mm": [
+      73.33,
+      79.98
+    ],
+    "maximum_span_mm": [
+      76.35,
+      83.28
+    ],
+    "taper": 0.107,
+    "silhouette_rms_mm": 1.11
+  },
+  "shape_sensitivity_mm": [
+    0.54,
+    1.33,
+    3.62
+  ],
+  "alternates": [
+    {
+      "power": 4.0,
+      "cost": 135.28,
+      "centre_mm": [
+        16.17,
+        359.3,
+        40.13
+      ],
+      "body_height_mm": 76.06,
+      "span_at_centre_mm": [
+        74.76,
+        82.45
+      ],
+      "maximum_span_mm": [
+        76.92,
+        84.82
+      ],
+      "taper": 0.101,
+      "silhouette_rms_mm": 1.19
+    },
+    {
+      "power": 3.0,
+      "cost": 159.26,
+      "centre_mm": [
+        16.33,
+        359.88,
+        40.95
+      ],
+      "body_height_mm": 78.23,
+      "span_at_centre_mm": [
+        76.72,
+        86.43
+      ],
+      "maximum_span_mm": [
+        77.83,
+        87.69
+      ],
+      "taper": 0.095,
+      "silhouette_rms_mm": 1.44
+    },
+    {
+      "power": 2.5,
+      "cost": 192.39,
+      "centre_mm": [
+        16.47,
+        360.16,
+        41.78
+      ],
+      "body_height_mm": 79.99,
+      "span_at_centre_mm": [
+        77.89,
+        89.52
+      ],
+      "maximum_span_mm": [
+        78.51,
+        90.23
+      ],
+      "taper": 0.098,
+      "silhouette_rms_mm": 1.7
+    },
+    {
+      "power": 2.0,
+      "cost": 251.61,
+      "centre_mm": [
+        16.63,
+        360.17,
+        43.38
+      ],
+      "body_height_mm": 82.1,
+      "span_at_centre_mm": [
+        79.03,
+        94.0
+      ],
+      "maximum_span_mm": [
+        79.3,
+        94.32
+      ],
+      "taper": 0.142,
+      "silhouette_rms_mm": 2.13
+    }
+  ],
+  "notes": "Height-integrated solid. Single view; stem, occluded surfaces and camera mounting add unquantified uncertainty."
+}

@@ -13,3 +13,4 @@
 *.jpg binary
 *.STEP binary
 *.stp binary
+*.raw binary

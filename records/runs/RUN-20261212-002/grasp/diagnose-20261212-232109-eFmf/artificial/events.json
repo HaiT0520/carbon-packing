@@ -1,0 +1,126 @@
+[
+  {
+    "host_ns": 1797089000728919978,
+    "gap_ms": 336.111,
+    "samples": [
+      {
+        "age_ms": 326.833,
+        "stamp_delta_ms": 9.874,
+        "sequence_delta": 1,
+        "delivery": {
+          "header_to_dds_ms": 326.186,
+          "dds_to_reader_ms": 0.287,
+          "reader_to_callback_ms": 0.36
+        }
+      },
+      {
+        "age_ms": 0.609,
+        "stamp_delta_ms": 330.002,
+        "sequence_delta": 1,
+        "delivery": {
+          "header_to_dds_ms": 0.063,
+          "dds_to_reader_ms": 0.227,
+          "reader_to_callback_ms": 0.32
+        }
+      }
+    ],
+    "indices": [
+      249,
+      250,
+      283
+    ]
+  },
+  {
+    "host_ns": 1797089003728955626,
+    "gap_ms": 336.525,
+    "samples": [
+      {
+        "age_ms": 326.774,
+        "stamp_delta_ms": 10.046,
+        "sequence_delta": 1,
+        "delivery": {
+          "header_to_dds_ms": 326.272,
+          "dds_to_reader_ms": 0.212,
+          "reader_to_callback_ms": 0.29
+        }
+      },
+      {
+        "age_ms": 0.531,
+        "stamp_delta_ms": 329.91,
+        "sequence_delta": 1,
+        "delivery": {
+          "header_to_dds_ms": 0.066,
+          "dds_to_reader_ms": 0.14,
+          "reader_to_callback_ms": 0.324
+        }
+      }
+    ],
+    "indices": [
+      549,
+      550,
+      583
+    ]
+  },
+  {
+    "host_ns": 1797089005739343822,
+    "gap_ms": 336.677,
+    "samples": [
+      {
+        "age_ms": 47.263,
+        "stamp_delta_ms": 289.992,
+        "sequence_delta": 29,
+        "delivery": {
+          "header_to_dds_ms": 0.019,
+          "dds_to_reader_ms": 0.102,
+          "reader_to_callback_ms": 47.141
+        }
+      },
+      {
+        "age_ms": 37.366,
+        "stamp_delta_ms": 10.001,
+        "sequence_delta": 1,
+        "delivery": {
+          "header_to_dds_ms": 0.052,
+          "dds_to_reader_ms": 0.098,
+          "reader_to_callback_ms": 37.217
+        }
+      }
+    ],
+    "indices": [
+      750,
+      779,
+      780
+    ]
+  },
+  {
+    "host_ns": 1797089007739152944,
+    "gap_ms": 336.491,
+    "samples": [
+      {
+        "age_ms": 47.021,
+        "stamp_delta_ms": 290.041,
+        "sequence_delta": 29,
+        "delivery": {
+          "header_to_dds_ms": 0.063,
+          "dds_to_reader_ms": 0.14,
+          "reader_to_callback_ms": 46.818
+        }
+      },
+      {
+        "age_ms": 37.165,
+        "stamp_delta_ms": 9.95,
+        "sequence_delta": 1,
+        "delivery": {
+          "header_to_dds_ms": 0.093,
+          "dds_to_reader_ms": 0.1,
+          "reader_to_callback_ms": 36.972
+        }
+      }
+    ],
+    "indices": [
+      950,
+      979,
+      980
+    ]
+  }
+]

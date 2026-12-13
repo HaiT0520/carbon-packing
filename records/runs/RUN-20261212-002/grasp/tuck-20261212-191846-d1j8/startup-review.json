@@ -1,0 +1,26 @@
+{
+  "source": "grasp/tuck-20261212-191308-nWEe",
+  "current_deg": [
+    -1.782,
+    -1.78,
+    -1.7867018879298002,
+    -1.782290112907287,
+    -1.7845246483083042,
+    -1.7845246483083042,
+    -1.7867018879298002,
+    -1.7801128732857907
+  ],
+  "lower_deg": -2.5,
+  "margin_deg": 0.7132981120701998,
+  "previous_static_deg": [
+    -0.33,
+    -0.33
+  ],
+  "previous_before_motion_deg": -1.1645863216041992,
+  "previous_change_deg": -0.8345863216041991,
+  "if_repeated_deg": -2.6212882095339993,
+  "within_limit_if_repeated": false,
+  "actual_violation": false,
+  "enable_sent": false,
+  "explanation": "Uses previous static register and held MCP positions. Static and active sensing may have a systematic difference. This scenario is not a prediction."
+}

@@ -1,0 +1,108 @@
+{
+  "execution_allowed": false,
+  "reference": "reference.json",
+  "scene": {
+    "frame": "head RGB, projected horizontally onto table",
+    "execution_allowed": false,
+    "table_drop_m": 0.6060328077578389,
+    "edge_angle_deg": 0.8369449837738295,
+    "slope": 0.014608484680173917,
+    "far_m": 0.731863809079133,
+    "near_inferred_m": 0.14180085712929147,
+    "strips": 25,
+    "far_fit_rms_mm": 2.8229379754048476,
+    "near_outside_view": true,
+    "yellow_visible_surface": {
+      "left_m": 0.01320371432519827,
+      "forward_m": 0.3332585150275632,
+      "above_table_m": 0.08072994887403723,
+      "rgb_clipped": false
+    }
+  },
+  "approaches": {
+    "bend_only": {
+      "clearance_bound_mm": -79.7,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 37.9,
+      "lateral_mm": 187.6,
+      "end_low_above_table_mm": 161.5,
+      "elbow_back_mm": 7.2,
+      "end_tip_forward_mm": 386.7,
+      "end_tip_tilt_deg": 90.0,
+      "samples_per_segment": 160,
+      "mesh_contacts": [
+        [
+          "left_gripper",
+          "table"
+        ],
+        [
+          "left_gripper_passive_joint",
+          "table"
+        ],
+        [
+          "left_wrist_pitch",
+          "table"
+        ]
+      ]
+    },
+    "simultaneous": {
+      "clearance_bound_mm": -14.7,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 123.6,
+      "lateral_mm": 300.4,
+      "end_low_above_table_mm": 120.8,
+      "elbow_back_mm": 118.2,
+      "end_tip_forward_mm": 226.4,
+      "end_tip_tilt_deg": 56.0,
+      "samples_per_segment": 160,
+      "mesh_contacts": [
+        [
+          "left_gripper",
+          "table"
+        ],
+        [
+          "left_gripper_passive_joint",
+          "table"
+        ]
+      ]
+    },
+    "tuck_first": {
+      "clearance_bound_mm": 24.6,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 123.6,
+      "lateral_mm": 313.1,
+      "end_low_above_table_mm": 120.8,
+      "elbow_back_mm": 118.2,
+      "end_tip_forward_mm": 226.4,
+      "end_tip_tilt_deg": 56.0,
+      "samples_per_segment": 160,
+      "mesh_contacts": []
+    },
+    "rounded_tuck": {
+      "clearance_bound_mm": 25.4,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 123.6,
+      "lateral_mm": 313.1,
+      "end_low_above_table_mm": 120.8,
+      "elbow_back_mm": 118.2,
+      "end_tip_forward_mm": 226.4,
+      "end_tip_tilt_deg": 56.0,
+      "samples_per_segment": 53,
+      "mesh_contacts": []
+    }
+  },
+  "low_elbow_hover": {
+    "nominal_point_mm": [
+      13.2,
+      -407.3,
+      515.7
+    ],
+    "converged": 10,
+    "best_tilt_degrees": 13.3,
+    "at_limit": [
+      "left_shoulder_yaw",
+      "left_wrist_roll",
+      "left_wrist_pitch"
+    ]
+  }
+}

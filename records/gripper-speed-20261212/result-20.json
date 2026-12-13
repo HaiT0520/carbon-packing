@@ -1,0 +1,23 @@
+{
+  "source_log": "output/prime-lite/gripper-speed20-20261212/20261212-165003.jsonl",
+  "completed": false,
+  "segments": [
+    {
+      "side": "left",
+      "target_gap_mm": 5.0,
+      "phase": "done",
+      "reason": null,
+      "measured_gap_mm": 4.756892327924227,
+      "duration_s": 0.227
+    },
+    {
+      "side": "left",
+      "target_gap_mm": 94.0,
+      "phase": "aborted",
+      "reason": "no-follow：8 拍滞后 5.7 mm > 4.0 mm",
+      "measured_gap_mm": 41.26604094474216,
+      "duration_s": 1.25
+    }
+  ],
+  "duration_s": 1.493
+}

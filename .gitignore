@@ -3,8 +3,16 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/AGENTS.md
 !/docs/
 !/scripts/
+!/config/
+!/apps/
+/apps/*
+!/apps/Carbon-Face-800/
+!/apps/prime_lite_console/
+**/.pytest_cache/
+**/*.whl
 !/records/
 !/连接PrimeLite.ps1
 !/会前资料导航.html

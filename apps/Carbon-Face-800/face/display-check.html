@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<title>面屏现场检查</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#152035;color:white;display:grid;place-items:center;min-height:100vh;font:clamp(14px,2.6vmin,23px)/1.45 "Noto Sans CJK SC",sans-serif;text-align:center}
+main{width:100vmin;height:100vmin;border:4px solid #5af0c9;outline:1px dashed #8ca6cc;outline-offset:-3vmin;display:grid;align-content:center;justify-items:center;padding:6vmin}
+h1{margin:0;font-size:1.45em}p{margin:.45em 0}#dims{color:#6ef0cf;font-weight:bold}
+#example{font-size:1.53em}#small{font-size:.97em}#result{color:#a7d4ff}
+button,a{font:inherit;border-radius:9px;padding:.45em 1em;background:#e0f1ff;color:#183563;border:none;cursor:pointer;text-decoration:none}
+div{margin-top:2vmin;display:flex;gap:1em}i{display:block;border:3px solid #5af0c9;width:9vmin;height:9vmin;border-radius:50%;margin:2vmin;animation:pulse 2s infinite alternate}
+@keyframes pulse{to{background:#5af0c9;transform:scale(.88)}}
+</style>
+<main><h1>Carbon Packing · 面屏现场检查</h1>
+<p id="dims"></p><p>移到面屏并全屏，确认四边绿框完整、圆形无变形。</p>
+<i></i><p id="example">让我把杯子放稳～</p><p id="small">装箱 · 已装 1/3 件　80 × 80 × 95 mm　约 8 秒</p>
+<p id="result">正在检查面屏服务和原画…</p>
+<div><button id="full">全屏检查</button><a href="/face">进入面屏</a></div>
+<p>进入面屏后双击全屏，按 Esc 退出。</p></main>
+<script>
+function measure(){
+ const w=Math.round(innerWidth*devicePixelRatio),h=Math.round(innerHeight*devicePixelRatio);
+ document.getElementById('dims').textContent='浏览器视口 '+innerWidth+' × '+innerHeight+'　估算像素 '+w+' × '+h+'　'+(w===800&&h===800?'符合目标':'请核对缩放与分辨率');
+}
+measure();window.onresize=measure;
+document.getElementById('full').onclick=()=>document.documentElement.requestFullscreen();
+(async()=>{
+ const label=document.getElementById('result');
+ try{
+  if(!window.structuredClone||!Array.prototype.findLastIndex||!crypto.randomUUID||!window.indexedDB)throw Error('请使用新版 Chrome / Chromium / Edge');
+  const res=await fetch('/api/state',{cache:'no-store'});
+  if(!res.ok||!(await res.json()).control)throw Error('状态接口不可用');
+  for(const file of ['portrait.png','base.png','blink.png']){
+   const img=new Image();img.src=file;
+   await img.decode();if(!img.naturalWidth)throw Error(file+' 解码失败');
+  }
+  label.textContent='状态接口、浏览器基础功能、三张原画解码通过。请目视确认中文和边框。';
+ }catch(e){label.textContent='检查未通过 · '+e.message}
+})();
+</script></html>

@@ -1,0 +1,127 @@
+{
+  "execution_allowed": false,
+  "first_fault": null,
+  "joint_times": null,
+  "can": {
+    "11": {
+      "samples": 9023,
+      "max_gap_ms": 50.557,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "12": {
+      "samples": 9023,
+      "max_gap_ms": 51.824,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "13": {
+      "samples": 9023,
+      "max_gap_ms": 48.746,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "14": {
+      "samples": 9023,
+      "max_gap_ms": 47.475,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "15": {
+      "samples": 9022,
+      "max_gap_ms": 45.584,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "16": {
+      "samples": 9022,
+      "max_gap_ms": 43.622,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "17": {
+      "samples": 9022,
+      "max_gap_ms": 50.522,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "18": {
+      "samples": 9022,
+      "max_gap_ms": 55.19,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "21": {
+      "samples": 9023,
+      "max_gap_ms": 48.783,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "22": {
+      "samples": 9023,
+      "max_gap_ms": 51.373,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "23": {
+      "samples": 9023,
+      "max_gap_ms": 48.103,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "24": {
+      "samples": 9023,
+      "max_gap_ms": 46.243,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "25": {
+      "samples": 9022,
+      "max_gap_ms": 44.295,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "26": {
+      "samples": 9022,
+      "max_gap_ms": 42.952,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "27": {
+      "samples": 9022,
+      "max_gap_ms": 51.861,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "28": {
+      "samples": 9022,
+      "max_gap_ms": 50.651,
+      "backwards": 0,
+      "flagged": 0
+    }
+  },
+  "move_log": {
+    "joint_max_age_ms": 9.0,
+    "tick_max_ms": 12.2,
+    "bridge_warning_age_ms": null
+  },
+  "move_status": {
+    "samples": 1806,
+    "max_gap_ms": 71.154,
+    "backwards": 0
+  },
+  "states": [
+    "LOADING",
+    "ARMING",
+    "SWITCHING",
+    "STANDBY",
+    "RUNNING",
+    "DWELL",
+    "SUSPENDED"
+  ],
+  "stamp_gap": {
+    "samples": 1806,
+    "max_gap_ms": 61.52,
+    "backwards": 0
+  }
+}

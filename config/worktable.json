@@ -1,0 +1,8 @@
+{
+  "width_m": 0.94,
+  "depth_m": 0.59,
+  "source": "2026-12-12 用户确认固定桌面 94 × 59 cm。长边面对机器人，桌面位姿每次重测。",
+  "nominal_camera_forward_m": 0.074,
+  "nominal_camera_height_m": 1.001,
+  "note": "机身相对光心偏移为 URDF 头部外壳前脸估算，未经手眼标定。只用于离线比较。"
+}

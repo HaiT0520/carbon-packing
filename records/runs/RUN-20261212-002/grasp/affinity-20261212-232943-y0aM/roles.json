@@ -1,0 +1,9 @@
+{
+  "distance_m": {
+    "left": 0.4694357326044042,
+    "right": 0.49845138611723705
+  },
+  "primary": "left",
+  "observer": "right",
+  "execution_allowed": false
+}

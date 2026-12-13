@@ -1,0 +1,4 @@
+.................................实测记录回放 [('left', 6.77, 'aborted'), ('left', 92.46, 'aborted'), ('left', 6.86, 'aborted'), ('right', 5.45, 'done'), ('right', 92.64, 'aborted'), ('right', 7.12, 'aborted')]
+.......FK max error (m) 3.1678539607236855e-16
+...........................
+67 passed in 5.66s

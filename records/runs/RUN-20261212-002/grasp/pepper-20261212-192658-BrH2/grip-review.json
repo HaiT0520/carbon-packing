@@ -1,0 +1,43 @@
+{
+  "execution_allowed": false,
+  "mode": "hypothetical 94mm open gripper; fixed orientation IK above centre in 5 mm increments; no load or closure; visible neighbors only, unseen faces unknown; independent of edge crossing",
+  "candidates": [
+    {
+      "tilt_deg": 37.1,
+      "jaw_from_lateral_deg": 10.1,
+      "width_mm": 73.5,
+      "elbow_z_mm": 696.4,
+      "open_contact": [],
+      "checked_height_mm": 70,
+      "min_clearance_table_mm": 20.2
+    },
+    {
+      "tilt_deg": 44.6,
+      "jaw_from_lateral_deg": 24.3,
+      "width_mm": 74.5,
+      "elbow_z_mm": 662.3,
+      "open_contact": [],
+      "checked_height_mm": 0,
+      "stop": "no connected IK at next step"
+    },
+    {
+      "tilt_deg": 41.2,
+      "jaw_from_lateral_deg": 9.0,
+      "width_mm": 73.5,
+      "elbow_z_mm": 702.1,
+      "open_contact": [
+        [
+          "left_gripper_passive_joint",
+          "neighbor_5"
+        ]
+      ],
+      "checked_height_mm": 0,
+      "stop": [
+        [
+          "left_gripper_passive_joint",
+          "neighbor_5"
+        ]
+      ]
+    }
+  ]
+}

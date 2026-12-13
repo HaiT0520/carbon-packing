@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>面屏工作室 · Carbon Packing</title>
+<link rel="stylesheet" href="editor.css">
+<header><strong><i></i> 面屏工作室</strong><input id="name" aria-label="项目名称">
+<button id="review" class="primary">流程与表情预览</button><span id="status">加载中</span>
+<button id="undo" title="Ctrl + Z">撤销</button><button id="redo">重做</button>
+<button id="save">导出</button><button id="open">导入</button><button id="reset">重置</button>
+<button id="prior">回滚上屏</button><button class="primary" id="send">应用到外屏</button><a target="_blank" href="/face">打开面屏 ↗</a></header>
+<main>
+<aside>
+<h3>角色配色</h3>
+<div id="themes"></div>
+<div class="row"><button id="haired">完整脸型</button><button id="bare">仅五官</button></div>
+<select id="accessory" aria-label="配件"><option>爱心纸箱</option><option>胶带卷</option><option>快递标签</option><option>缓冲泡泡</option><option>无配件</option></select>
+<h3>图层 <small>按住 Shift 多选</small></h3>
+<div class="row"><button id="raise">上移</button><button id="lower">下移</button><button id="asset">＋ 素材</button></div>
+<div id="layers"></div>
+<div class="row"><button id="group">成组</button><button id="ungroup">解组</button><button id="remove">删除</button></div>
+</aside>
+<section>
+<div class="bar"><button data-tool="select" class="active">选择</button><button data-tool="free">画笔</button><button data-tool="pen">钢笔</button><button data-tool="node">节点</button><button data-tool="pan">平移</button><button id="fit">适应</button><span id="zoom">100%</span></div>
+<div id="space"><div id="artboard"><iframe id="screen" src="index.html?embed=1" title="编辑预览"></iframe><svg id="overlay" viewBox="0 0 1000 1000"></svg></div></div>
+<div id="tip">拖动五官或气泡 · 滚轮缩放 · 双击画布结束钢笔</div>
+<div class="bar"><select id="expr" aria-label="当前表情"></select><button id="copyPose">＋ 表情</button><button id="play">播放</button><button id="key">◆ 记帧</button><button id="dropKey">删帧</button><output id="clock"></output></div>
+<div id="track"><div id="ticks"></div><input type="range" min="0" max="2" step=".01" value="0" id="scrub" aria-label="时间轴"></div>
+</section>
+<aside>
+<div class="tabs"><button data-tab="prop">属性</button><button data-tab="motion">动作</button><button data-tab="layout">气泡</button><button data-tab="control">联调</button></div>
+<div id="panel"></div>
+</aside>
+</main>
+<input type="file" hidden id="files" accept=".png,.svg,.webp,.jpg"><input type="file" hidden id="load" accept=".json">
+<script src="layers.js"></script><script src="traces.js"></script><script src="demo.js"></script><script src="review.js"></script><script src="editor.js"></script>
+</html>

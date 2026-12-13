@@ -1,0 +1,9 @@
+{
+  "files": {
+    "robot.urdf": "93765fddd3688b3e27b217ad26ad5a2d229144c112618d71f660f9feb71317bf",
+    "calibration.yaml": "f00b463c83966cf7a0c9df37e2c814460e5fcdb529bd87bf608d4e3965c035f2",
+    "profiles/verified-1mm-s.yaml": "d9fcd01b9b383bb8c1aebffea98be1e4c14ffe55b0ebbfb4b30e5a08c5496a53"
+  },
+  "vendor_repository_commit": "0be6999330e383554560574daef8e5dd85d2cb24",
+  "baseline_result": "output/prime-lite/mcp-gripper/result.json"
+}

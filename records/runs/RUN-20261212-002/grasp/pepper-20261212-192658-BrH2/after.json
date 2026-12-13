@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-12T19:28:26.538073+08:00",
+  "processes": [],
+  "camera_handles": [],
+  "listening": [],
+  "locks": [],
+  "can_rx_registrations": 0,
+  "tx_before": {
+    "can1": 43404,
+    "can0": 43388
+  },
+  "tx_after": {
+    "can1": 43404,
+    "can0": 43388
+  },
+  "both_tx_unchanged": true,
+  "execution_allowed": false
+}

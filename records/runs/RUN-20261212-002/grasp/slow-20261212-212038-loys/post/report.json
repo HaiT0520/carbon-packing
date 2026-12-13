@@ -1,0 +1,282 @@
+{
+  "started": "2026-12-12T21:30:57.710479+08:00",
+  "ids": {
+    "can0": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "can1": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  },
+  "axes": {
+    "24": {
+      "name": "right_elbow_pitch",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        4.890791,
+        4.890983
+      ],
+      "angle_deg": [
+        -2.655,
+        -2.666
+      ]
+    },
+    "11": {
+      "name": "left_shoulder_pitch",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        1.653483,
+        1.653434
+      ],
+      "angle_deg": [
+        3.241,
+        3.244
+      ]
+    },
+    "12": {
+      "name": "left_shoulder_roll",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        2.910307,
+        2.910345
+      ],
+      "angle_deg": [
+        -87.211,
+        -87.213
+      ]
+    },
+    "13": {
+      "name": "left_shoulder_yaw",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        0.654511,
+        0.654511
+      ],
+      "angle_deg": [
+        -4.424,
+        -4.424
+      ]
+    },
+    "14": {
+      "name": "left_elbow_pitch",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        4.60804,
+        4.607925
+      ],
+      "angle_deg": [
+        -8.757,
+        -8.751
+      ]
+    },
+    "15": {
+      "name": "left_wrist_yaw",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        2.796101,
+        2.796051
+      ],
+      "angle_deg": [
+        2.502,
+        2.499
+      ]
+    },
+    "16": {
+      "name": "left_wrist_roll",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        0.688164,
+        0.688213
+      ],
+      "angle_deg": [
+        2.342,
+        2.34
+      ]
+    },
+    "17": {
+      "name": "left_wrist_pitch",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        2.516421,
+        2.51652
+      ],
+      "angle_deg": [
+        4.557,
+        4.551
+      ]
+    },
+    "18": {
+      "name": "left_gripper",
+      "bus": "can0",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        5.79622,
+        5.796072
+      ]
+    },
+    "21": {
+      "name": "right_shoulder_pitch",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        3.05084,
+        3.050741
+      ],
+      "angle_deg": [
+        -1.514,
+        -1.52
+      ]
+    },
+    "22": {
+      "name": "right_shoulder_roll",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        3.718906,
+        3.718868
+      ],
+      "angle_deg": [
+        87.048,
+        87.05
+      ]
+    },
+    "23": {
+      "name": "right_shoulder_yaw",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        2.67346,
+        2.673499
+      ],
+      "angle_deg": [
+        5.825,
+        5.827
+      ]
+    },
+    "25": {
+      "name": "right_wrist_yaw",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        1.032864,
+        1.032666
+      ],
+      "angle_deg": [
+        -13.97,
+        -13.982
+      ]
+    },
+    "26": {
+      "name": "right_wrist_roll",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        3.083252,
+        3.083055
+      ],
+      "angle_deg": [
+        9.396,
+        9.385
+      ]
+    },
+    "27": {
+      "name": "right_wrist_pitch",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        5.347457,
+        5.347358
+      ],
+      "angle_deg": [
+        -1.287,
+        -1.281
+      ]
+    },
+    "28": {
+      "name": "right_gripper",
+      "bus": "can1",
+      "faultSta": [
+        0,
+        0
+      ],
+      "mech_pos_rad": [
+        0.525266,
+        0.525266
+      ]
+    }
+  },
+  "enable_sent": false,
+  "right_elbow_final": [
+    0,
+    0
+  ],
+  "complete": true,
+  "ended": "2026-12-12T21:31:01.706313+08:00"
+}

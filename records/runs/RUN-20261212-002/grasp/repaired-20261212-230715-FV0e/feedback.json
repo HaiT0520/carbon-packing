@@ -1,0 +1,185 @@
+{
+  "execution_allowed": false,
+  "first_fault": {
+    "detail": "待命中 /joint_states 不新鲜",
+    "host_ns": 1797088240729895958,
+    "prior_state": "STANDBY"
+  },
+  "joint_times": {
+    "arrival": {
+      "samples": 125,
+      "max_gap_ms": 336.105,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 125,
+      "max_gap_ms": 10.194,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0
+  },
+  "can": {
+    "11": {
+      "samples": 157,
+      "max_gap_ms": 10.288,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "12": {
+      "samples": 157,
+      "max_gap_ms": 10.253,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "13": {
+      "samples": 157,
+      "max_gap_ms": 10.278,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "14": {
+      "samples": 157,
+      "max_gap_ms": 10.316,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "15": {
+      "samples": 157,
+      "max_gap_ms": 10.275,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "16": {
+      "samples": 157,
+      "max_gap_ms": 10.285,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "17": {
+      "samples": 157,
+      "max_gap_ms": 10.265,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "18": {
+      "samples": 157,
+      "max_gap_ms": 10.281,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "21": {
+      "samples": 157,
+      "max_gap_ms": 10.542,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "22": {
+      "samples": 157,
+      "max_gap_ms": 10.587,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "23": {
+      "samples": 157,
+      "max_gap_ms": 10.63,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "24": {
+      "samples": 157,
+      "max_gap_ms": 10.589,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "25": {
+      "samples": 157,
+      "max_gap_ms": 10.508,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "26": {
+      "samples": 157,
+      "max_gap_ms": 10.538,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "27": {
+      "samples": 157,
+      "max_gap_ms": 10.546,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "28": {
+      "samples": 157,
+      "max_gap_ms": 10.548,
+      "backwards": 0,
+      "flagged": 0
+    }
+  },
+  "move_log": {
+    "joint_max_age_ms": 326.0,
+    "tick_max_ms": 101.1,
+    "bridge_warning_age_ms": 249.0
+  },
+  "joint_publishers": null,
+  "move_status": {
+    "samples": 31,
+    "max_gap_ms": 151.057,
+    "backwards": 0
+  },
+  "states": [
+    "LOADING",
+    "ARMING",
+    "SWITCHING",
+    "STANDBY",
+    "FAULT"
+  ],
+  "stamp_gap": {
+    "samples": 31,
+    "max_gap_ms": 151.133,
+    "backwards": 0
+  },
+  "joint_full_trace": {
+    "arrival": {
+      "samples": 1630,
+      "max_gap_ms": 342.311,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 1630,
+      "max_gap_ms": 339.882,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0
+  },
+  "joint_gap_around_fault": [
+    {
+      "relative_ms": -1.373,
+      "arrival_gap_ms": 336.105,
+      "stamp_gap_ms": 10.045,
+      "stamp_age_ms": 326.438
+    },
+    {
+      "relative_ms": 4.063,
+      "arrival_gap_ms": 5.435,
+      "stamp_gap_ms": 329.849,
+      "stamp_age_ms": 2.024
+    }
+  ],
+  "joint_after_fault": {
+    "arrival": {
+      "samples": 629,
+      "max_gap_ms": 342.311,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 629,
+      "max_gap_ms": 339.882,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0
+  }
+}

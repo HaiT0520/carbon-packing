@@ -1,0 +1,11 @@
+{
+  "motors_disabled": true,
+  "robot_stack_exited": true,
+  "fault_free_axes": 16,
+  "post_disable_gap_mm": {
+    "left": 4.606,
+    "right": 5.08
+  },
+  "default_profile": "config/gripper/motion_server.yaml",
+  "default_finger_speed_mm_s": 12.5
+}

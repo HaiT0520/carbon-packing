@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;cursor:none;user-select:none;font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif}
+svg{display:block;width:100vw;height:100vh}
+aside{
+  --tint:hsl(var(--hue) 80% 70%);
+  position:absolute;right:calc(4vmin + var(--pad));top:calc(4vmin + var(--pad));
+  min-width:calc(408 * var(--u));max-width:66vmin;
+  padding:calc(11 * var(--u)) calc(38 * var(--u)) calc(19 * var(--u));
+  border:calc(3.5 * var(--u)) solid #ffffffdf;border-radius:calc(88 * var(--u));
+  background:linear-gradient(155deg,#ffffffed 5%,hsl(var(--hue) 100% 97% / .86) 62%,hsl(var(--hue) 90% 87% / .87));
+  backdrop-filter:blur(6px);
+  color:hsl(var(--hue) 42% 28%);text-align:center;line-height:1.3;
+  box-shadow:inset 0 0 calc(22 * var(--u)) #fff,0 calc(9 * var(--u)) calc(25 * var(--u)) hsl(var(--hue) 45% 25% / .16);
+  animation:arrive .41s both,drift 4s ease-in-out .41s infinite;transform-origin:30% 98%;
+}
+aside::before,aside::after{content:'';position:absolute;left:16%;top:97%;width:calc(30 * var(--u));aspect-ratio:1;border-radius:100%;background:hsl(var(--hue) 90% 94% / .86);border:calc(2.8 * var(--u)) solid #fffe;box-shadow:0 4px 8px #27355716}
+aside::after{left:11%;top:116%;width:calc(14 * var(--u))}
+em{position:absolute;font-style:normal;left:3.5%;top:1.5%;font-size:calc(41 * var(--u));line-height:1;color:var(--tint);text-shadow:0 0 7px white;animation:glitter 2.7s ease-in-out infinite}
+em::after{content:'✦';position:absolute;font-size:50%;top:12%;left:96%;color:#ffbd6c}
+small{display:block;text-align:right;font-weight:600;color:var(--accent);font-size:calc(var(--minor,26) * var(--u));font-variant-numeric:tabular-nums;margin:0 6% 0 auto}
+b{font-size:calc(var(--main,43) * var(--u));display:block;margin:calc(7 * var(--u)) 0;white-space:nowrap;font-family:"Microsoft YaHei", "Noto Sans CJK SC",sans-serif;letter-spacing:.02em}
+small:empty+b{margin-top:calc(25 * var(--u))}
+#detail{font-size:calc(var(--minor,28) * var(--u));color:hsl(var(--hue) 30% 36%);font-weight:500;white-space:nowrap}
+aside[data-state="cheer"] b{font-size:calc(var(--main,43) * 1.19 * var(--u));color:var(--accent)}
+@keyframes arrive{0%{opacity:0;transform:scale(.68)}65%{opacity:1;transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-.65vmin)}}
+@keyframes glitter{50%{transform:scale(.76) rotate(-12deg);opacity:.65}}
+body{position:relative;width:100vmin;height:100vmin;margin:auto}svg{height:100%;width:100%}html{display:grid;min-height:100%;background:#0b1220}

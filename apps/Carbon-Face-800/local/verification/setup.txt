@@ -1,0 +1,24 @@
+3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]
+文件校验通过，共 38 个文件
+test_fast_transition (__main__.DisplayTests.test_fast_transition) ... ok
+test_interrupted_stage (__main__.DisplayTests.test_interrupted_stage) ... ok
+test_invalid_data (__main__.DisplayTests.test_invalid_data) ... ok
+test_local_endpoint (__main__.DisplayTests.test_local_endpoint) ... ok
+test_no_false_success (__main__.DisplayTests.test_no_false_success) ... ok
+test_ordering (__main__.DisplayTests.test_ordering) ... ok
+test_pause_cannot_be_skipped (__main__.DisplayTests.test_pause_cannot_be_skipped) ... ok
+test_preview_matches_server (__main__.DisplayTests.test_preview_matches_server) ... ok
+test_retry_and_summary (__main__.DisplayTests.test_retry_and_summary) ... ok
+test_wait_and_reconnect (__main__.DisplayTests.test_wait_and_reconnect) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.518s
+
+OK
+本机临时端口通过 22 个页面与资源校验，事件推送和状态读取正常
+中文字体 Noto Sans CJK SC
+Google Chrome 159.0.8154.58
+Monitors: 2
+ 0: +*eDP-1 2928/345x1830/215+0+0  eDP-1
+ 1: +HDMI-1-0 1600/88x1600/88+2928+0  HDMI-1-0
+环境检查通过。用 sh start.sh 启动，然后检查实际外屏。

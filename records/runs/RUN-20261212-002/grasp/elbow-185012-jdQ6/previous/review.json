@@ -1,0 +1,133 @@
+{
+  "execution_allowed": false,
+  "reference": "reference.json",
+  "scene": {
+    "frame": "head RGB, projected horizontally onto table",
+    "execution_allowed": false,
+    "table_drop_m": 0.6075248547497417,
+    "edge_angle_deg": 1.3314058160196902,
+    "slope": 0.02324159863350756,
+    "far_m": 0.6532800234203927,
+    "near_inferred_m": 0.06312069422120015,
+    "strips": 25,
+    "far_fit_rms_mm": 1.9414738710703188,
+    "near_outside_view": true,
+    "yellow_visible_surface": {
+      "left_m": 0.01819865599221631,
+      "forward_m": 0.28145302335539757,
+      "above_table_m": 0.08306955214000598,
+      "rgb_clipped": true
+    }
+  },
+  "approaches": {
+    "bend_only": {
+      "clearance_bound_mm": -114.0,
+      "critical_part": "left_gripper",
+      "rear_mm": 37.9,
+      "lateral_mm": 187.6,
+      "end_low_above_table_mm": 163.0,
+      "elbow_back_mm": 7.2,
+      "end_tip_forward_mm": 386.7,
+      "end_tip_tilt_deg": 90.0,
+      "samples_per_segment": 100,
+      "mesh_contacts": [
+        [
+          "left_gripper",
+          "table"
+        ],
+        [
+          "left_gripper_passive_joint",
+          "table"
+        ],
+        [
+          "left_wrist_camera_joint",
+          "table"
+        ],
+        [
+          "left_wrist_pitch",
+          "table"
+        ]
+      ]
+    },
+    "simultaneous": {
+      "clearance_bound_mm": -70.9,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 123.6,
+      "lateral_mm": 300.4,
+      "end_low_above_table_mm": 122.3,
+      "elbow_back_mm": 118.2,
+      "end_tip_forward_mm": 226.4,
+      "end_tip_tilt_deg": 56.0,
+      "samples_per_segment": 100,
+      "mesh_contacts": [
+        [
+          "left_gripper",
+          "table"
+        ],
+        [
+          "left_gripper_passive_joint",
+          "table"
+        ],
+        [
+          "left_wrist_camera_joint",
+          "table"
+        ],
+        [
+          "left_wrist_pitch",
+          "table"
+        ]
+      ]
+    },
+    "tuck_first": {
+      "clearance_bound_mm": -16.0,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 123.6,
+      "lateral_mm": 313.1,
+      "end_low_above_table_mm": 122.3,
+      "elbow_back_mm": 118.2,
+      "end_tip_forward_mm": 226.4,
+      "end_tip_tilt_deg": 56.0,
+      "samples_per_segment": 100,
+      "mesh_contacts": [
+        [
+          "left_gripper",
+          "table"
+        ],
+        [
+          "left_gripper_passive_joint",
+          "table"
+        ],
+        [
+          "left_wrist_camera_joint",
+          "table"
+        ]
+      ]
+    },
+    "rounded_tuck": {
+      "clearance_bound_mm": -15.1,
+      "critical_part": "left_gripper_passive_joint",
+      "rear_mm": 123.6,
+      "lateral_mm": 313.1,
+      "end_low_above_table_mm": 122.3,
+      "elbow_back_mm": 118.2,
+      "end_tip_forward_mm": 226.4,
+      "end_tip_tilt_deg": 56.0,
+      "samples_per_segment": 33,
+      "mesh_contacts": [
+        [
+          "left_gripper",
+          "table"
+        ],
+        [
+          "left_gripper_passive_joint",
+          "table"
+        ],
+        [
+          "left_wrist_camera_joint",
+          "table"
+        ]
+      ]
+    }
+  },
+  "low_elbow_hover": null
+}

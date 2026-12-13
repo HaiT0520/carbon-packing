@@ -1,0 +1,239 @@
+{
+  "sensor_msgs/msg/JointState": {
+    "fields": {
+      "header": "std_msgs/Header",
+      "name": "sequence<string>",
+      "position": "sequence<double>",
+      "velocity": "sequence<double>",
+      "effort": "sequence<double>"
+    },
+    "constants": {}
+  },
+  "robstride_msgs/msg/SafetyStatus": {
+    "fields": {
+      "header": "std_msgs/Header",
+      "level": "uint8",
+      "source": "string",
+      "message": "string",
+      "flags": "uint32"
+    },
+    "constants": {
+      "CRITICAL": 3,
+      "FAULT": 2,
+      "FLAG_BUS_OFF": 1,
+      "FLAG_ESTOP": 262144,
+      "FLAG_INVALID_FRAME": 32,
+      "FLAG_MOTOR_FAULT": 8,
+      "FLAG_POSITION_CLAMPED": 131072,
+      "FLAG_RX_TIMEOUT": 2,
+      "FLAG_SERVO_DROP": 65536,
+      "FLAG_TEMPERATURE_LIMIT": 16,
+      "FLAG_TX_QUEUE_OVERRUN": 4,
+      "OK": 0,
+      "WARNING": 1
+    }
+  },
+  "robstride_msgs/msg/MotionCommand": {
+    "fields": {
+      "header": "std_msgs/Header",
+      "source": "string",
+      "mode": "uint8",
+      "joint_names": "sequence<string>",
+      "position": "sequence<double>",
+      "velocity": "sequence<double>",
+      "effort": "sequence<double>",
+      "kp": "sequence<double>",
+      "kd": "sequence<double>",
+      "timeout_ms": "double"
+    },
+    "constants": {
+      "MODE_CSP": 0,
+      "MODE_MIT": 1
+    }
+  },
+  "robstride_msgs/msg/SourceStatus": {
+    "fields": {
+      "header": "std_msgs/Header",
+      "active_source": "string",
+      "state": "uint8",
+      "state_name": "string",
+      "control_mode": "uint8",
+      "control_mode_name": "string",
+      "names": "sequence<string>",
+      "priorities": "sequence<uint8>",
+      "source_states": "sequence<uint8>",
+      "source_state_names": "sequence<string>",
+      "ms_since_last": "sequence<double>",
+      "rejected_commands": "uint32",
+      "last_reject_reason": "string"
+    },
+    "constants": {
+      "ACTIVE": 1,
+      "FAULT": 4,
+      "IDLE": 0,
+      "MODE_CSP": 0,
+      "MODE_MIT": 1,
+      "PREEMPTING": 2,
+      "SAFE_HOLD": 3
+    }
+  },
+  "robstride_msgs/msg/JointCommand": {
+    "fields": {
+      "header": "std_msgs/Header",
+      "joint_names": "sequence<string>",
+      "position": "sequence<double>",
+      "velocity": "sequence<double>",
+      "effort": "sequence<double>",
+      "stiffness": "sequence<double>",
+      "damping": "sequence<double>"
+    },
+    "constants": {}
+  },
+  "robstride_msgs/srv/SetMode": {
+    "request": {
+      "fields": {
+        "protocol": "uint8",
+        "mode": "uint8",
+        "force": "boolean"
+      },
+      "constants": {
+        "PROTOCOL_CSP": 1,
+        "PROTOCOL_KEEP": 255,
+        "PROTOCOL_MIT": 0
+      }
+    },
+    "response": {
+      "fields": {
+        "ok": "boolean",
+        "message": "string",
+        "actual_protocol": "uint8",
+        "actual_protocol_name": "string",
+        "actual_mode": "uint8",
+        "actual_mode_name": "string",
+        "actual_mode_desc": "string",
+        "mode_group": "string",
+        "controller_active": "boolean",
+        "active_controller": "string",
+        "zero_torque_loaded": "boolean",
+        "hold_loaded": "boolean",
+        "tracking_loaded": "boolean",
+        "csp_monitor_loaded": "boolean",
+        "csp_hold_loaded": "boolean",
+        "csp_tracking_loaded": "boolean",
+        "restart_required": "boolean",
+        "required_launch_args": "string"
+      },
+      "constants": {}
+    }
+  },
+  "robstride_msgs/srv/GetBridgeStatus": {
+    "request": {
+      "fields": {},
+      "constants": {}
+    },
+    "response": {
+      "fields": {
+        "ok": "boolean",
+        "message": "string",
+        "protocol": "uint8",
+        "protocol_name": "string",
+        "mode": "uint8",
+        "mode_name": "string",
+        "mode_desc": "string",
+        "mode_group": "string",
+        "controller_active": "boolean",
+        "active_controller": "string",
+        "zero_torque_loaded": "boolean",
+        "hold_loaded": "boolean",
+        "tracking_loaded": "boolean",
+        "csp_monitor_loaded": "boolean",
+        "csp_hold_loaded": "boolean",
+        "csp_tracking_loaded": "boolean",
+        "active_source": "string",
+        "manual_override": "string",
+        "arbitration_state": "uint8",
+        "arbitration_state_name": "string",
+        "rejected_commands": "int64",
+        "last_reject_reason": "string",
+        "source_names": "sequence<string>",
+        "source_priorities": "sequence<uint8>",
+        "source_states": "sequence<uint8>",
+        "source_state_names": "sequence<string>",
+        "ms_since_last": "sequence<double>",
+        "mit_command_topic": "string",
+        "csp_command_topic": "string",
+        "csp_forwarding_enabled": "boolean",
+        "csp_forwarding_entry": "string",
+        "csp_forwarding_arms": "sequence<string>",
+        "safety_level": "uint8",
+        "safety_level_name": "string",
+        "safety_flags": "uint32",
+        "safety_source": "string",
+        "degrade_enabled": "boolean",
+        "joint_names": "sequence<string>"
+      },
+      "constants": {}
+    }
+  },
+  "robstride_msgs/srv/SetSource": {
+    "request": {
+      "fields": {
+        "source": "string",
+        "mode": "uint8",
+        "hold_ms": "double"
+      },
+      "constants": {
+        "MODE_AUTO": 0,
+        "MODE_HANDOVER": 2,
+        "MODE_LOCK": 1,
+        "MODE_PREEMPT": 3
+      }
+    },
+    "response": {
+      "fields": {
+        "ok": "boolean",
+        "message": "string",
+        "active_source": "string",
+        "manual_override": "string",
+        "override_mode": "uint8",
+        "override_mode_name": "string",
+        "override_remaining_ms": "double",
+        "arbitration_state": "uint8",
+        "arbitration_state_name": "string",
+        "source_online": "boolean",
+        "available_sources": "sequence<string>",
+        "source_states": "sequence<uint8>",
+        "source_state_names": "sequence<string>"
+      },
+      "constants": {}
+    }
+  },
+  "std_srvs/srv/SetBool": {
+    "request": {
+      "fields": {
+        "data": "boolean"
+      },
+      "constants": {}
+    },
+    "response": {
+      "fields": {
+        "success": "boolean",
+        "message": "string"
+      },
+      "constants": {}
+    }
+  },
+  "std_srvs/srv/Trigger": {
+    "request": {
+      "fields": {},
+      "constants": {}
+    },
+    "response": {
+      "fields": {
+        "success": "boolean",
+        "message": "string"
+      },
+      "constants": {}
+    }
+  }
+}

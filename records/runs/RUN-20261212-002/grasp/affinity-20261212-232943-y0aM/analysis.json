@@ -1,0 +1,279 @@
+{
+  "execution_allowed": false,
+  "first_fault": {
+    "detail": "实测关节越界，禁止接管/继续运动：right_elbow_pitch=17.334512，范围 [-0.349066, 2.530727]；请核对姿态和标定",
+    "host_ns": 1797089693393350568,
+    "prior_state": "SUSPENDED"
+  },
+  "joint_times": {
+    "arrival": {
+      "samples": 4864,
+      "max_gap_ms": 51.656,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 4864,
+      "max_gap_ms": 15.44,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 4864,
+      "max_gap_ms": 15.584,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 4864,
+      "max_gap_ms": 15.494,
+      "backwards": 0
+    }
+  },
+  "can": {
+    "11": {
+      "samples": 4864,
+      "max_gap_ms": 72.698,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "12": {
+      "samples": 4865,
+      "max_gap_ms": 78.508,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "13": {
+      "samples": 4865,
+      "max_gap_ms": 85.441,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "14": {
+      "samples": 4865,
+      "max_gap_ms": 85.496,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "15": {
+      "samples": 4865,
+      "max_gap_ms": 79.43,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "16": {
+      "samples": 4865,
+      "max_gap_ms": 75.168,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "17": {
+      "samples": 4865,
+      "max_gap_ms": 75.175,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "18": {
+      "samples": 4865,
+      "max_gap_ms": 77.641,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "21": {
+      "samples": 4863,
+      "max_gap_ms": 73.272,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "22": {
+      "samples": 4863,
+      "max_gap_ms": 78.631,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "23": {
+      "samples": 4864,
+      "max_gap_ms": 85.446,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "24": {
+      "samples": 4864,
+      "max_gap_ms": 85.497,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "25": {
+      "samples": 4864,
+      "max_gap_ms": 76.33,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "26": {
+      "samples": 4864,
+      "max_gap_ms": 75.174,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "27": {
+      "samples": 4864,
+      "max_gap_ms": 75.358,
+      "backwards": 0,
+      "flagged": 0
+    },
+    "28": {
+      "samples": 4864,
+      "max_gap_ms": 75.374,
+      "backwards": 0,
+      "flagged": 0
+    }
+  },
+  "move_log": {
+    "joint_max_age_ms": 11.0,
+    "tick_max_ms": 15.9,
+    "bridge_warning_age_ms": null
+  },
+  "joint_publishers": {
+    "snapshots": 299,
+    "errors": 0,
+    "changes": [
+      {
+        "host_ns": 1797089622397969960,
+        "done_ns": 1797089622398034087,
+        "topic": "/joint_states",
+        "publishers": []
+      },
+      {
+        "host_ns": 1797089629397850016,
+        "done_ns": 1797089629398033883,
+        "topic": "/joint_states",
+        "publishers": [
+          {
+            "node": "/joint_state_broadcaster",
+            "gid": "publisher-1",
+            "type": "sensor_msgs/msg/JointState",
+            "reliability": "RELIABLE"
+          }
+        ]
+      },
+      {
+        "host_ns": 1797089693898073293,
+        "done_ns": 1797089693898117121,
+        "topic": "/joint_states",
+        "publishers": []
+      }
+    ],
+    "peak_discovered": 1
+  },
+  "move_status": {
+    "samples": 974,
+    "max_gap_ms": 83.967,
+    "backwards": 0
+  },
+  "states": [
+    "LOADING",
+    "ARMING",
+    "SWITCHING",
+    "STANDBY",
+    "RUNNING",
+    "DWELL",
+    "SUSPENDED",
+    "FAULT"
+  ],
+  "stamp_gap": {
+    "samples": 974,
+    "max_gap_ms": 65.085,
+    "backwards": 0
+  },
+  "joint_full_trace": {
+    "arrival": {
+      "samples": 6389,
+      "max_gap_ms": 339.877,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 6389,
+      "max_gap_ms": 339.969,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 6389,
+      "max_gap_ms": 339.913,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 6389,
+      "max_gap_ms": 339.926,
+      "backwards": 0
+    }
+  },
+  "state_timeout_ms": 200.0,
+  "timeout_source": "supplied_config",
+  "joint_stalls": [
+    {
+      "host_ns": 1797089641666949840,
+      "gap_ms": 339.877,
+      "samples": [
+        {
+          "age_ms": 0.457,
+          "stamp_delta_ms": 339.969,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.026,
+            "dds_to_reader_ms": 0.18,
+            "reader_to_callback_ms": 0.25
+          }
+        },
+        {
+          "age_ms": 0.28,
+          "stamp_delta_ms": 10.007,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.013,
+            "dds_to_reader_ms": 0.048,
+            "reader_to_callback_ms": 0.219
+          }
+        }
+      ]
+    }
+  ],
+  "joint_gap_around_fault": [
+    {
+      "relative_ms": -35924.815,
+      "arrival_gap_ms": 51.656,
+      "stamp_gap_ms": 10.046,
+      "stamp_age_ms": 41.984
+    },
+    {
+      "relative_ms": -35924.351,
+      "arrival_gap_ms": 0.463,
+      "stamp_gap_ms": 9.947,
+      "stamp_age_ms": 32.501
+    }
+  ],
+  "joint_after_fault": {
+    "arrival": {
+      "samples": 24,
+      "max_gap_ms": 14.754,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 24,
+      "max_gap_ms": 12.446,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 24,
+      "max_gap_ms": 14.819,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 24,
+      "max_gap_ms": 14.739,
+      "backwards": 0
+    }
+  }
+}

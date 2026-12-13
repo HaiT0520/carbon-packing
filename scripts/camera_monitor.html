@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prime Lite · 三路视觉监控</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1118;--panel:#131e29;--line:#273646;--text:#edf4fa;--muted:#8ca3b7;--green:#61e3b0;--amber:#ffc779}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,"Noto Sans CJK SC",sans-serif}main{max-width:1700px;margin:auto;padding:28px 32px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--green);font-weight:700}h1{font-size:27px;margin:5px 0;font-weight:650;letter-spacing:.5px}.sub{color:var(--muted);font-size:13px}.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}button,a.button{border:1px solid var(--line);background:#1b2936;color:var(--text);padding:8px 12px;border-radius:7px;font:inherit;cursor:pointer;text-decoration:none}button:hover,a.button:hover{background:#2a4052}button:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}.summary{display:flex;align-items:center;gap:10px;font-size:13px;margin-right:12px}.dot{height:8px;width:8px;display:inline-block;border-radius:100%;background:var(--green);box-shadow:0 0 12px #61e3b044}.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:18px;align-items:start}.side{display:grid;gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.card-head{padding:15px 18px;display:flex;align-items:center;justify-content:space-between;gap:8px}.title{font-size:16px;font-weight:600}.tag{font-size:11px;color:var(--muted);letter-spacing:1px;margin-bottom:2px}.status{font-size:12px;color:var(--green);white-space:nowrap}.status.bad{color:var(--amber)}.stage{position:relative;background:#05090d;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}.stage img{width:100%;height:100%;object-fit:contain;display:block}.overlay{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;background:#0b1118;color:var(--amber);font-size:15px;padding:25px;text-align:center}.overlay[hidden]{display:none}.stamp{position:absolute;left:12px;top:10px;background:#06110cbb;padding:4px 8px;border-radius:4px;font-size:10px;letter-spacing:2px;color:var(--green)}.warning{position:absolute;bottom:12px;left:12px;background:#382b17e8;color:var(--amber);padding:5px 9px;border-radius:5px;font-size:12px}.warning[hidden]{display:none}.card-foot{padding:12px 16px;display:flex;justify-content:space-between;gap:10px;align-items:center}.metrics{font:12px/1.8 ui-monospace,monospace;color:var(--muted)}.actions{display:flex;gap:7px}.actions button,.actions a{font-size:12px;padding:5px 9px}.side .stage{max-height:31vh}.side .card-head{padding:10px 15px}.side .card-foot{padding:9px 15px}.side .title{font-size:14px}.note{margin-top:18px;background:#111b25;border:1px solid var(--line);padding:14px 18px;border-radius:9px;color:var(--muted);font-size:12px;line-height:1.9}.note strong{color:var(--text);font-weight:500}.footer{display:flex;justify-content:space-between;gap:12px;margin-top:18px;color:#657d92;font-size:11px}.card:fullscreen{display:flex;flex-direction:column;background:var(--bg);border:0;border-radius:0}.card:fullscreen .stage{flex:1;min-height:0;max-height:none;aspect-ratio:auto}.card:fullscreen img{width:100%;height:100%}.card:fullscreen .card-head,.card:fullscreen .card-foot{flex-shrink:0}body.paused .stamp{color:var(--amber)}@media(max-width:850px){main{padding:18px}header{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.side{grid-template-columns:1fr 1fr}.side .stage{max-height:none}.card-foot{flex-wrap:wrap}.side .card-head{flex-wrap:wrap}}@media(max-width:560px){.side{grid-template-columns:1fr}.footer{flex-direction:column}h1{font-size:23px}}
+</style>
+<main>
+ <header><div><div class="eyebrow">PRIME LITE / VISION</div><h1>三路视觉监控</h1><div class="sub">头部视野与双手视野 · 本机实时预览</div></div><div class="toolbar"><div class="summary"><span class="dot" id="dot"></span><span id="summary" role="status">正在连接…</span></div><button id="pause">暂停显示</button><button id="reconnect">刷新画面</button></div></header>
+ <section class="grid" aria-label="三路摄像头"><div id="head-slot"></div><div class="side" id="hands"></div></section>
+ <div class="note"><strong>画面说明</strong>　当前显示彩色图像。头部深度流未启用。A 为右手，B 为左手，按 USB 接口固定。断开后自动重连，离线时不展示旧帧。<br>暂停显示仅暂停本页预览；关闭页面后采集服务仍运行。需要释放摄像头时，在终端执行 <code>python3 scripts/camera_monitor.py stop</code>。</div>
+ <div class="footer"><span>LOCAL ONLY · 画面仅在本机传输 · 不自动录像</span><span id="clock">等待状态更新</span></div>
+</main>
+<script>
+const ids=['head','hand_a','hand_b'];let paused=false,lastStatus=0,states={};
+const names={head:'头部',hand_a:'右手 A',hand_b:'左手 B'};
+for(const id of ids){
+ const card=document.createElement('article');card.className='card';card.id=id;
+ card.innerHTML=`<div class="card-head"><div><div class="tag">${id==='head'?'01 / HEAD RGB':id==='hand_a'?'02 / WRIST A':'03 / WRIST B'}</div><span class="title">${names[id]}</span></div><span class="status">连接中</span></div><div class="stage"><img alt="${names[id]}实时画面"><div class="stamp">LIVE</div><div class="warning" hidden>画面过暗 · 请检查光线或遮挡</div><div class="overlay">正在等待首帧…</div></div><div class="card-foot"><div class="metrics">等待图像数据</div><div class="actions"><a class="button" href="/snapshot/${id}?download=1">截图</a><button class="expand">放大</button></div></div>`;
+ document.getElementById(id==='head'?'head-slot':'hands').append(card);
+ const img=card.querySelector('img');
+ img.onerror=()=>{img.dataset.retry='1'};
+ card.querySelector('.expand').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await card.requestFullscreen()}catch{}};
+}
+function streams(){
+ for(const id of ids) document.querySelector('#'+id+' img').removeAttribute('src');
+ render();
+}
+function render(){let online=0;const healthy=Date.now()-lastStatus<4000;
+ for(const id of ids){const c=states[id],card=document.getElementById(id),status=card.querySelector('.status'),overlay=card.querySelector('.overlay');const live=healthy&&c?.online;
+ const img=card.querySelector('img');
+ if(!live||paused){
+   if(img.hasAttribute('src'))img.removeAttribute('src');
+ }else if(img.dataset.retry||!img.hasAttribute('src')||Number(img.dataset.recoveries)!==c.recoveries){
+   delete img.dataset.retry;
+   img.dataset.recoveries=c.recoveries;
+   img.src='/stream/'+id+'?t='+Date.now();
+ }
+ if(live)online++;
+ status.textContent=live?'● 已连接':'● '+(healthy?'等待连接':'服务离线');status.classList.toggle('bad',!live);
+ overlay.hidden=live&&!paused&&img.naturalWidth>0;overlay.textContent=paused?'显示已暂停':!healthy?'监控服务离线，请重新启动':c?.error||'正在等待首帧…';
+ card.querySelector('.stamp').textContent=paused?'PAUSED':'LIVE';card.querySelector('.warning').hidden=!live||!c?.dark||paused;
+ if(c){card.querySelector('.title').textContent=c.label||names[id];card.querySelector('.metrics').textContent=`${(c.size||[c.width,c.height]).join(' × ')} · ${c.actual_fps.toFixed(1)} fps · ${c.resolved_device}\n累计 ${c.frames.toLocaleString()} 帧 · 恢复 ${c.recoveries||0} 次`;card.querySelector('.metrics').style.whiteSpace='pre-line';card.title=c.device;
+ }
+ }
+ document.getElementById('summary').textContent=`${online} / 3 路在线${paused?' · 显示暂停':''}`;document.getElementById('dot').style.background=online===3?'var(--green)':'var(--amber)';
+}
+document.getElementById('pause').onclick=()=>{paused=!paused;document.body.classList.toggle('paused',paused);document.getElementById('pause').textContent=paused?'恢复显示':'暂停显示';streams()};
+document.getElementById('reconnect').onclick=()=>{streams();poll()};
+async function poll(){try{const r=await fetch('/api/status',{signal:AbortSignal.timeout(2500),cache:'no-store'});if(!r.ok)throw Error();const s=await r.json();
+ for(const c of s.cameras){
+   if(c.frames<states[c.id]?.frames)document.querySelector('#'+c.id+' img').dataset.retry='1';
+ }
+ states=Object.fromEntries(s.cameras.map(c=>[c.id,c]));lastStatus=Date.now();document.getElementById('clock').textContent='状态更新 '+new Date(s.timestamp).toLocaleTimeString('zh-CN',{hour12:false});}catch{}render()}
+poll();setInterval(poll,1000);
+</script>
+</html>

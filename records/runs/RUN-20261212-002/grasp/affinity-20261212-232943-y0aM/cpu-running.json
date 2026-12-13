@@ -1,0 +1,132 @@
+{
+  "time": 1797089651.1502476,
+  "flow": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "jobs": [
+    {
+      "stage": "hardware",
+      "pid": 206766,
+      "name": "ros2",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 3
+    },
+    {
+      "stage": "hardware",
+      "pid": 206835,
+      "name": "bridge_node",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 17
+    },
+    {
+      "stage": "hardware",
+      "pid": 206834,
+      "name": "robot_state_pub",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 14
+    },
+    {
+      "stage": "hardware",
+      "pid": 206833,
+      "name": "ros2_control_no",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 56
+    },
+    {
+      "stage": "move",
+      "pid": 207475,
+      "name": "ros2",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 3
+    },
+    {
+      "stage": "move",
+      "pid": 207521,
+      "name": "lite_ik_node",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 14
+    },
+    {
+      "stage": "move",
+      "pid": 207520,
+      "name": "task_target_ada",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 14
+    },
+    {
+      "stage": "move",
+      "pid": 207519,
+      "name": "gripper_node",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 14
+    },
+    {
+      "stage": "move",
+      "pid": 207518,
+      "name": "move_controller",
+      "masks": [
+        [
+          1
+        ]
+      ],
+      "threads": 21
+    },
+    {
+      "stage": "mcp",
+      "pid": 207610,
+      "name": "ros2",
+      "masks": [
+        [
+          2
+        ]
+      ],
+      "threads": 3
+    },
+    {
+      "stage": "mcp",
+      "pid": 207642,
+      "name": "motion_server",
+      "masks": [
+        [
+          2
+        ]
+      ],
+      "threads": 15
+    }
+  ]
+}

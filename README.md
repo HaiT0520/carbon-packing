@@ -16,9 +16,17 @@ Carbon Large Model 队的物理智能黑客松项目。面向快递驿站同一�
 
 ## 当前进展
 
-截至 2026-12-11 首次归档，已确认项目方向和本阶段范围，已整理比赛资料、机器人组装图解、PhysBrain 参考 Demo 与本机检查脚本。选箱算法、机器人装箱动作和稳固反馈闭环尚未在本仓库形成可运行实现。
+截至 2026 年 12 月 12 日晚，Prime Lite 在摆放多种物品的桌面上识别出黄椒，左爪接近目标，腕部画面显示黄椒进入两指之间。三维复核仍有前后和高度偏差，机器人空载撤回，尚未完成夹取、提升或装箱。
 
-本机 `PhysBrain/model/` 当前只有配置、分词器与说明等参考文件，没有模型权重。服务连通及推理验证由并行调试继续推进，以有时间戳的后续记录为准。
+| 头部相机 · 桌面目标 | 左腕相机 · 夹爪初定位 | Carbon Face · 待机 |
+| --- | --- | --- |
+| ![桌面黄椒](records/runs/RUN-20261212-002/grasp/table-20261212-223416-6Oa6/rgb.jpg) | ![张开的夹爪与黄椒](records/runs/RUN-20261212-002/grasp/near-20261212-223101-jVTc/look-04-first-hand_b.jpg) | ![面屏待机画面](apps/Carbon-Face-800/local/verification/face.png) |
+
+- [视觉定位实测与离线复算](records/runs/RUN-20261212-002/README.md) · [最后一轮侧视测试与停机复盘](records/Prime-Lite-分核实测-20261212-2333.md)
+- [Carbon Face 800](apps/Carbon-Face-800/README.md) 已预设选箱、规划、装箱、检查、补填、复测与完成等阶段的表情和文案。下载[单文件预览](apps/Carbon-Face-800/output/Carbon-Face-Preview.html)后可离线打开。事件测试使用模拟订单，尚未接入真实订单。
+- [16 轴调试台](apps/prime_lite_console/README.md) · [三路相机](docs/三摄像头监控.md) · [原厂夹爪交付](docs/夹爪软件交付.md)。调试台显示范围与晚间 URDF 有差异，详见[归档核对记录](records/runs/RUN-20261212-002/README.md)。
+
+本次视觉定位使用本地 RGB-D 与腕部图像。`PhysBrain/model/` 仅含配置、分词器与说明等参考文件。
 
 ## 阅读入口
 

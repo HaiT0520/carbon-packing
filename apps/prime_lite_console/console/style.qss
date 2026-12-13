@@ -1,0 +1,34 @@
+QWidget { font: 13px "Noto Sans CJK SC","Microsoft YaHei",sans-serif; color:#203952; }
+QMainWindow, #main {background:#edf2f6}
+QFrame#card,QTabWidget::pane {background:white;border:1px solid #dbe5ed;border-radius:10px}
+QFrame#top {background:#10263d;border:none}
+#top QLabel {color:#dfeffa}
+#top #brand {font-size:20px;font-weight:700;color:white}
+#top #tag {background:#194359;border-radius:5px;color:#6cf1d6;padding:5px 10px}
+#title {font-size:15px;font-weight:700;color:#102e48}
+#hint {color:#60788c;font-size:12px}
+#info {background:#e7f7f4;color:#076962;border-radius:6px;padding:6px}
+#warning {background:#fff2de;color:#8d4913;border-radius:6px;padding:5px}
+#fault {color:#b62c3a;background:#ffe7ea;padding:5px;border-radius:4px}
+QPushButton,QComboBox,QDoubleSpinBox,QLineEdit {background:white;border:1px solid #cfdae4;border-radius:6px;min-height:28px;padding:0 7px}
+QPushButton {font-weight:500}
+QComboBox {padding-right:14px}
+QPushButton:hover {background:#e1f5f3;border-color:#4bb5ae}
+QPushButton:pressed {background:#b8e1de}
+QPushButton#action {background:#007d77;color:white;border:1px solid #007d77;font-weight:700;min-height:32px}
+QPushButton#action:hover {background:#006660}
+QPushButton#stop {background:#db3749;border:none;color:white;min-height:38px;padding:0 18px;font-size:16px;font-weight:700}
+QPushButton#stop:hover {background:#be2335}
+QPushButton:disabled,QPushButton#action:disabled,QDoubleSpinBox:disabled {background:#eaf0f4;color:#8395a4;border-color:#dde7ed}
+QTabBar::tab {background:#dfe8ef;padding:8px 12px;border-top-left-radius:6px;border-top-right-radius:6px;color:#536c81}
+QTabBar::tab:selected {background:white;color:#007d77;font-weight:700}
+QTableWidget,QListWidget,QTextBrowser {border:none;background:white;alternate-background-color:#f5f9fb;outline:none;selection-background-color:#d1efec;selection-color:#005c59}
+QTableWidget::item {padding:1px}
+QHeaderView::section {background:#eef4f8;color:#526a80;border:none;font-size:12px;padding:4px 1px}
+QSlider::groove:horizontal {height:5px;background:#dfe8ee;border-radius:2px}
+QSlider::sub-page:horizontal {background:#098e86;border-radius:2px}
+QSlider::handle:horizontal {width:14px;background:#007e77;border-radius:7px;margin:-5px 0}
+QScrollBar:vertical {width:9px;background:#f0f4f7}
+QScrollBar::handle:vertical {background:#afc2ce;min-height:20px;border-radius:4px}
+QScrollBar::add-line:vertical,QScrollBar::sub-line:vertical {height:0}
+QToolTip {background:#10263d;color:white;padding:4px}

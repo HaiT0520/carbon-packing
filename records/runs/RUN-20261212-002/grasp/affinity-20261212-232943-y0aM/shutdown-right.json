@@ -1,0 +1,322 @@
+[
+  {
+    "time": "1797089693.3487103",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "43508"
+  },
+  {
+    "time": "1797089693.3488157",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "33188"
+  },
+  {
+    "time": "1797089693.3490071",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "41628"
+  },
+  {
+    "time": "1797089693.3491464",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "45653"
+  },
+  {
+    "time": "1797089693.3492463",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "34136"
+  },
+  {
+    "time": "1797089693.3589826",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "43511"
+  },
+  {
+    "time": "1797089693.3590736",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "33188"
+  },
+  {
+    "time": "1797089693.3592181",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "41627"
+  },
+  {
+    "time": "1797089693.3593938",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "45655"
+  },
+  {
+    "time": "1797089693.3595893",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "34136"
+  },
+  {
+    "time": "1797089693.368981",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "43515"
+  },
+  {
+    "time": "1797089693.3691669",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "33188"
+  },
+  {
+    "time": "1797089693.3691819",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "41627"
+  },
+  {
+    "time": "1797089693.3693933",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "45656"
+  },
+  {
+    "time": "1797089693.369518",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "34136"
+  },
+  {
+    "time": "1797089693.380843",
+    "id": "24",
+    "temp_C": "0.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "199"
+  },
+  {
+    "time": "1797089693.3809073",
+    "id": "25",
+    "temp_C": "0.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "199"
+  },
+  {
+    "time": "1797089693.3811848",
+    "id": "26",
+    "temp_C": "0.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "199"
+  },
+  {
+    "time": "1797089693.3812506",
+    "id": "27",
+    "temp_C": "0.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "199"
+  },
+  {
+    "time": "1797089693.3827295",
+    "id": "28",
+    "temp_C": "0.0",
+    "fault_bits": "0",
+    "mode": "2",
+    "raw_position": "199"
+  },
+  {
+    "time": "1797089693.4007752",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "45659"
+  },
+  {
+    "time": "1797089693.4008799",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "45659"
+  },
+  {
+    "time": "1797089693.4010472",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "45659"
+  },
+  {
+    "time": "1797089693.4030457",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "43574"
+  },
+  {
+    "time": "1797089693.4031754",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "43574"
+  },
+  {
+    "time": "1797089693.4033391",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "43574"
+  },
+  {
+    "time": "1797089693.404279",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "41592"
+  },
+  {
+    "time": "1797089693.4044423",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "41591"
+  },
+  {
+    "time": "1797089693.404548",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "41591"
+  },
+  {
+    "time": "1797089693.4046965",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "34136"
+  },
+  {
+    "time": "1797089693.4048386",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "34136"
+  },
+  {
+    "time": "1797089693.4050128",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "34136"
+  },
+  {
+    "time": "1797089693.4057007",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "33188"
+  },
+  {
+    "time": "1797089693.4058046",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "33188"
+  },
+  {
+    "time": "1797089693.4060013",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "33188"
+  },
+  {
+    "time": "1797089693.4087007",
+    "id": "24",
+    "temp_C": "26.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "43594"
+  },
+  {
+    "time": "1797089693.4088664",
+    "id": "25",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "33187"
+  },
+  {
+    "time": "1797089693.4089994",
+    "id": "26",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "41582"
+  },
+  {
+    "time": "1797089693.4091432",
+    "id": "27",
+    "temp_C": "31.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "45657"
+  },
+  {
+    "time": "1797089693.4092789",
+    "id": "28",
+    "temp_C": "28.0",
+    "fault_bits": "0",
+    "mode": "0",
+    "raw_position": "34136"
+  }
+]

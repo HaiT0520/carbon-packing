@@ -1,0 +1,52 @@
+{
+  "camera": "hand_b",
+  "size": [
+    640,
+    480
+  ],
+  "grid_width_mm": 85.0,
+  "model": "pinhole_k1_k2",
+  "matrix": [
+    [
+      325.6942197337409,
+      0.0,
+      313.08614960769256
+    ],
+    [
+      0.0,
+      324.3707806483999,
+      246.46394966989138
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion": [
+    -0.30795170995693666,
+    0.08259220743860642,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "training_views": 93,
+  "heldout_views": 24,
+  "excluded": 3,
+  "rms_px": 0.2644149806136916,
+  "heldout_median_px": 0.22854652255773544,
+  "extent_px": [
+    [
+      74.71263122558594,
+      19.918243408203125
+    ],
+    [
+      529.1220092773438,
+      383.5303649902344
+    ]
+  ],
+  "execution_allowed": false,
+  "source": "output/grasp/prep-20261212-220108-OtuN/fit1.json",
+  "width_approximate": true,
+  "note": "Intrinsic estimate only. No wrist-to-tool transform or motion clearance."
+}

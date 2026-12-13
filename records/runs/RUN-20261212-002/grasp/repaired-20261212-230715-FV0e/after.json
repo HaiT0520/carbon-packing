@@ -1,0 +1,45 @@
+{
+  "time": "2026-12-12T23:10:52.105258+08:00",
+  "processes": [
+    {
+      "pid": 71058,
+      "name": "python3"
+    },
+    {
+      "pid": 71965,
+      "name": "python3"
+    }
+  ],
+  "camera_handles": [
+    {
+      "pid": 71965,
+      "device": "/dev/video8"
+    },
+    {
+      "pid": 71965,
+      "device": "/dev/video10"
+    },
+    {
+      "pid": 71965,
+      "device": "/dev/video2"
+    }
+  ],
+  "listening": [
+    "127.0.0.1:8770"
+  ],
+  "locks": [
+    "71965 ~/\\xe7\\x89\\xa9\\xe7\\x90\\x86\\xe6\\x99\\xba\\xe8\\x83\\xbd\\xe9\\xbb\\x91\\xe5\\xae\\xa2\\xe6\\x9d\\xbe/output/camera-monitor/capture.lock",
+    "71043 /run/user/1000/prime-lite-console.lock"
+  ],
+  "can_rx_registrations": 0,
+  "tx_before": {
+    "can1": 550772,
+    "can0": 550776
+  },
+  "tx_after": {
+    "can1": 550772,
+    "can0": 550776
+  },
+  "both_tx_unchanged": true,
+  "execution_allowed": false
+}

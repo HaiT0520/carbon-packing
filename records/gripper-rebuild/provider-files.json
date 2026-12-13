@@ -1,0 +1,14 @@
+[
+  {
+    "path": "/home/zcrcomputer/Projects/lite_hackthon_repo/lite_ws/src/lite_mcp_server/service_as_policy/gripper.py",
+    "sha256": "818301860d5d8f5ba4d888b4adcf66e5280992547a14bcb71d87eb440aa96f72"
+  },
+  {
+    "path": "/home/zcrcomputer/Projects/lite_hackthon_repo/lite_ws/src/lite_mcp_server/scripts/verify_gripper_on_robot.py",
+    "sha256": "3378aa4c5d2f7836d0b59fc68caf6aede0e1fe0e71c9982c5096cda315a9a20d"
+  },
+  {
+    "path": "/home/zcrcomputer/Projects/lite_hackthon_repo/lite_ws/src/lite_mcp_server/config/motion_server.yaml",
+    "sha256": "00e8b1a76e92def87aa607e19be7a55fbacf63e91b7f8643860bc946bf87cde9"
+  }
+]

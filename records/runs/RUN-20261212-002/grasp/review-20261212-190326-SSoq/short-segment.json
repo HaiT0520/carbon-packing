@@ -1,0 +1,26 @@
+{
+  "geometry": {
+    "clearance_bound_mm": 113.8,
+    "critical_part": "left_wrist_camera_joint",
+    "rear_mm": 38.1,
+    "lateral_mm": 187.6,
+    "end_low_above_table_mm": -182.8,
+    "elbow_back_mm": 8.8,
+    "end_tip_forward_mm": 12.2,
+    "end_tip_tilt_deg": 1.5
+  },
+  "samples": 41,
+  "collision_pairs": 202,
+  "predicted_tip_delta_mm": [
+    -1.32,
+    -1.15,
+    -0.71
+  ],
+  "ruckig": {
+    "duration_s": 1.73084,
+    "peak_rad_s": 0.075,
+    "peak_rad_s2": 0.15
+  },
+  "interpolation": "vendor joint_linear",
+  "execution_allowed": false
+}

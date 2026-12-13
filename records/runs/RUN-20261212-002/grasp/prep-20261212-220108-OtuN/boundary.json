@@ -1,0 +1,130 @@
+{
+  "mode": "read-only frames with simulated poses, no calls to MCP",
+  "results": [
+    {
+      "counters": {
+        "head": 90480,
+        "hand_b": 90602
+      },
+      "head": {
+        "center": [
+          315.32685560053983,
+          409.8148448043185
+        ],
+        "box": [
+          282,
+          366,
+          72,
+          82
+        ]
+      },
+      "age_ms": {
+        "head": 36.12862400038284,
+        "hand_b": 48.13018399843713
+      },
+      "decision": {
+        "action": "next_checked_segment",
+        "head_ok": true,
+        "wrist": {
+          "state": "lost_or_ambiguous"
+        },
+        "correction": null,
+        "execution_allowed": false,
+        "predicted_static_Nm": 1.8452249471296316
+      }
+    },
+    {
+      "counters": {
+        "head": 90482,
+        "hand_b": 90604
+      },
+      "head": {
+        "center": [
+          315.69753250198994,
+          409.83576545502785
+        ],
+        "box": [
+          282,
+          366,
+          72,
+          82
+        ]
+      },
+      "age_ms": {
+        "head": 26.645998000953114,
+        "hand_b": 39.64674000311061
+      },
+      "decision": {
+        "action": "next_checked_segment",
+        "head_ok": true,
+        "wrist": {
+          "state": "lost_or_ambiguous"
+        },
+        "correction": null,
+        "execution_allowed": false,
+        "predicted_static_Nm": 2.2380041508208732
+      }
+    },
+    {
+      "counters": {
+        "head": 90484,
+        "hand_b": 90606
+      },
+      "head": {
+        "center": [
+          315.3895697522816,
+          409.4078226857888
+        ],
+        "box": [
+          282,
+          366,
+          72,
+          82
+        ]
+      },
+      "age_ms": {
+        "head": 27.586206000472885,
+        "hand_b": 42.58696400246117
+      },
+      "decision": {
+        "action": "next_checked_segment",
+        "head_ok": true,
+        "wrist": {
+          "state": "lost_or_ambiguous"
+        },
+        "correction": null,
+        "execution_allowed": false,
+        "predicted_static_Nm": 2.9159307836040433
+      }
+    }
+  ],
+  "historical_wrist": {
+    "hover": {
+      "state": "left_overlap",
+      "edges": [
+        203,
+        419
+      ],
+      "patch": {
+        "center": [
+          217.02962085308056,
+          361.77369668246445
+        ],
+        "box": [
+          200,
+          344,
+          34,
+          45
+        ]
+      },
+      "dx_px": -93.97,
+      "rectified_px": [
+        -101.02697912997652,
+        370.59865025095996
+      ]
+    },
+    "aligned": {
+      "state": "lost_or_ambiguous"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+...........................BUS-OFF injected: {'left': '服务受理', 'right': '服务受理'} 锁定 · 失能未确认 {'left_shoulder_pitch': '已确认失能', 'left_shoulder_roll': '已确认失能', 'left_shoulder_yaw': '已确认失能', 'left_elbow_pitch': '已确认失能', 'left_wrist_yaw': '已确认失能', 'left_wrist_roll': '已确认失能', 'left_wrist_pitch': '已确认失能', 'right_shoulder_pitch': '失能未确认', 'right_shoulder_roll': '失能未确认', 'right_shoulder_yaw': '失能未确认', 'right_elbow_pitch': '失能未确认', 'right_wrist_yaw': '失能未确认', 'right_wrist_roll': '失能未确认', 'right_wrist_pitch': '失能未确认'}
+....FK max error (m) 2.237726045655905e-16
+...........................
+58 passed in 5.21s

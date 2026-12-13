@@ -1,0 +1,79 @@
+{
+  "execution_allowed": false,
+  "source": "slow-20261212-212038-loys",
+  "samples": 398,
+  "closest_lateral": {
+    "time_s": 10.947,
+    "lateral_mm": -0.25,
+    "short_mm": 25.86,
+    "above_mm": 106.74,
+    "static_Nm": 2.645,
+    "clamps": 0
+  },
+  "furthest_crossing": {
+    "time_s": 16.339,
+    "lateral_mm": -64.15,
+    "short_mm": 1.6,
+    "above_mm": 107.61,
+    "static_Nm": 3.767,
+    "clamps": 0
+  },
+  "peak_static_Nm": 4.683,
+  "last": {
+    "time_s": 20.889,
+    "lateral_mm": -23.7,
+    "short_mm": -38.83,
+    "above_mm": 105.06,
+    "static_Nm": 4.673,
+    "clamps": 5
+  },
+  "head_before": {
+    "center": [
+      348.4278519264669,
+      428.6769075799547
+    ],
+    "box": [
+      312,
+      381,
+      75,
+      88
+    ]
+  },
+  "head_after": {
+    "center": [
+      366.2251104756954,
+      387.44554198076423
+    ],
+    "box": [
+      332,
+      342,
+      73,
+      88
+    ]
+  },
+  "other_wrist_examples": {
+    "grasp/elbows-20261212-205735-Z5me/hover-hand_b.jpg": {
+      "state": "left_overlap",
+      "edges": [
+        203,
+        419
+      ],
+      "patch": {
+        "center": [
+          217.02962085308056,
+          361.77369668246445
+        ],
+        "box": [
+          200,
+          344,
+          34,
+          45
+        ]
+      },
+      "dx_px": -93.97
+    },
+    "grasp/elbows-20261212-205735-Z5me/aligned-hand_b.jpg": {
+      "state": "lost_or_ambiguous"
+    }
+  }
+}

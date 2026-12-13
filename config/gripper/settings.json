@@ -1,0 +1,12 @@
+{
+  "default_gap_mm": 5.0,
+  "max_gap_mm": 94.0,
+  "torque_limit_Nm": 0.25,
+  "current_limit_A": 1.0,
+  "control_chain": "vendor MCP -> gripper_node -> lite_move_controller -> lite_bridge -> lite_driver",
+  "default_profile": "motion_server.yaml",
+  "validated_profile": "profiles/verified-12.5mm-s.yaml",
+  "validated_finger_speed_mm_s": 12.5,
+  "validation_result": "output/prime-lite/gripper-speed12.5-retest-20261212/result.json",
+  "speed_approved_by_user": true
+}
