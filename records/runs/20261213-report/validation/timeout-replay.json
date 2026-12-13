@@ -1,0 +1,70 @@
+{
+  "source": "joint-times.csv",
+  "mode": "offline comparison only",
+  "live_config_changed": false,
+  "hardware_started": false,
+  "joint_times": {
+    "arrival": {
+      "samples": 1638,
+      "max_gap_ms": 342.252,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 1638,
+      "max_gap_ms": 340.019,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 1638,
+      "max_gap_ms": 339.976,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 1638,
+      "max_gap_ms": 342.202,
+      "backwards": 0
+    }
+  },
+  "max_age_at_callback_ms": 332.798,
+  "comparison": {
+    "200": {
+      "gaps_over_threshold": 1,
+      "callbacks_older_than_threshold": 1,
+      "events": [
+        {
+          "host_ns": 1797134330260148145,
+          "gap_ms": 342.252,
+          "samples": [
+            {
+              "age_ms": 332.798,
+              "stamp_delta_ms": 9.978,
+              "sequence_delta": 1,
+              "delivery": {
+                "header_to_dds_ms": 0.058,
+                "dds_to_reader_ms": 332.371,
+                "reader_to_callback_ms": 0.37
+              }
+            },
+            {
+              "age_ms": 0.33,
+              "stamp_delta_ms": 340.019,
+              "sequence_delta": 1,
+              "delivery": {
+                "header_to_dds_ms": 0.014,
+                "dds_to_reader_ms": 0.085,
+                "reader_to_callback_ms": 0.23
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "3000": {
+      "gaps_over_threshold": 0,
+      "callbacks_older_than_threshold": 0,
+      "events": []
+    }
+  }
+}

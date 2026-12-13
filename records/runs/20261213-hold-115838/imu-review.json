@@ -1,0 +1,22 @@
+{
+  "source": "D435i IIO, aligned median depth, floor region x520:1060 y45:270",
+  "samples": 40,
+  "norm": 9.70214482842526,
+  "unit_up": [
+    -0.018825616343602393,
+    -0.7292967963660518,
+    -0.6839384321556269
+  ],
+  "floor_distance_m": 1.0759178810997911,
+  "floor_rms_mm": 6.990871188134703,
+  "floor_count": 3848,
+  "floor_total": 7588,
+  "floor_angle_deg": 0.26697426245118566,
+  "urdf_angle_deg": 2.1309590647685206,
+  "floor_normal": [
+    -0.0146668171572331,
+    -0.7307827619900774,
+    -0.6824525179473158
+  ],
+  "applied": false
+}

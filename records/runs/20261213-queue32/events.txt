@@ -1,0 +1,26 @@
+硬件日志节选，方括号内为 Unix 时间戳，单位秒。
+[ros2_control_node-1] [WARN] [1797135280.432845711] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-1] [INFO] [1797135280.620959880] [lite_driver]: SocketCanBus opened on 'can1' (fd=59, ifindex=29)
+[ros2_control_node-1] [INFO] [1797135280.626854535] [resource_manager]: Successful 'activate' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797135280.634396724] [lite_driver]: SocketCanBus opened on 'can2' (fd=62, ifindex=30)
+[ros2_control_node-1] [INFO] [1797135280.639611474] [resource_manager]: Successful 'activate' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797135316.333193958] [lite_driver]: 运行期已失能电机（8 台）
+[ros2_control_node-1] [INFO] [1797135317.663182783] [lite_driver]: 运行期已失能电机（8 台）
+[ros2_control_node-1] [INFO] [1797135317.909027115] [resource_manager]: Successful 'shutdown' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797135317.909063204] [resource_manager]: Successful 'shutdown' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [ERROR] [1797135317.910869835] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+[ros2_control_node-1] [ERROR] [1797135317.911051916] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+
+流程记录节选，时间为北京时间。
+2026-12-13T12:14:29+08:00
+2026-12-13T12:14:30.255100 离线依赖、配置、映射、预览与上次静态碰撞检查通过。没有启动。
+2026-12-13T12:14:39.843886 启动观察窗口 3000 ms，接管时与运行中保留原厂 200 ms 反馈要求
+2026-12-13T12:14:39.897470 16 轴硬件启动中
+2026-12-13T12:15:08.032418 等待 Move 待命
+2026-12-13T12:15:08.038820 Move 启动前确认连续新帧，恢复运行期反馈监测 200 ms
+2026-12-13T12:15:10.729965 开始原厂失能，请保持支撑
+2026-12-13T12:15:10.731239 整机收工中
+2026-12-13T12:15:21.213927 驱动已报告失能
+can2 已关闭
+can1 已关闭
+2026-12-13T12:15:22+08:00

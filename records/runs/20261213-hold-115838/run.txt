@@ -1,0 +1,71 @@
+2026-12-13T11:58:26+08:00
+hold.py: 成功
+still.py: 成功
+verify.py: 成功
+env-local.sh: 成功
+hardware.sh: 成功
+run.sh: 成功
+can2.urdf: 成功
+console/__init__.py: 成功
+console/standby.py: 成功
+console/startup_profile.py: 成功
+console/vendor_stack.py: 成功
+affinity.json: 成功
+2026-12-13T11:58:27.777518 离线依赖、配置、映射、预览与上次静态碰撞检查通过。没有启动。
+can2 11 9E423BC000203008
+can2 12 AF5438009023B703
+can2 13 BC6938009023B711
+can2 14 5D6E38009023B711
+can2 15 5CA038001C44390E
+can2 16 763038001C443916
+can2 17 2D2938001473B711
+can2 18 B559380014223618
+can1 21 70793020A0133303
+can1 22 472338009023B710
+can1 23 6E6A38009023B711
+can1 24 3C4238009023B703
+can1 25 AC7438001473B719
+can1 26 064F38001473B710
+can1 27 B25D38001C443914
+can1 28 243038001C443916
+11 left_shoulder_pitch [0, 0] [1.691091, 1.690942]
+24 right_elbow_pitch [0, 0] [4.789625, 4.789701]
+12 left_shoulder_roll [0, 0] [2.934007, 2.93416]
+13 left_shoulder_yaw [0, 0] [0.733281, 0.733204]
+14 left_elbow_pitch [0, 0] [4.481065, 4.481218]
+15 left_wrist_yaw [0, 0] [2.712127, 2.712127]
+16 left_wrist_roll [0, 0] [0.574303, 0.574303]
+17 left_wrist_pitch [0, 0] [2.627759, 2.627709]
+18 left_gripper [0, 0] [4.822588, 4.822638]
+21 right_shoulder_pitch [0, 0] [3.108142, 3.108093]
+22 right_shoulder_roll [0, 0] [3.780113, 3.780036]
+23 right_shoulder_yaw [0, 0] [2.699384, 2.699269]
+25 right_wrist_yaw [0, 0] [1.093481, 1.093629]
+26 right_wrist_roll [0, 0] [3.121009, 3.120811]
+27 right_wrist_pitch [0, 0] [5.189061, 5.189012]
+28 right_gripper [0, 0] [0.525662, 0.525613]
+{"ok": true, "items": [{"iface": "can2", "exists": true, "up": true, "state": "ERROR-ACTIVE", "bitrate": "1000000", "ok": true, "brought_up_by": null}, {"iface": "can1", "exists": true, "up": true, "state": "ERROR-ACTIVE", "bitrate": "1000000", "ok": true, "brought_up_by": null}], "bitrate": "1000000", "ifaces": ["can2", "can1"]}
+16 台读取完成。核验姿态后即启动硬件，继续保持支撑。
+2026-12-13T11:58:38.607416 16 轴硬件启动中
+2026-12-13T11:58:50.218472 开始原厂失能，请保持支撑
+2026-12-13T11:58:50.218677 整机收工中
+2026-12-13T11:59:07.751715 驱动已报告失能
+Traceback (most recent call last):
+  File "~/.calib/dsh_calib_4/ready16/hold.py", line 137, in <module>
+    session.activate()
+  File "~/Projects/prime_lite_console/console/grip_worker.py", line 91, in activate
+    api = self.stack.start(base, h, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.calib/dsh_calib_4/ready16/console/vendor_stack.py", line 124, in start
+    self.check()
+  File "~/.calib/dsh_calib_4/ready16/console/vendor_stack.py", line 84, in check
+    self.cancel()
+  File "~/.calib/dsh_calib_4/ready16/hold.py", line 108, in watch
+    if tr.last_joint_ns:require(time.monotonic_ns()-tr.last_joint_ns<=200000000,'JointState expired')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Projects/prime_lite_console/console/model.py", line 23, in require
+    raise ValueError(message)
+ValueError: JointState expired
+can2 已关闭
+can1 已关闭
+2026-12-13T11:59:09+08:00

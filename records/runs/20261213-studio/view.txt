@@ -1,0 +1,15 @@
+Isolated test http://127.0.0.1:36503
+[800,800,"idle","idle","",""]
+touch ["shy","0.9924817465750656","哎呀，被发现啦～"]
+[800,800,"think","think","我会轻轻放好～","约 7 秒"]
+[800,800,"joy","joy","物品都放好啦！",""]
+[800,800,"surprise","surprise","咦，有点松！",""]
+[800,800,"worry","worry","咦，有点松！",""]
+[800,800,"think","think","再垫稳一点～",""]
+[800,800,"joy","joy","稳稳的！",""]
+[800,800,"cheer","cheer","装箱完成啦！",""]
+[800,800,"summary","summary","都装好啦～",""]
+OK - returned to idle
+["画屏工作室 · Carbon Face",27,8]
+OK - full editor
+OK - sandbox

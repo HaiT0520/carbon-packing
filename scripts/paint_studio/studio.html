@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画屏工作室 · Carbon Face</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="studio.css"></head>
+<body>
+<header><div class="brand"><img src="mark.svg"><div>画屏工作室<small>CARBON FACE</small></div></div>
+<nav><button data-page="home">面屏控制</button><button data-page="design">角色编辑</button><button data-page="flow">装箱联动</button><button data-page="debug">事件调试</button></nav>
+<div id="online" class="lamp">正在连接</div></header>
+<main id="home">
+<section class="view card"><div class="line"><h2>实时画面</h2><span class="size">800 × 800</span></div>
+<div id="monitor"><iframe id="mirror" src="/face?mirror=1" title="点击预览触发害羞"></iframe></div>
+<div class="line"><span class="lamp" id="now">待机</span><span id="source">等待上游事件</span></div>
+<div class="playbar"><select id="branch" aria-label="排练脚本"></select><button id="demo">▷ 排练上屏</button><button id="back">恢复真实</button></div>
+</section>
+<div class="right">
+<section class="card"><div class="line"><h2>表情快切</h2><span>点击即上屏 · 自动恢复</span></div>
+<div id="faces"></div>
+<div class="line message"><input id="words" placeholder="临时气泡，留空使用默认文案" maxlength="80"><button class="primary" id="say">发送气泡</button><button id="clear">撤回</button></div>
+</section>
+<section class="card"><div class="line"><h2>触摸互动</h2><label>触摸害羞<input type="checkbox" data-cfg="touch"></label></div>
+<div class="touch"><div><span id="device">触屏检测中</span> · <span id="count">0 次</span></div><button id="try" class="rose">♡ 模拟触摸</button></div>
+<div class="line settings"><input id="shyText" aria-label="害羞文案" maxlength="60" placeholder="害羞时说什么？"><label>时长<input id="seconds" type="range" step=".5" min="1" max="8"><span id="duration"></span></label></div>
+</section>
+<section class="card"><div class="line"><h2>功能开关</h2><span id="saved">本机自动保存</span></div>
+<div id="toggles"><label>自然眨眼<input type="checkbox" data-cfg="blink"></label><label>视线移动<input type="checkbox" data-cfg="gaze"></label><label>文案气泡<input type="checkbox" data-cfg="bubble"></label><label>跟随装箱<input type="checkbox" data-cfg="follow"></label><label>读取动作日志<input type="checkbox" data-cfg="logs"></label></div></section>
+</div></main>
+<section hidden id="design"><iframe id="editor" title="Carbon Face 全功能编辑器"></iframe></section>
+<main id="flow" hidden><section class="card">
+<div class="line"><h1>事件与表情</h1><button id="reset">载入原始规则</button><button class="primary" id="apply">保存全部规则</button></div>
+<p>文案留空沿用原始内容。可插入 {stage}、{action}、{item}、{done}、{total}。异常提示优先显示。</p>
+<div class="rule headings"><b>流程节点</b><b>表情</b><b>气泡文案</b><b>试播</b></div><div id="rules"></div>
+</section><aside class="card"><h2>实时接入</h2><p id="feed"></p><h3>HTTP · 标准事件</h3><code>POST /api/events</code>
+<h3>HTTP · 阶段简写</h3><code>POST /api/packing</code>
+<p>用 phase 指定 start、select、plan、pack、place、check、rework、recheck、done 或 error。</p>
+<h3>Python · 异步客户端</h3><code>~/Carbon-Face-800/face/face_client.py</code>
+<h3>文件 · 追加 JSON 行</h3><code>物理智能黑客松/records/packing-events.jsonl</code>
+<h3>真机 · 只读状态</h3><p>跟随本机抓取与调试台新增的日志。只作动作提示，装箱成功须由上游确认。关闭跟随仍接收订单，恢复后显示最新进度。</p>
+<button data-goto="debug">打开事件调试 →</button></aside></main>
+<main id="debug" hidden>
+<section class="card"><div class="line"><h1>模拟事件</h1><span class="tag">隔离测试 · 不上屏</span></div>
+<div class="line"><select id="sample" aria-label="选择测试事件"></select><button id="next">下一步</button><button id="test" class="primary">测试事件</button></div>
+<textarea aria-label="事件参数" id="payload" spellcheck="false"></textarea><pre id="result">先发送开始订单，再逐步推进。</pre>
+<div class="line"><button id="copy">复制 HTTP 示例</button><button id="download">导出日志</button></div>
+</section>
+<section class="card"><div class="line"><h2>上屏与接入记录</h2><span>最近 70 条</span></div>
+<p id="health"></p><div id="history"></div></section></main>
+<div id="toast" hidden role="status"></div><script src="/traces.js"></script><script src="/studio.js"></script></body></html>

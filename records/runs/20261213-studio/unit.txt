@@ -1,0 +1,12 @@
+test_alias (test_hub.StudioTest.test_alias) ... ok
+test_async_adapter (test_hub.StudioTest.test_async_adapter) ... ok
+test_priority (test_hub.StudioTest.test_priority) ... ok
+test_readonly (test_hub.StudioTest.test_readonly) ... ok
+test_rule (test_hub.StudioTest.test_rule) ... ok
+test_sim_isolation (test_hub.StudioTest.test_sim_isolation) ... ok
+test_touch (test_hub.StudioTest.test_touch) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.535s
+
+OK

@@ -1,0 +1,2 @@
+[move_controller_node-1] [WARN] [1797135312.980074802] [lite_move_controller]: 桥状态回读单次失活（age=335 ms > 200 ms，阶段=IN_FLIGHT，最近 RTT=1.0 ms，seq=15）：告警并继续运行（10 s 内再次失活将降级进入保持状态）
+[move_controller_node-1] [ERROR] [1797135313.426285179] [lite_move_controller]: 桥状态回读在 10 s 内连续失活两次（age=383 ms > 200 ms，阶段=IN_FLIGHT，最近 RTT=1.0 ms，seq=18）→ 降级进入保持状态

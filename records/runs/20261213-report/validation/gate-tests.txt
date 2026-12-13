@@ -1,0 +1,1 @@
+Validated startup 3000ms, fresh data 200ms, active 200ms. Replayed 1638 samples, excluded 1 stale frame.

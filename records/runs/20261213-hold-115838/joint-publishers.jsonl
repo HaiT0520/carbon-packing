@@ -1,0 +1,117 @@
+{"host_ns": 1797134318778449451, "done_ns": 1797134318778522626, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134319028397511, "done_ns": 1797134319028443808, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134319278482798, "done_ns": 1797134319278522023, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134319528432543, "done_ns": 1797134319528478426, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134319778594751, "done_ns": 1797134319778636182, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134320028464357, "done_ns": 1797134320028502561, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134320278489586, "done_ns": 1797134320278541868, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134320528497592, "done_ns": 1797134320528556911, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134320778382606, "done_ns": 1797134320778428124, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134321028452504, "done_ns": 1797134321028498210, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134321278405105, "done_ns": 1797134321278447772, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134321528401256, "done_ns": 1797134321528448614, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134321778463144, "done_ns": 1797134321778513338, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134322028423267, "done_ns": 1797134322028486091, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134322278495081, "done_ns": 1797134322278552216, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134322528401855, "done_ns": 1797134322528474165, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134322778537154, "done_ns": 1797134322778595366, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134323028445180, "done_ns": 1797134323028502825, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134323278568354, "done_ns": 1797134323278630691, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134323528446554, "done_ns": 1797134323528524261, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134323778457733, "done_ns": 1797134323778524826, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134324028417084, "done_ns": 1797134324028484918, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134324278495841, "done_ns": 1797134324278590225, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134324528429746, "done_ns": 1797134324528508503, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134324778443729, "done_ns": 1797134324778513146, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134325028474250, "done_ns": 1797134325028526890, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134325278416050, "done_ns": 1797134325278481271, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134325528469808, "done_ns": 1797134325528535303, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134325778565384, "done_ns": 1797134325778627163, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134326028401195, "done_ns": 1797134326028472106, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134326278445371, "done_ns": 1797134326278513127, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134326528455854, "done_ns": 1797134326528507954, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134326778542293, "done_ns": 1797134326778601728, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134327028443323, "done_ns": 1797134327028500084, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134327278420328, "done_ns": 1797134327278468967, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134327528456107, "done_ns": 1797134327528535411, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134327778457147, "done_ns": 1797134327778693109, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134328028269755, "done_ns": 1797134328028419016, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134328278271885, "done_ns": 1797134328278432142, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134328528271434, "done_ns": 1797134328528410342, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134328778268689, "done_ns": 1797134328778403848, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134329028272165, "done_ns": 1797134329028416759, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134329278230246, "done_ns": 1797134329278388779, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134329528272569, "done_ns": 1797134329528449687, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134329778273120, "done_ns": 1797134329778446309, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134330028409151, "done_ns": 1797134330028579415, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134330278502990, "done_ns": 1797134330278656613, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134330528271009, "done_ns": 1797134330528434771, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134330778296158, "done_ns": 1797134330778464031, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134331028269960, "done_ns": 1797134331028413966, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134331278274129, "done_ns": 1797134331278443979, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134331528275572, "done_ns": 1797134331528424393, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134331778572847, "done_ns": 1797134331778730295, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134332028269744, "done_ns": 1797134332028415815, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134332278313671, "done_ns": 1797134332278469843, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134332528271056, "done_ns": 1797134332528421962, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134332778269179, "done_ns": 1797134332778422575, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134333028269447, "done_ns": 1797134333028411847, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134333278274001, "done_ns": 1797134333278409915, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134333528295098, "done_ns": 1797134333528434375, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134333778269499, "done_ns": 1797134333778431471, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134334028339514, "done_ns": 1797134334028530835, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134334278271144, "done_ns": 1797134334278419473, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134334528272534, "done_ns": 1797134334528463331, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134334778274797, "done_ns": 1797134334778425330, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134335028269158, "done_ns": 1797134335028419934, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134335278270042, "done_ns": 1797134335278420683, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134335528272325, "done_ns": 1797134335528451697, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134335778272929, "done_ns": 1797134335778451384, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134336028270545, "done_ns": 1797134336028453523, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134336278270502, "done_ns": 1797134336278419779, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134336528270523, "done_ns": 1797134336528443231, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134336778269889, "done_ns": 1797134336778419988, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134337028278080, "done_ns": 1797134337028461628, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134337278242692, "done_ns": 1797134337278387941, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134337528270287, "done_ns": 1797134337528446799, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134337778274941, "done_ns": 1797134337778431225, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134338028271198, "done_ns": 1797134338028417432, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134338278271953, "done_ns": 1797134338278435856, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134338528309535, "done_ns": 1797134338528460185, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134338778269512, "done_ns": 1797134338778416166, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134339028312303, "done_ns": 1797134339028471064, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134339278272593, "done_ns": 1797134339278439385, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134339528271528, "done_ns": 1797134339528405782, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134339778270241, "done_ns": 1797134339778426116, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134340028275283, "done_ns": 1797134340028425616, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134340278269726, "done_ns": 1797134340278417791, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134340528244016, "done_ns": 1797134340528393325, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134340778271288, "done_ns": 1797134340778418302, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134341028337331, "done_ns": 1797134341028503294, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134341278271398, "done_ns": 1797134341278462516, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134341528270626, "done_ns": 1797134341528422887, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134341778270997, "done_ns": 1797134341778402150, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134342028268506, "done_ns": 1797134342028407288, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134342278278728, "done_ns": 1797134342278441012, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134342528328641, "done_ns": 1797134342528491975, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134342778269948, "done_ns": 1797134342778455367, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134343028279685, "done_ns": 1797134343028464209, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134343278269130, "done_ns": 1797134343278411802, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134343528269330, "done_ns": 1797134343528408106, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134343778270416, "done_ns": 1797134343778419709, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134344028414556, "done_ns": 1797134344028609665, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134344278271891, "done_ns": 1797134344278443145, "topic": "/joint_states", "publishers": [{"node": "/joint_state_broadcaster", "gid": "publisher-1", "type": "sensor_msgs/msg/JointState", "reliability": "RELIABLE"}]}
+{"host_ns": 1797134344528365445, "done_ns": 1797134344528410786, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134344778371965, "done_ns": 1797134344778420311, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134345028397463, "done_ns": 1797134345028437350, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134345278611125, "done_ns": 1797134345278665235, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134345528654890, "done_ns": 1797134345528698961, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134345778494721, "done_ns": 1797134345778536026, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134346028484751, "done_ns": 1797134346028535082, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134346278527488, "done_ns": 1797134346278579783, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134346528503600, "done_ns": 1797134346528551981, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134346778583285, "done_ns": 1797134346778625237, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134347028378105, "done_ns": 1797134347028430558, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134347278575951, "done_ns": 1797134347278623453, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134347528558488, "done_ns": 1797134347528606000, "topic": "/joint_states", "publishers": []}
+{"host_ns": 1797134347778508688, "done_ns": 1797134347778559042, "topic": "/joint_states", "publishers": []}

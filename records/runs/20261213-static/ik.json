@@ -1,0 +1,75 @@
+{
+  "execution_allowed": false,
+  "scope": "nominal IK only, no collision or return check",
+  "urdf": "lite_000_asm",
+  "target": {
+    "center_world": [
+      0.03415,
+      -0.41164,
+      0.4338737892819186
+    ],
+    "z_top": 0.46769378928191857,
+    "z_table": 0.3932737892819186,
+    "height_m": 0.07442,
+    "opening_axis_xy": [
+      1,
+      0
+    ],
+    "extent_short_m": 0.08076000000000001,
+    "extent_long_m": 0.08191
+  },
+  "comparison": {
+    "options": [
+      {
+        "arm": "left",
+        "strategy": "side",
+        "ok": false,
+        "score": -1.0,
+        "why": "侧抓无 IK 解（超出该臂可达）"
+      },
+      {
+        "arm": "right",
+        "strategy": "side",
+        "ok": false,
+        "score": -1.0,
+        "why": "侧抓无 IK 解（超出该臂可达）"
+      },
+      {
+        "arm": "left",
+        "strategy": "top",
+        "ok": false,
+        "score": -1.0,
+        "pre": [
+          0.0341,
+          -0.4116,
+          0.5921
+        ],
+        "grasp": [
+          0.0341,
+          -0.4116,
+          0.4339
+        ],
+        "why": "形状不允许顶抓：短边 81 mm 超过可夹开口 71 mm"
+      },
+      {
+        "arm": "right",
+        "strategy": "top",
+        "ok": false,
+        "score": -1.0,
+        "pre": [
+          0.0341,
+          -0.4116,
+          0.5921
+        ],
+        "grasp": [
+          0.0341,
+          -0.4116,
+          0.4339
+        ],
+        "why": "形状不允许顶抓：短边 81 mm 超过可夹开口 71 mm"
+      }
+    ],
+    "best": null,
+    "n_ok": 0
+  }
+}

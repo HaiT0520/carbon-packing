@@ -1,0 +1,588 @@
+{
+  "execution_allowed": false,
+  "scope": "Offline geometry. Real-time revalidation required. Not a controller file.",
+  "route": [
+    {
+      "source": "initial",
+      "dest": "fold",
+      "samples": 879,
+      "margin_mm": 118.9,
+      "gravity_static_peak_Nm": 1.193,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        22.0,
+        -173.0,
+        212.0,
+        249.0,
+        138.0,
+        844.0
+      ]
+    },
+    {
+      "source": "fold",
+      "dest": "raise",
+      "samples": 285,
+      "margin_mm": 61.8,
+      "gravity_static_peak_Nm": 1.556,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -247.0,
+        345.0,
+        278.0,
+        148.0,
+        844.0
+      ]
+    },
+    {
+      "source": "raise",
+      "dest": "turn",
+      "samples": 173,
+      "margin_mm": 106.4,
+      "gravity_static_peak_Nm": 1.806,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        33.0,
+        -286.0,
+        504.0,
+        278.0,
+        148.0,
+        844.0
+      ]
+    },
+    {
+      "source": "turn",
+      "dest": "center",
+      "samples": 173,
+      "margin_mm": 168.4,
+      "gravity_static_peak_Nm": 1.806,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        33.0,
+        -345.0,
+        566.0,
+        235.0,
+        136.0,
+        843.0
+      ]
+    },
+    {
+      "source": "center",
+      "dest": "q1+0.105",
+      "samples": 62,
+      "margin_mm": 144.5,
+      "gravity_static_peak_Nm": 1.714,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -345.0,
+        543.0,
+        240.0,
+        100.0,
+        841.0
+      ]
+    },
+    {
+      "source": "q1+0.105",
+      "dest": "q4+0.125",
+      "samples": 73,
+      "margin_mm": 133.8,
+      "gravity_static_peak_Nm": 1.672,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -339.0,
+        532.0,
+        252.0,
+        100.0,
+        841.0
+      ]
+    },
+    {
+      "source": "q4+0.125",
+      "dest": "q1-0.140",
+      "samples": 82,
+      "margin_mm": 133.8,
+      "gravity_static_peak_Nm": 1.74,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -371.0,
+        532.0,
+        252.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q1-0.140",
+      "dest": "q6+0.145",
+      "samples": 85,
+      "margin_mm": 151.2,
+      "gravity_static_peak_Nm": 1.74,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -371.0,
+        549.0,
+        237.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q6+0.145",
+      "dest": "q4-0.175",
+      "samples": 102,
+      "margin_mm": 151.2,
+      "gravity_static_peak_Nm": 1.749,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        38.0,
+        -345.0,
+        549.0,
+        237.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q4-0.175",
+      "dest": "q2-0.185",
+      "samples": 107,
+      "margin_mm": 164.1,
+      "gravity_static_peak_Nm": 1.835,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        38.0,
+        -344.0,
+        562.0,
+        220.0,
+        81.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q2-0.185",
+      "dest": "q6-0.315",
+      "samples": 182,
+      "margin_mm": 164.1,
+      "gravity_static_peak_Nm": 1.835,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -342.0,
+        562.0,
+        232.0,
+        81.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q6-0.315",
+      "dest": "q2+0.185",
+      "samples": 182,
+      "margin_mm": 164.1,
+      "gravity_static_peak_Nm": 1.722,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -349.0,
+        562.0,
+        254.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q2+0.185",
+      "dest": "q5-0.340",
+      "samples": 196,
+      "margin_mm": 139.4,
+      "gravity_static_peak_Nm": 1.714,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -349.0,
+        538.0,
+        254.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q5-0.340",
+      "dest": "q7-0.390",
+      "samples": 225,
+      "margin_mm": 139.4,
+      "gravity_static_peak_Nm": 1.714,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        24.0,
+        -345.0,
+        538.0,
+        234.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q7-0.390",
+      "dest": "q1+q5",
+      "samples": 225,
+      "margin_mm": 170.4,
+      "gravity_static_peak_Nm": 1.737,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        24.0,
+        -367.0,
+        568.0,
+        228.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q1+q5",
+      "dest": "q5+0.390",
+      "samples": 67,
+      "margin_mm": 164.3,
+      "gravity_static_peak_Nm": 1.737,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -367.0,
+        562.0,
+        234.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q5+0.390",
+      "dest": "q7+0.390",
+      "samples": 225,
+      "margin_mm": 164.3,
+      "gravity_static_peak_Nm": 1.725,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -345.0,
+        562.0,
+        277.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q7+0.390",
+      "dest": "q2+q6",
+      "samples": 225,
+      "margin_mm": 169.1,
+      "gravity_static_peak_Nm": 1.723,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -345.0,
+        567.0,
+        277.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q2+q6",
+      "dest": "q4+q7",
+      "samples": 185,
+      "margin_mm": 187.4,
+      "gravity_static_peak_Nm": 1.765,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -345.0,
+        586.0,
+        249.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "q4+q7",
+      "dest": "center-return",
+      "samples": 185,
+      "margin_mm": 168.4,
+      "gravity_static_peak_Nm": 1.765,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -345.0,
+        566.0,
+        249.0,
+        80.0,
+        839.0
+      ]
+    },
+    {
+      "source": "center-return",
+      "dest": "turn",
+      "samples": 173,
+      "margin_mm": 168.4,
+      "gravity_static_peak_Nm": 1.806,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        33.0,
+        -345.0,
+        566.0,
+        235.0,
+        136.0,
+        843.0
+      ]
+    },
+    {
+      "source": "turn",
+      "dest": "raise",
+      "samples": 173,
+      "margin_mm": 106.4,
+      "gravity_static_peak_Nm": 1.806,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        33.0,
+        -286.0,
+        504.0,
+        278.0,
+        148.0,
+        844.0
+      ]
+    },
+    {
+      "source": "raise",
+      "dest": "fold",
+      "samples": 285,
+      "margin_mm": 61.8,
+      "gravity_static_peak_Nm": 1.556,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        41.0,
+        -247.0,
+        345.0,
+        278.0,
+        148.0,
+        844.0
+      ]
+    },
+    {
+      "source": "fold",
+      "dest": "initial",
+      "samples": 879,
+      "margin_mm": 118.9,
+      "gravity_static_peak_Nm": 1.193,
+      "colliding_samples": 0,
+      "nominal_extrema_mm": [
+        22.0,
+        -173.0,
+        212.0,
+        249.0,
+        138.0,
+        844.0
+      ]
+    }
+  ],
+  "views": {
+    "center": {
+      "margin_deg": 25.519,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 18,
+      "env_mm": 168.4,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.714
+    },
+    "q1-0.140": {
+      "margin_deg": 25.829,
+      "visible": 54,
+      "above_fingers": 53,
+      "marker_px": 19,
+      "env_mm": 186.4,
+      "closest": "left_wrist_yaw",
+      "collision": null,
+      "max_gravity_Nm": 1.74
+    },
+    "q1+0.105": {
+      "margin_deg": 19.503,
+      "visible": 40,
+      "above_fingers": 40,
+      "marker_px": 17,
+      "env_mm": 144.5,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.672
+    },
+    "q2-0.185": {
+      "margin_deg": 15.229,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 18,
+      "env_mm": 164.1,
+      "closest": "left_wrist_pitch",
+      "collision": null,
+      "max_gravity_Nm": 1.835
+    },
+    "q2+0.185": {
+      "margin_deg": 25.519,
+      "visible": 53,
+      "above_fingers": 53,
+      "marker_px": 18,
+      "env_mm": 164.1,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.675
+    },
+    "q4-0.175": {
+      "margin_deg": 17.257,
+      "visible": 54,
+      "above_fingers": 53,
+      "marker_px": 17,
+      "env_mm": 193.5,
+      "closest": "left_wrist_yaw",
+      "collision": null,
+      "max_gravity_Nm": 1.749
+    },
+    "q4+0.125": {
+      "margin_deg": 25.519,
+      "visible": 35,
+      "above_fingers": 35,
+      "marker_px": 19,
+      "env_mm": 133.8,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.657
+    },
+    "q5+0.390": {
+      "margin_deg": 25.519,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 18,
+      "env_mm": 164.3,
+      "closest": "left_gripper",
+      "collision": null,
+      "max_gravity_Nm": 1.715
+    },
+    "q5-0.340": {
+      "margin_deg": 25.519,
+      "visible": 45,
+      "above_fingers": 45,
+      "marker_px": 18,
+      "env_mm": 139.4,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.714
+    },
+    "q6-0.315": {
+      "margin_deg": 25.103,
+      "visible": 54,
+      "above_fingers": 48,
+      "marker_px": 16,
+      "env_mm": 176.0,
+      "closest": "left_wrist_pitch",
+      "collision": null,
+      "max_gravity_Nm": 1.722
+    },
+    "q6+0.145": {
+      "margin_deg": 25.519,
+      "visible": 38,
+      "above_fingers": 38,
+      "marker_px": 19,
+      "env_mm": 151.2,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.702
+    },
+    "q7-0.390": {
+      "margin_deg": 16.352,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 17,
+      "env_mm": 170.4,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.66
+    },
+    "q7+0.390": {
+      "margin_deg": 25.519,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 16,
+      "env_mm": 169.1,
+      "closest": "left_gripper_passive_joint",
+      "collision": null,
+      "max_gravity_Nm": 1.723
+    },
+    "q1+q5": {
+      "margin_deg": 25.829,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 18,
+      "env_mm": 185.6,
+      "closest": "left_wrist_yaw",
+      "collision": null,
+      "max_gravity_Nm": 1.737
+    },
+    "q2+q6": {
+      "margin_deg": 25.519,
+      "visible": 54,
+      "above_fingers": 52,
+      "marker_px": 17,
+      "env_mm": 187.4,
+      "closest": "left_wrist_pitch",
+      "collision": null,
+      "max_gravity_Nm": 1.575
+    },
+    "q4+q7": {
+      "margin_deg": 18.117,
+      "visible": 54,
+      "above_fingers": 54,
+      "marker_px": 17,
+      "env_mm": 192.6,
+      "closest": "left_wrist_yaw",
+      "collision": null,
+      "max_gravity_Nm": 1.765
+    }
+  },
+  "self_pairs": 202,
+  "relative_rotation_singular_values": [
+    0.6695653550899958,
+    0.5636096607731018,
+    0.44093786194506945
+  ],
+  "order": [
+    "center",
+    "q1+0.105",
+    "q4+0.125",
+    "q1-0.140",
+    "q6+0.145",
+    "q4-0.175",
+    "q2-0.185",
+    "q6-0.315",
+    "q2+0.185",
+    "q5-0.340",
+    "q7-0.390",
+    "q1+q5",
+    "q5+0.390",
+    "q7+0.390",
+    "q2+q6",
+    "q4+q7"
+  ],
+  "envelope_mm": [
+    [
+      22.0,
+      -371.0,
+      212.0
+    ],
+    [
+      278.0,
+      148.0,
+      844.0
+    ]
+  ]
+}

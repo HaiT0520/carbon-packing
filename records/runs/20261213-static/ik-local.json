@@ -1,0 +1,76 @@
+{
+  "execution_allowed": false,
+  "scope": "nominal IK only, no collision or return check",
+  "urdf": "~/Projects/lite_hackthon_repo/lite_ws/src/lite_move_controller/lite_ik_node/config/model/lite_000_asm.urdf",
+  "opening_mm": 94.0,
+  "target": {
+    "center_world": [
+      0.03415,
+      -0.41164,
+      0.4338737892819186
+    ],
+    "z_top": 0.46769378928191857,
+    "z_table": 0.3932737892819186,
+    "height_m": 0.07442,
+    "opening_axis_xy": [
+      1,
+      0
+    ],
+    "extent_short_m": 0.08076000000000001,
+    "extent_long_m": 0.08191
+  },
+  "comparison": {
+    "options": [
+      {
+        "arm": "left",
+        "strategy": "side",
+        "ok": false,
+        "score": -1.0,
+        "why": "侧抓无 IK 解（超出该臂可达）"
+      },
+      {
+        "arm": "right",
+        "strategy": "side",
+        "ok": false,
+        "score": -1.0,
+        "why": "侧抓无 IK 解（超出该臂可达）"
+      },
+      {
+        "arm": "left",
+        "strategy": "top",
+        "ok": false,
+        "score": -1.0,
+        "pre": [
+          0.0341,
+          -0.4116,
+          0.5921
+        ],
+        "grasp": [
+          0.0341,
+          -0.4116,
+          0.4339
+        ],
+        "why": "顶抓 IK 未通过（余量不足）"
+      },
+      {
+        "arm": "right",
+        "strategy": "top",
+        "ok": false,
+        "score": -1.0,
+        "pre": [
+          0.0341,
+          -0.4116,
+          0.5921
+        ],
+        "grasp": [
+          0.0341,
+          -0.4116,
+          0.4339
+        ],
+        "why": "顶抓 IK 未通过（余量不足）"
+      }
+    ],
+    "best": null,
+    "n_ok": 0
+  }
+}

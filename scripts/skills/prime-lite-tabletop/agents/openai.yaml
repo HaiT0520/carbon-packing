@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prime Lite 桌面抓取"
+  short_description: "按原厂流程核验手眼标定、双臂选位和腕部测距，分阶段验证夹持与放回"
+  default_prompt: "用 $prime-lite-tabletop 检查当前桌位和标定，按本轮授权规划并验证抓取。"

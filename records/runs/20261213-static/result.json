@@ -1,0 +1,214 @@
+{
+  "execution_allowed": false,
+  "domain": "18",
+  "calibration": false,
+  "checks": [
+    {
+      "name": "1 手眼 JSON 可解析",
+      "ok": false,
+      "detail": "~/Projects/lite_hackthon_repo/lite_ws/.dsh/skills/lite-grasp/config/wrist_camera_handeye.json: [Errno 2] No such file or directory: '~/Projects/lite_hackthon_repo/lite_ws/.dsh/skills/lite-grasp/config/wrist_camera_handeye.json'"
+    }
+  ],
+  "calibration_errors": [
+    "1 手眼 JSON 可解析: ~/Projects/lite_hackthon_repo/lite_ws/.dsh/skills/lite-grasp/config/wrist_camera_handeye.json: [Errno 2] No such file or directory: '~/Projects/lite_hackthon_repo/lite_ws/.dsh/skills/lite-grasp/config/wrist_camera_handeye.json'"
+  ],
+  "handeye": "~/Projects/lite_hackthon_repo/lite_ws/.dsh/skills/lite-grasp/config/wrist_camera_handeye.json",
+  "urdf": "~/Projects/lite_hackthon_repo/lite_ws/src/lite_move_controller/lite_ik_node/config/model/lite_000_asm.urdf",
+  "can": {
+    "ok": false,
+    "items": [
+      {
+        "iface": "can0",
+        "exists": true,
+        "up": false,
+        "state": "STOPPED",
+        "bitrate": null,
+        "ok": false,
+        "brought_up_by": null,
+        "hint": "sudo ip link set can0 up type can bitrate 1000000（README 步骤；需要 root/密码）"
+      },
+      {
+        "iface": "can1",
+        "exists": true,
+        "up": false,
+        "state": "STOPPED",
+        "bitrate": null,
+        "ok": false,
+        "brought_up_by": null,
+        "hint": "sudo ip link set can1 up type can bitrate 1000000（README 步骤；需要 root/密码）"
+      }
+    ],
+    "bitrate": "1000000",
+    "ifaces": [
+      "can0",
+      "can1"
+    ]
+  },
+  "cameras": {
+    "head": {
+      "id": "head",
+      "label": "头部",
+      "model": "RealSense D435i · RGB",
+      "device": "/dev/v4l/by-path/pci-0000:00:14.0-usb-0:1.2.1:1.3-video-index0",
+      "format": "YUYV",
+      "width": 640,
+      "height": 480,
+      "fps": 15,
+      "online": true,
+      "frames": 36050,
+      "actual_fps": 15.0,
+      "age_ms": 53,
+      "brightness": 115.8,
+      "dark": false,
+      "size": [
+        640,
+        480
+      ],
+      "error": "",
+      "reconnects": 0,
+      "recoveries": 0,
+      "resolved_device": "/dev/video8"
+    },
+    "hand_a": {
+      "id": "hand_a",
+      "label": "右手 A",
+      "model": "Stereo Vision 1",
+      "device": "/dev/v4l/by-path/pci-0000:00:14.0-usb-0:1.2.2:1.0-video-index0",
+      "format": "MJPG",
+      "width": 640,
+      "height": 480,
+      "fps": 15,
+      "online": true,
+      "frames": 36109,
+      "actual_fps": 15.0,
+      "age_ms": 37,
+      "brightness": 94.3,
+      "dark": false,
+      "size": [
+        640,
+        480
+      ],
+      "error": "",
+      "reconnects": 0,
+      "recoveries": 0,
+      "resolved_device": "/dev/video2"
+    },
+    "hand_b": {
+      "id": "hand_b",
+      "label": "左手 B",
+      "model": "Stereo Vision 1",
+      "device": "/dev/v4l/by-path/pci-0000:00:14.0-usb-0:1.2.3:1.0-video-index0",
+      "format": "MJPG",
+      "width": 640,
+      "height": 480,
+      "fps": 15,
+      "online": true,
+      "frames": 35976,
+      "actual_fps": 15.0,
+      "age_ms": 26,
+      "brightness": 95.9,
+      "dark": false,
+      "size": [
+        640,
+        480
+      ],
+      "error": "",
+      "reconnects": 2,
+      "recoveries": 2,
+      "resolved_device": "/dev/video10"
+    }
+  },
+  "wrist_modes_match": false,
+  "samples": [
+    {
+      "frames": {
+        "head": 36051,
+        "hand_a": 36109,
+        "hand_b": 35976
+      },
+      "age_ms": {
+        "head": 69.5099740002479,
+        "hand_a": 53.511541000047146,
+        "hand_b": 42.512066000406776
+      },
+      "codes": {},
+      "yellow": {
+        "center": [
+          297.2042663219134,
+          430.3542340012928
+        ],
+        "box": [
+          256,
+          384,
+          80,
+          92
+        ],
+        "stem": [
+          294.472485768501,
+          417.6489563567362
+        ]
+      }
+    },
+    {
+      "frames": {
+        "head": 36054,
+        "hand_a": 36113,
+        "hand_b": 35980
+      },
+      "age_ms": {
+        "head": 45.355823000030796,
+        "hand_a": 33.356862999946316,
+        "hand_b": 17.357229000168445
+      },
+      "codes": {},
+      "yellow": {
+        "center": [
+          296.9466362126246,
+          429.9624169435216
+        ],
+        "box": [
+          256,
+          384,
+          81,
+          92
+        ],
+        "stem": [
+          294.1038461538462,
+          417.53846153846155
+        ]
+      }
+    },
+    {
+      "frames": {
+        "head": 36058,
+        "hand_a": 36116,
+        "hand_b": 35983
+      },
+      "age_ms": {
+        "head": 15.208678999992117,
+        "hand_a": 69.20968200029893,
+        "hand_b": 57.20992300002399
+      },
+      "codes": {},
+      "yellow": {
+        "center": [
+          296.6377257799672,
+          429.3715106732348
+        ],
+        "box": [
+          256,
+          384,
+          80,
+          90
+        ],
+        "stem": [
+          294.1017612524462,
+          417.73776908023484
+        ]
+      }
+    }
+  ],
+  "stable": true,
+  "phase": "preview",
+  "next_step": "calibrate"
+}

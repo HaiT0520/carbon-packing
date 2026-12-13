@@ -1,0 +1,158 @@
+[INFO] [launch]: All log files can be found below ~/Projects/lite_hackthon_repo/lite_ws/roslog/log/2026-12-13-11-58-39-189905-local-host-215328
+[INFO] [launch]: Default logging verbosity is set to INFO
+[lite_bringup] robot_description 来自外部文件：~/.calib/dsh_calib_4/ready16/can2.urdf（跳过 xacro）
+[INFO] [ros2_control_node-1]: process started with pid [215408]
+[INFO] [robot_state_publisher-2]: process started with pid [215409]
+[INFO] [bridge_node-3]: process started with pid [215410]
+[bridge_node-3] [INFO] [1797134320.248457295] [lite_bridge]: 命令关节列表（16 个，use_grippers=true）：left_shoulder_pitch, left_shoulder_roll, left_shoulder_yaw, left_elbow_pitch, left_wrist_yaw, left_wrist_roll, left_wrist_pitch, left_gripper, right_shoulder_pitch, right_shoulder_roll, right_shoulder_yaw, right_elbow_pitch, right_wrist_yaw, right_wrist_roll, right_wrist_pitch, right_gripper
+[bridge_node-3] [INFO] [1797134320.503845957] [lite_bridge]: 命令下发话题：CSP → /csp_controller/command ；MIT → /tracking_controller/command（当前模式：MIT）
+[bridge_node-3] [INFO] [1797134320.742934252] [lite_bridge]: 直控转发：LiteLeftArm → /liteleftarm/csp_command
+[bridge_node-3] [INFO] [1797134320.743421307] [lite_bridge]: 直控转发：LiteRightArm → /literightarm/csp_command
+[bridge_node-3] [WARN] [1797134320.743759467] [lite_bridge]: 整机直控入口已就绪：/lite_bridge/csp_command（16 个关节，分发到 2 条臂） —— 但 /<arm>/csp_command **在本工作区内没有订阅者**，消息会被丢弃。请改用 /lite_bridge/motion_command（见 src/README.md 已知问题 #11）。
+[bridge_node-3] [INFO] [1797134320.743788192] [lite_bridge]: lite_bridge 已启动：1 个数据源，16 个关节，协议=MIT（当前模式待同步）
+[bridge_node-3] [INFO] [1797134320.743790524] [lite_bridge]: 模式入口：/lite_bridge/set_mode {protocol, mode}；回读：/lite_bridge/get_status；安全：/lite_bridge/standby
+[robot_state_publisher-2] [WARN] [1797134321.167175028] [kdl_parser]: The root link world_root has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1797134321.167285057] [robot_state_publisher]: Robot initialized
+[ros2_control_node-1] [INFO] [1797134321.655360193] [controller_manager]: Using Steady (Monotonic) clock for triggering controller manager cycles.
+[ros2_control_node-1] [INFO] [1797134321.753132495] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[ros2_control_node-1] [INFO] [1797134321.753539054] [controller_manager]: update rate is 100 Hz
+[ros2_control_node-1] [INFO] [1797134321.753686180] [controller_manager]: Overruns handling is : enabled
+[ros2_control_node-1] [INFO] [1797134321.753689723] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[ros2_control_node-1] [WARN] [1797134321.754641790] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-1] [INFO] [1797134321.767235318] [controller_manager]: Received robot description from topic.
+[ros2_control_node-1] [INFO] [1797134321.767285698] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[ros2_control_node-1] [INFO] [1797134321.770247934] [controller_manager]: Loading hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.901008467] [controller_manager]: Loaded hardware 'LiteLeftArm' from plugin 'lite_driver/LiteDriverSystem'
+[ros2_control_node-1] [INFO] [1797134321.901359974] [controller_manager]: Initialize hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.910364915] [controller_manager]: Successful initialization of hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.910625899] [controller_manager]: Loading hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.910645056] [controller_manager]: Loaded hardware 'LiteRightArm' from plugin 'lite_driver/LiteDriverSystem'
+[ros2_control_node-1] [INFO] [1797134321.910683967] [controller_manager]: Initialize hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.919113759] [controller_manager]: Successful initialization of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.919580645] [controller_manager]: Activating component 'LiteRightArm'.
+[ros2_control_node-1] [INFO] [1797134321.919592901] [resource_manager]: 'configure' hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.920304273] [lite_driver]: 夹爪 'right_gripper'（can_id=28）端点：closed=-0.9906 rad(-56.76°) open=4.7690 rad(273.24°) span=330.00°（5.7596 rad），距 2π 余量 30.00°
+[ros2_control_node-1] [INFO] [1797134321.920315484] [lite_driver]: Loaded calibration_file '~/物理智能黑客松/config/gripper/calibration.yaml' (8 homing offsets, 1 gripper opening endpoints, 0 default gripper endpoints; 8 joints).
+[ros2_control_node-1] [INFO] [1797134321.929884735] [lite_driver]: SocketCanBus opened on 'can1' (fd=59, ifindex=29)
+[ros2_control_node-1] [INFO] [1797134321.931306434] [lite_driver]: 运行期使能服务已就绪：/LiteRightArm/set_enabled（std_srvs/SetBool；true=使能 false=失能）
+[ros2_control_node-1] [INFO] [1797134321.931319953] [resource_manager]: Successful 'configure' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.931331447] [resource_manager]: 'activate' hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.931365468] [lite_driver]: 激活：control_mode=mit，active_report=auto（本次生效：关），空闲轮询 poll_interval_ms=100（0=关闭）
+[ros2_control_node-1] [INFO] [1797134321.931387424] [lite_driver]: 固件限值：关节 'right_gripper'（can_id=28）limit_torque(0x700B)=0.250 N·m
+[ros2_control_node-1] [INFO] [1797134321.933460162] [lite_driver]: 固件限值：关节 'right_gripper'（can_id=28）limit_cur(0x7018)=1.000 A
+[ros2_control_node-1] [INFO] [1797134321.935525441] [lite_driver]: 固件限值写入完成：2 帧成功 / 0 帧失败（write_limits_on_activate 关节：right_gripper）。回读核对：`ros2 run lite_driver robstride_param read <can_id> 700B`。
+[ros2_control_node-1] [INFO] [1797134321.935538543] [resource_manager]: Successful 'activate' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.935624648] [controller_manager]: Activating component 'LiteLeftArm'.
+[ros2_control_node-1] [INFO] [1797134321.935634480] [resource_manager]: 'configure' hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.935925346] [lite_driver]: 夹爪 'left_gripper'（can_id=18）端点：closed=-5.2698 rad(-301.94°) open=0.4898 rad(28.06°) span=330.00°（5.7596 rad），距 2π 余量 30.00°
+[ros2_control_node-1] [INFO] [1797134321.935930479] [lite_driver]: Loaded calibration_file '~/物理智能黑客松/config/gripper/calibration.yaml' (8 homing offsets, 1 gripper opening endpoints, 0 default gripper endpoints; 8 joints).
+[ros2_control_node-1] [INFO] [1797134321.939634290] [lite_driver]: SocketCanBus opened on 'can2' (fd=62, ifindex=30)
+[ros2_control_node-1] [INFO] [1797134321.940677014] [lite_driver]: 运行期使能服务已就绪：/LiteLeftArm/set_enabled（std_srvs/SetBool；true=使能 false=失能）
+[ros2_control_node-1] [INFO] [1797134321.940689259] [resource_manager]: Successful 'configure' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.940701041] [resource_manager]: 'activate' hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.940708091] [lite_driver]: 激活：control_mode=mit，active_report=auto（本次生效：关），空闲轮询 poll_interval_ms=100（0=关闭）
+[ros2_control_node-1] [INFO] [1797134321.940718480] [lite_driver]: 固件限值：关节 'left_gripper'（can_id=18）limit_torque(0x700B)=0.250 N·m
+[ros2_control_node-1] [INFO] [1797134321.942779179] [lite_driver]: 固件限值：关节 'left_gripper'（can_id=18）limit_cur(0x7018)=1.000 A
+[ros2_control_node-1] [INFO] [1797134321.944849942] [lite_driver]: 固件限值写入完成：2 帧成功 / 0 帧失败（write_limits_on_activate 关节：left_gripper）。回读核对：`ros2 run lite_driver robstride_param read <can_id> 700B`。
+[ros2_control_node-1] [INFO] [1797134321.944870051] [resource_manager]: Successful 'activate' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134321.944909813] [controller_manager]: Registering statistics for : LiteRightArm
+[ros2_control_node-1] [INFO] [1797134321.944958255] [controller_manager]: Registering statistics for : LiteLeftArm
+[ros2_control_node-1] [INFO] [1797134321.944996182] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[ros2_control_node-1] [INFO] [1797134321.947495099] [lite_driver]: 多圈检查：8 个关节上电初值均落在区间内、**无需整圈平移**（正常）。
+[ros2_control_node-1] [WARN] [1797134321.954625660] [lite_driver]: CAN write() returned -1 (errno=No buffer space available) for id=0x017FFF0E
+[ros2_control_node-1] [INFO] [1797134321.957403522] [lite_driver]: 多圈检查：8 个关节上电初值均落在区间内、**无需整圈平移**（正常）。
+[INFO] [spawner-4]: process started with pid [215635]
+[INFO] [spawner-5]: process started with pid [215638]
+[INFO] [spawner-6]: process started with pid [215639]
+[spawner-4] [INFO] [1797134325.285444517] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[spawner-4] [INFO] [1797134327.554930629] [spawner_joint_state_broadcaster]: Setting controller param "params_file" to "['~/Projects/lite_hackthon_repo/lite_ws/install/lite_bringup/share/lite_bringup/config/controllers_mit.yaml']" for joint_state_broadcaster
+[ros2_control_node-1] [INFO] [1797134327.562971652] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[ros2_control_node-1] [INFO] [1797134327.563003969] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ros2_control_node-1] [INFO] [1797134327.644976735] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /tmp/launch_params_z1nwx5jm --params-file ~/Projects/lite_hackthon_repo/lite_ws/install/lite_bringup/share/lite_bringup/config/controllers_mit.yaml
+[spawner-4] [INFO] [1797134327.688646855] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[ros2_control_node-1] [INFO] [1797134327.690469203] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[ros2_control_node-1] [INFO] [1797134327.690593090] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[ros2_control_node-1] [INFO] [1797134327.759987538] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[ros2_control_node-1] [INFO] [1797134327.767492983] [controller_manager]: Successfully switched controllers!
+[spawner-4] [INFO] [1797134327.778539869] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster
+[spawner-5] [INFO] [1797134327.860364706] [spawner_hold_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [spawner-4]: process has finished cleanly [pid 215635]
+[spawner-5] [INFO] [1797134331.620223538] [spawner_hold_controller]: Setting controller param "node_options_args" to "['-p', 'joints:=[left_shoulder_pitch,left_shoulder_roll,left_shoulder_yaw,left_elbow_pitch,left_wrist_yaw,left_wrist_roll,left_wrist_pitch,left_gripper,right_shoulder_pitch,right_shoulder_roll,right_shoulder_yaw,right_elbow_pitch,right_wrist_yaw,right_wrist_roll,right_wrist_pitch,right_gripper]', '-p', 'damping:=[5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5,5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5]']" for hold_controller
+[spawner-5] [INFO] [1797134331.625843082] [spawner_hold_controller]: Setting controller param "params_file" to "['~/Projects/lite_hackthon_repo/lite_ws/install/lite_bringup/share/lite_bringup/config/controllers_mit.yaml']" for hold_controller
+[ros2_control_node-1] [INFO] [1797134331.633692109] [controller_manager]: Loading controller : 'hold_controller' of type 'lite_controller/HoldController'
+[ros2_control_node-1] [INFO] [1797134331.633986415] [controller_manager]: Loading controller 'hold_controller'
+[ros2_control_node-1] [INFO] [1797134331.816446870] [controller_manager]: Controller 'hold_controller' node arguments: --ros-args --params-file /tmp/launch_params_z1nwx5jm --params-file ~/Projects/lite_hackthon_repo/lite_ws/install/lite_bringup/share/lite_bringup/config/controllers_mit.yaml --ros-args -p joints:=[left_shoulder_pitch,left_shoulder_roll,left_shoulder_yaw,left_elbow_pitch,left_wrist_yaw,left_wrist_roll,left_wrist_pitch,left_gripper,right_shoulder_pitch,right_shoulder_roll,right_shoulder_yaw,right_elbow_pitch,right_wrist_yaw,right_wrist_roll,right_wrist_pitch,right_gripper] -p damping:=[5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5,5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5]
+[spawner-5] [INFO] [1797134331.848563512] [spawner_hold_controller]: Loaded hold_controller
+[ros2_control_node-1] [INFO] [1797134331.850770573] [controller_manager]: Configuring controller: 'hold_controller'
+[ros2_control_node-1] [INFO] [1797134331.850945043] [hold_controller]: 重力前馈未启用（gravity_comp_enabled=false）
+[ros2_control_node-1] [WARN] [1797134331.850974074] [hold_controller]: 纯阻尼模式：Kp 全 0 且重力前馈关闭 —— 唯一出力是 τ = −Kd·v。机械臂会在自重下按 Kd 限速**缓慢下沉**（预期行为，不是失能/故障）；Kd 越大下沉越慢，Kd=0 等同松劲。重力补偿由上层运控提供。Kd=逐关节[0.50..5.00]
+[ros2_control_node-1] [INFO] [1797134331.850979680] [hold_controller]: HoldController 配置完成：16 个关节，Kp=0.00 Kd=逐关节[0.50..5.00]，激活斜坡 0.50 s，重力前馈=关，零力拖动=关
+[spawner-5] [INFO] [1797134331.859858206] [spawner_hold_controller]: Setting controller param "node_options_args" to "['-p', 'joints:=[left_shoulder_pitch,left_shoulder_roll,left_shoulder_yaw,left_elbow_pitch,left_wrist_yaw,left_wrist_roll,left_wrist_pitch,left_gripper,right_shoulder_pitch,right_shoulder_roll,right_shoulder_yaw,right_elbow_pitch,right_wrist_yaw,right_wrist_roll,right_wrist_pitch,right_gripper]', '-p', 'damping:=[5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5,5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5]']" for tracking_controller
+[spawner-5] [INFO] [1797134331.864084007] [spawner_hold_controller]: Setting controller param "params_file" to "['~/Projects/lite_hackthon_repo/lite_ws/install/lite_bringup/share/lite_bringup/config/controllers_mit.yaml']" for tracking_controller
+[ros2_control_node-1] [INFO] [1797134331.870467209] [controller_manager]: Loading controller : 'tracking_controller' of type 'lite_controller/TrackingController'
+[ros2_control_node-1] [INFO] [1797134331.870505527] [controller_manager]: Loading controller 'tracking_controller'
+[ros2_control_node-1] [INFO] [1797134331.871377518] [controller_manager]: Controller 'tracking_controller' node arguments: --ros-args --params-file /tmp/launch_params_z1nwx5jm --params-file ~/Projects/lite_hackthon_repo/lite_ws/install/lite_bringup/share/lite_bringup/config/controllers_mit.yaml --ros-args -p joints:=[left_shoulder_pitch,left_shoulder_roll,left_shoulder_yaw,left_elbow_pitch,left_wrist_yaw,left_wrist_roll,left_wrist_pitch,left_gripper,right_shoulder_pitch,right_shoulder_roll,right_shoulder_yaw,right_elbow_pitch,right_wrist_yaw,right_wrist_roll,right_wrist_pitch,right_gripper] -p damping:=[5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5,5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5]
+[ros2_control_node-1] [INFO] [1797134331.890175281] [tracking_controller]: TrackingController 初始化：16 个关节，5 接口/关节，陈旧策略 passive（100 ms）
+[spawner-5] [INFO] [1797134331.898077420] [spawner_hold_controller]: Loaded tracking_controller
+[ros2_control_node-1] [INFO] [1797134331.898971997] [controller_manager]: Configuring controller: 'tracking_controller'
+[ros2_control_node-1] [INFO] [1797134331.901864573] [tracking_controller]: 已订阅 ~/command（QoS reliable）
+[spawner-6] [INFO] [1797134332.002763542] [spawner_zero_torque_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [spawner-5]: process has finished cleanly [pid 215638]
+[spawner-6] [INFO] [1797134333.258024415] [spawner_zero_torque_controller]: Setting controller param "node_options_args" to "['-p', 'joints:=[left_shoulder_pitch,left_shoulder_roll,left_shoulder_yaw,left_elbow_pitch,left_wrist_yaw,left_wrist_roll,left_wrist_pitch,left_gripper,right_shoulder_pitch,right_shoulder_roll,right_shoulder_yaw,right_elbow_pitch,right_wrist_yaw,right_wrist_roll,right_wrist_pitch,right_gripper]', '-p', 'damping:=[5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5,5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5]']" for zero_torque_controller
+[ros2_control_node-1] [INFO] [1797134333.262394721] [controller_manager]: Loading controller : 'zero_torque_controller' of type 'lite_controller/ZeroTorqueController'
+[ros2_control_node-1] [INFO] [1797134333.262421406] [controller_manager]: Loading controller 'zero_torque_controller'
+[ros2_control_node-1] [INFO] [1797134333.263099329] [controller_manager]: Controller 'zero_torque_controller' node arguments: --ros-args --params-file /tmp/launch_params_z1nwx5jm --ros-args -p joints:=[left_shoulder_pitch,left_shoulder_roll,left_shoulder_yaw,left_elbow_pitch,left_wrist_yaw,left_wrist_roll,left_wrist_pitch,left_gripper,right_shoulder_pitch,right_shoulder_roll,right_shoulder_yaw,right_elbow_pitch,right_wrist_yaw,right_wrist_roll,right_wrist_pitch,right_gripper] -p damping:=[5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5,5.0,4.0,4.0,4.0,2.0,2.0,2.0,0.5]
+[spawner-6] [INFO] [1797134333.288804159] [spawner_zero_torque_controller]: Loaded zero_torque_controller
+[ros2_control_node-1] [INFO] [1797134333.290378569] [controller_manager]: Configuring controller: 'zero_torque_controller'
+[ros2_control_node-1] [INFO] [1797134333.299732939] [controller_manager]: Activating controllers: [ zero_torque_controller ]
+[ros2_control_node-1] [INFO] [1797134333.307668217] [controller_manager]: Successfully switched controllers!
+[spawner-6] [INFO] [1797134333.318601894] [spawner_zero_torque_controller]: Configured and activated zero_torque_controller
+[bridge_node-3] [INFO] [1797134333.344362751] [lite_bridge]: 已同步实际模式：mit/ZERO_TORQUE（零力矩（MIT；电机带电但不出力，有阻尼感））
+[INFO] [spawner-6]: process has finished cleanly [pid 215639]
+[ros2_control_node-1] [INFO] [1797134340.076534364] [controller_manager]: Activating controllers: [ hold_controller ]
+[ros2_control_node-1] [INFO] [1797134340.076564803] [controller_manager]: Deactivating controllers: [ zero_torque_controller ]
+[ros2_control_node-1] [INFO] [1797134340.076797004] [controller_manager]: Switch controller timeout is set to 0, using default 1s!
+[ros2_control_node-1] [INFO] [1797134340.077588652] [hold_controller]: 已激活：纯阻尼（Kp=0，无重力前馈 —— 会缓慢下沉）（16 个关节，Kd 将从 0 斜坡上升）
+[ros2_control_node-1] [INFO] [1797134340.077626170] [hold_controller]: 捕获的锁定目标：
+[ros2_control_node-1]     left_shoulder_pitch            target=+0.0219 rad  Kp=0.0 Kd=5.0
+[ros2_control_node-1]     left_shoulder_roll             target=-1.5452 rad  Kp=0.0 Kd=4.0
+[ros2_control_node-1]     left_shoulder_yaw              target=+0.0000 rad  Kp=0.0 Kd=4.0
+[ros2_control_node-1]     left_elbow_pitch               target=-0.0249 rad  Kp=0.0 Kd=4.0
+[ros2_control_node-1]     ...（共 16 个关节）
+[ros2_control_node-1] [INFO] [1797134340.077975460] [controller_manager]: Successfully switched controllers!
+[bridge_node-3] [INFO] [1797134340.088066058] [lite_bridge]: standby → HOLD：成功
+[ros2_control_node-1] [INFO] [1797134342.927639377] [lite_driver]: 运行期已失能电机（8 台）
+[ros2_control_node-1] [INFO] [1797134344.257469513] [lite_driver]: 运行期已失能电机（8 台）
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [bridge_node-3]: sending signal 'SIGINT' to process[bridge_node-3]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [ros2_control_node-1]: sending signal 'SIGINT' to process[ros2_control_node-1]
+[bridge_node-3] [INFO] [1797134344.481274745] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1797134344.482021350] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2_control_node-1] [INFO] [1797134344.483736030] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ros2_control_node-1] [INFO] [1797134344.483775897] [controller_manager]: Shutdown request received....
+[ros2_control_node-1] [INFO] [1797134344.483796338] [controller_manager]: Shutting down all controllers in the controller manager.
+[ros2_control_node-1] [INFO] [1797134344.483814699] [controller_manager]: Shutting down controller 'zero_torque_controller'
+[ros2_control_node-1] [INFO] [1797134344.483916519] [controller_manager]: Shutting down controller 'tracking_controller'
+[ros2_control_node-1] [INFO] [1797134344.483939738] [controller_manager]: Deactivating controller 'hold_controller'
+[ros2_control_node-1] [INFO] [1797134344.483976422] [controller_manager]: Shutting down controller 'hold_controller'
+[ros2_control_node-1] [INFO] [1797134344.483991269] [controller_manager]: Deactivating controller 'joint_state_broadcaster'
+[ros2_control_node-1] [INFO] [1797134344.484002207] [controller_manager]: Shutting down controller 'joint_state_broadcaster'
+[ros2_control_node-1] [INFO] [1797134344.484021574] [resource_manager]: 'deactivate' hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134344.484039694] [resource_manager]: Successful 'deactivate' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134344.484040886] [resource_manager]: 'shutdown' hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134344.484042177] [resource_manager]: Successful 'shutdown' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134344.484077784] [resource_manager]: 'deactivate' hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134344.484082387] [resource_manager]: Successful 'deactivate' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134344.484083347] [resource_manager]: 'shutdown' hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134344.484084417] [resource_manager]: Successful 'shutdown' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [INFO] [1797134344.484096036] [controller_manager]: Shutting down the controller manager.
+[ros2_control_node-1] [ERROR] [1797134344.486053243] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+[ros2_control_node-1] [ERROR] [1797134344.486077146] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+[ros2_control_node-1] [INFO] [1797134344.491395907] [controller_manager.pal_statistics]: Async messages lost 0
+[ros2_control_node-1] [INFO] [1797134344.491405415] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[ros2_control_node-1] [INFO] [1797134344.493958022] [controller_manager.pal_statistics]: Async messages lost 0
+[ros2_control_node-1] [INFO] [1797134344.493964054] [controller_manager.pal_statistics]: publish_async_failures_ 0
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 215409]
+[INFO] [bridge_node-3]: process has finished cleanly [pid 215410]
+[INFO] [ros2_control_node-1]: process has finished cleanly [pid 215408]

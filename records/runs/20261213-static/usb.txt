@@ -1,0 +1,20 @@
+Dec 13 09:39:03 local-host kernel: usb 1-1.2.3: USB disconnect, device number 10
+Dec 13 09:39:04 local-host kernel: usb 1-1.2.3: new high-speed USB device number 22 using xhci_hcd
+Dec 13 09:39:05 local-host kernel: usb 1-1.2.3: USB disconnect, device number 22
+Dec 13 09:39:05 local-host kernel: usb 1-1.2.3: new high-speed USB device number 23 using xhci_hcd
+Dec 13 09:40:12 local-host kernel: usb 1-1.2.3: USB disconnect, device number 23
+Dec 13 09:40:12 local-host kernel: usb 1-1.2.3: new high-speed USB device number 24 using xhci_hcd
+Dec 13 09:57:51 local-host kernel: usb 1-1.2.3: USB disconnect, device number 24
+Dec 13 09:57:52 local-host kernel: usb 1-1.2.3: new high-speed USB device number 25 using xhci_hcd
+Dec 13 10:01:29 local-host kernel: usb 1-1.2.3: USB disconnect, device number 25
+Dec 13 10:01:31 local-host kernel: usb 1-1.2.3: new high-speed USB device number 26 using xhci_hcd
+Dec 13 10:01:34 local-host kernel: usb 1-1.2.3: USB disconnect, device number 26
+Dec 13 10:01:35 local-host kernel: usb 1-1.2.3: new high-speed USB device number 27 using xhci_hcd
+Dec 13 10:01:36 local-host kernel: usb 1-1.2.3: USB disconnect, device number 27
+Dec 13 10:01:37 local-host kernel: usb 1-1.2.3: new high-speed USB device number 28 using xhci_hcd
+Dec 13 10:01:41 local-host kernel: usb 1-1.2.3: USB disconnect, device number 28
+Dec 13 10:01:41 local-host kernel: usb 1-1.2.3: new high-speed USB device number 29 using xhci_hcd
+Dec 13 10:01:50 local-host kernel: usb 1-1.2.3: USB disconnect, device number 29
+Dec 13 10:01:50 local-host kernel: usb 1-1.2.3: new high-speed USB device number 30 using xhci_hcd
+Dec 13 10:02:08 local-host kernel: usb 1-1.2.3: USB disconnect, device number 30
+Dec 13 10:02:09 local-host kernel: usb 1-1.2.3: new high-speed USB device number 31 using xhci_hcd

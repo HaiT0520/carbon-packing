@@ -1,0 +1,22 @@
+@page {size:A4; margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;font-family:"Noto Sans CJK SC",sans-serif;color:#142b38;background:#e8efee;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+section{position:relative;width:210mm;height:296.8mm;padding:14mm 16mm 16mm;background:white;margin:0 auto;break-after:page}
+section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:#34636d;letter-spacing:1.4px}
+header{padding-bottom:9px;border-bottom:2px solid #12394a}
+footer{position:absolute;bottom:10mm;left:16mm;right:16mm;border-top:1px solid #9eb4b4;padding-top:8px}
+h1{font-size:33px;line-height:1.25;margin:12px 0 14px;letter-spacing:-.6px}
+h2{font-size:17px;margin:22px 0 6px}
+p{font-size:14px;line-height:1.78;margin:7px 0 12px}
+.k{font-size:12px;letter-spacing:1px;color:#007968;font-weight:bold;margin-top:22px}
+.hero{background:#103445;color:white;padding:24px 25px;margin:18px 0}.hero h1{color:white;margin:6px 0 12px}.hero p{color:#deeef0;margin:0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}
+figure{margin:0}img{width:100%;height:218px;object-fit:cover;display:block}
+figcaption,.small{font-size:12px;color:#48616e;line-height:1.7;margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.65;margin:10px 0 18px}
+td,th{padding:10px 9px;vertical-align:top;text-align:left;border-bottom:1px solid #dde5e6}th{background:#eaf2f3;color:#215464}
+td:first-child,th:first-child{white-space:nowrap}
+.aside{background:#edf7f3;border-left:4px solid #00826c;padding:12px 15px;font-size:13.5px;line-height:1.8;margin:15px 0}
+.note{background:#fff4e8;border-color:#c17122}
+b{color:#006b61}

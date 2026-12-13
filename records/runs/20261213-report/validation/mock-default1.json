@@ -1,0 +1,34 @@
+{
+  "mock_only": true,
+  "enable": false,
+  "transport": "default",
+  "joints": {
+    "arrival": {
+      "samples": 1690,
+      "max_gap_ms": 13.571,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 1690,
+      "max_gap_ms": 13.442,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 1690,
+      "max_gap_ms": 13.474,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 1690,
+      "max_gap_ms": 13.537,
+      "backwards": 0
+    }
+  },
+  "gaps": [],
+  "states": [
+    "STANDBY"
+  ],
+  "last": "MIT TRACKING 待命保持（运动输入关闭）"
+}

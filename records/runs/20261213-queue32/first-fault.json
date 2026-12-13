@@ -1,0 +1,5 @@
+{
+  "host_ns": 1797135312981603940,
+  "state": "FAULT",
+  "detail": "待命中 /joint_states 不新鲜"
+}

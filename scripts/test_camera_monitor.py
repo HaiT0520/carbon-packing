@@ -58,7 +58,7 @@ class CameraTest(unittest.TestCase):
     def test_mapping(self):
         cfg = cm.json.loads((Path(__file__).resolve().parents[1] / "config/cameras.json").read_text())
         cameras = {c["id"]:c for c in cfg}
-        for key, title, port in [("hand_a", "右手 A", "1.2.2"), ("hand_b", "左手 B", "1.2.3")]:
+        for key, title, port in [("hand_a", "右手 A", "1.2.2"), ("hand_b", "左手 B", "1.2.1")]:
             self.assertEqual(cameras[key]["label"], title)
             self.assertIn(":"+port+":", cameras[key]["device"])
 

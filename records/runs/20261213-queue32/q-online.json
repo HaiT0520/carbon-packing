@@ -1,0 +1,39 @@
+{
+  "time": "2026-12-13T12:14:31.840497+08:00",
+  "can1": {
+    "ifindex": 29,
+    "txqlen": 10,
+    "state": "UP",
+    "errors": {
+      "restarts": 0,
+      "bus_error": 0,
+      "arbitration_lost": 0,
+      "error_warning": 0,
+      "error_passive": 0,
+      "bus_off": 0
+    },
+    "packets": 29148,
+    "drops": 0,
+    "requeues": 4,
+    "qlen": 0,
+    "backlog": 0
+  },
+  "can2": {
+    "ifindex": 30,
+    "txqlen": 32,
+    "state": "UP",
+    "errors": {
+      "restarts": 0,
+      "bus_error": 0,
+      "arbitration_lost": 0,
+      "error_warning": 0,
+      "error_passive": 0,
+      "bus_off": 0
+    },
+    "packets": 29148,
+    "drops": 13,
+    "requeues": 4,
+    "qlen": 0,
+    "backlog": 0
+  }
+}

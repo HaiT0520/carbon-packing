@@ -1,0 +1,25 @@
+硬件日志节选，方括号内为 Unix 时间戳，单位秒。
+[ros2_control_node-1] [WARN] [1797134321.754641790] [controller_manager]: Could not enable FIFO RT scheduling policy: with error number <1>(Operation not permitted). See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[ros2_control_node-1] [INFO] [1797134321.929884735] [lite_driver]: SocketCanBus opened on 'can1' (fd=59, ifindex=29)
+[ros2_control_node-1] [INFO] [1797134321.935538543] [resource_manager]: Successful 'activate' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134321.939634290] [lite_driver]: SocketCanBus opened on 'can2' (fd=62, ifindex=30)
+[ros2_control_node-1] [INFO] [1797134321.944870051] [resource_manager]: Successful 'activate' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [WARN] [1797134321.954625660] [lite_driver]: CAN write() returned -1 (errno=No buffer space available) for id=0x017FFF0E
+[ros2_control_node-1] [INFO] [1797134342.927639377] [lite_driver]: 运行期已失能电机（8 台）
+[ros2_control_node-1] [INFO] [1797134344.257469513] [lite_driver]: 运行期已失能电机（8 台）
+[ros2_control_node-1] [INFO] [1797134344.484042177] [resource_manager]: Successful 'shutdown' of hardware 'LiteRightArm'
+[ros2_control_node-1] [INFO] [1797134344.484084417] [resource_manager]: Successful 'shutdown' of hardware 'LiteLeftArm'
+[ros2_control_node-1] [ERROR] [1797134344.486053243] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+[ros2_control_node-1] [ERROR] [1797134344.486077146] [controller_manager.pal_statistics]: Exception in publisher thread: context cannot be slept with because it's invalid!. Aborting!
+
+流程记录节选，时间为北京时间。
+2026-12-13T11:58:26+08:00
+2026-12-13T11:58:27.777518 离线依赖、配置、映射、预览与上次静态碰撞检查通过。没有启动。
+2026-12-13T11:58:38.607416 16 轴硬件启动中
+2026-12-13T11:58:50.218472 开始原厂失能，请保持支撑
+2026-12-13T11:58:50.218677 整机收工中
+2026-12-13T11:59:07.751715 驱动已报告失能
+ValueError: JointState expired
+can2 已关闭
+can1 已关闭
+2026-12-13T11:59:09+08:00

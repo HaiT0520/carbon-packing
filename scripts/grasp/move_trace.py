@@ -28,6 +28,10 @@ def record(msg):
              authorized=msg.bridge_authorized, names=names,
              saturated=list(msg.ik_saturated_joints), dynamics=msg.dynamics_model)
     row.update({key:int(getattr(msg,key)) for key in COUNTERS})
+    for key in ('ik_status','ik_status_name','ik_action'):
+        row[key]=list(getattr(msg,key,()))
+    for key in ('ik_residual_pos','ik_residual_rot'):
+        row[key]=[float(x) if math.isfinite(x) else None for x in getattr(msg,key,())]
     for key in VECTORS:
         row[key]=[float(x) if math.isfinite(x) else None for x in getattr(msg,key)]
     row['complete']=(len(set(names))==len(names)==16 and

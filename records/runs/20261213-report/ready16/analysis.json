@@ -1,0 +1,113 @@
+{
+  "joints": {
+    "arrival": {
+      "samples": 1638,
+      "max_gap_ms": 342.252,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 1638,
+      "max_gap_ms": 340.019,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 1638,
+      "max_gap_ms": 339.976,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 1638,
+      "max_gap_ms": 342.202,
+      "backwards": 0
+    }
+  },
+  "reception_stalls": [
+    {
+      "host_ns": 1797134330260148145,
+      "gap_ms": 342.252,
+      "samples": [
+        {
+          "age_ms": 332.798,
+          "stamp_delta_ms": 9.978,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.058,
+            "dds_to_reader_ms": 332.371,
+            "reader_to_callback_ms": 0.37
+          }
+        },
+        {
+          "age_ms": 0.33,
+          "stamp_delta_ms": 340.019,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.014,
+            "dds_to_reader_ms": 0.085,
+            "reader_to_callback_ms": 0.23
+          }
+        }
+      ]
+    }
+  ],
+  "publishers": {
+    "snapshots": 117,
+    "errors": 0,
+    "peak_discovered": 1
+  },
+  "audit": {
+    "execution_allowed": false,
+    "driver_faults": [],
+    "motor_fault_seen": false,
+    "bridge_fault": false,
+    "move_log_present": false,
+    "mcp_log_present": false,
+    "disable_receipts_8": 2,
+    "hardware_shutdown_both": true,
+    "both_buses_quiet": true,
+    "shutdown_evidence_complete": true,
+    "passive": {},
+    "all_16_sampled": false,
+    "actual_can_quiet": [
+      {
+        "can0": [
+          28,
+          0,
+          0
+        ],
+        "can1": [
+          29,
+          18146,
+          18144
+        ],
+        "can2": [
+          30,
+          18146,
+          18135
+        ]
+      },
+      {
+        "can0": [
+          28,
+          0,
+          0
+        ],
+        "can1": [
+          29,
+          18146,
+          18144
+        ],
+        "can2": [
+          30,
+          18146,
+          18135
+        ]
+      }
+    ]
+  },
+  "move_started": false,
+  "trajectory_sent": false,
+  "gripper_target_sent": false,
+  "execution_allowed": false
+}

@@ -1,0 +1,15 @@
+{
+  "source": "~/.local/share/prime-lite-console/logs/20261213-115838-533045-vendor",
+  "execution_allowed": false,
+  "driver_faults": [],
+  "motor_fault_seen": false,
+  "bridge_fault": false,
+  "move_log_present": false,
+  "mcp_log_present": false,
+  "disable_receipts_8": 2,
+  "hardware_shutdown_both": true,
+  "both_buses_quiet": true,
+  "shutdown_evidence_complete": true,
+  "passive": {},
+  "all_16_sampled": false
+}

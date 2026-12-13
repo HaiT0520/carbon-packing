@@ -4,7 +4,7 @@ Carbon Large Model 队的物理智能黑客松项目。面向快递驿站同一�
 
 当前优先实现：**选箱 → 装箱规划 → 添加缓冲件 → 阶段性测试 → 调整与复测**。自动合盖、胶带封箱作为后续扩展。
 
-仓库：[HaiT0520/carbon-packing](https://github.com/HaiT0520/carbon-packing)（当前私有，默认分支 `main`）。
+仓库：[HaiT0520/carbon-packing](https://github.com/HaiT0520/carbon-packing)（默认分支 `main`）。
 
 ## 我们要解决什么
 
@@ -16,7 +16,17 @@ Carbon Large Model 队的物理智能黑客松项目。面向快递驿站同一�
 
 ## 当前进展
 
-截至 2026 年 12 月 12 日晚，Prime Lite 在摆放多种物品的桌面上识别出黄椒，左爪接近目标，腕部画面显示黄椒进入两指之间。三维复核仍有前后和高度偏差，机器人空载撤回，尚未完成夹取、提升或装箱。
+### 12 月 13 日上午
+
+- [画屏工作室](docs/画屏工作室.md) 支持触摸互动、角色编辑、装箱阶段反馈和隔离事件排练。[面屏预览](records/runs/20261213-studio/panel.png) · [界面测试记录](records/runs/20261213-studio/view.txt)
+- [静态验板](records/Prime-Lite-实机静态验板-20261213.md) 后完成头部复核和新左腕内参拟合。三次双臂启动测试均在完成原位保持前中止，已核验两侧失能。最后一次调整发送队列后未新增丢帧，仍出现关节反馈过期。手眼标定和带物抓取尚未完成。
+- 五页实测报告可直接阅读 [PDF](records/runs/20261213-report/Carbon-Packing-20261213.pdf)，或下载 [HTML](records/runs/20261213-report/Carbon-Packing-20261213.html) 后离线打开。[演示讲稿与复核方法](records/runs/20261213-report/README.md)
+
+![画屏工作室控制台](records/runs/20261213-studio/studio.png)
+
+### 12 月 12 日晚
+
+Prime Lite 在摆放多种物品的桌面上识别出黄椒，左爪接近目标，腕部画面显示黄椒进入两指之间。三维复核仍有前后和高度偏差，机器人空载撤回，尚未完成夹取、提升或装箱。
 
 | 头部相机 · 桌面目标 | 左腕相机 · 夹爪初定位 | Carbon Face · 待机 |
 | --- | --- | --- |
@@ -52,4 +62,4 @@ python scripts/check_repository.py
 
 ## 资料与许可
 
-当前仓库按队内资料整理用途设为私有。赛事分发的 PDF、CAD、教程截图与 PhysBrain 上游文件保留各自来源和权利归属，不因入库而获得新的开源许可。项目原创代码的公开许可待团队确认，公开参赛版本之前按 [维护约定](docs/maintenance.md) 整理。原始聊天、接入卡、凭据、模型权重、视频和无关工具目录留在本地。
+赛事分发的 PDF、CAD、教程截图与 PhysBrain 上游文件保留各自来源和权利归属，不因入库而获得新的开源许可。项目原创代码的公开许可待团队确认。详见[维护约定](docs/maintenance.md)。原始聊天、接入卡、凭据、模型权重、视频和无关工具目录留在本地。

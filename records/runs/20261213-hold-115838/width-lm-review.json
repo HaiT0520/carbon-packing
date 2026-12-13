@@ -1,0 +1,220 @@
+{
+  "execution_allowed": false,
+  "applied": false,
+  "source": "apparent width from grid projection of left 01-06 only",
+  "nominal_ratio": 0.75,
+  "apparent_ratio": 0.7281004760909406,
+  "inferred_mm": 21.880903321234957,
+  "views": {
+    "../dsh_calib_3/resume/left_01.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.9880219760909891,
+        "z_mm": 231.4077103625238,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.44204037808472946,
+        "z_mm": 231.2404254503724,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_02.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.0376789051068274,
+        "z_mm": 166.13554163682304,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.538306938800802,
+        "z_mm": 166.07937904815856,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_03.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.7773748827816367,
+        "z_mm": 137.7440140714919,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.6688432115435635,
+        "z_mm": 137.46791457488166,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_04.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.8810314269488488,
+        "z_mm": 83.82372260991002,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.7237805739232285,
+        "z_mm": 83.70543348869553,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_05.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.9956949462547603,
+        "z_mm": 233.07972036158492,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.5720167803574447,
+        "z_mm": 232.94970698265954,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_06.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.2704603696735155,
+        "z_mm": 232.99294832528304,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.7807514631665822,
+        "z_mm": 232.8177584704924,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_07.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.0200721005516111,
+        "z_mm": 231.8808442268872,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.4943996640444713,
+        "z_mm": 231.7225653002256,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_08.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.9678665897922136,
+        "z_mm": 190.46991382393637,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.5342866306060942,
+        "z_mm": 190.35913431628973,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_1/views/pose1/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.8021405373710452,
+        "z_mm": 831.4612750699773,
+        "delta_depth_mm": -2.0387645187721546
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.4159764311534987,
+        "z_mm": 830.9742284789538,
+        "delta_depth_mm": -2.5258111097956544
+      }
+    ],
+    "../dsh_calib_1/views/pose2/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.6702410064131346,
+        "z_mm": 823.7958299491311,
+        "delta_depth_mm": -5.704209449630525
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.3930886182447411,
+        "z_mm": 823.3080059792517,
+        "delta_depth_mm": -6.192033419509926
+      }
+    ],
+    "../dsh_calib_1/views/pose3/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.709108514037586,
+        "z_mm": 798.6859237680044,
+        "delta_depth_mm": 0.18588584164979238
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.3913560297794517,
+        "z_mm": 798.2300678474686,
+        "delta_depth_mm": -0.26997007888599
+      }
+    ],
+    "../dsh_calib_1/views/pose4/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.6165948433837624,
+        "z_mm": 776.4658620510825,
+        "delta_depth_mm": 1.4658252409074066
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.21555666832117354,
+        "z_mm": 776.0197443308444,
+        "delta_depth_mm": 1.0197075206693853
+      }
+    ],
+    "../dsh_calib_1/views/pose5/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.5755539767120865,
+        "z_mm": 781.8266818430914,
+        "delta_depth_mm": -4.173355489550659
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.2546696916761435,
+        "z_mm": 781.3755253975983,
+        "delta_depth_mm": -4.624511935043756
+      }
+    ],
+    "../dsh_calib_1/views/pose6/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.7445206060002914,
+        "z_mm": 778.7898129947574,
+        "delta_depth_mm": 1.2897760658398738
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.3272456012174949,
+        "z_mm": 778.3319653631738,
+        "delta_depth_mm": 0.8319284342562696
+      }
+    ],
+    "head-clear/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.8361657870618263,
+        "z_mm": 855.9758076453425,
+        "delta_depth_mm": 0.9757670354074435
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.4583393485095549,
+        "z_mm": 855.6687551789947,
+        "delta_depth_mm": 0.6687145690597163
+      }
+    ]
+  }
+}

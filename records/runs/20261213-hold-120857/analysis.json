@@ -1,0 +1,86 @@
+{
+  "joints": {
+    "arrival": {
+      "samples": 793,
+      "max_gap_ms": 14.335,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 793,
+      "max_gap_ms": 13.484,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 793,
+      "max_gap_ms": 14.465,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 793,
+      "max_gap_ms": 14.465,
+      "backwards": 0
+    }
+  },
+  "reception_stalls": [],
+  "publishers": {
+    "snapshots": 71,
+    "errors": 0,
+    "peak_discovered": 1
+  },
+  "audit": {
+    "execution_allowed": false,
+    "driver_faults": [],
+    "motor_fault_seen": false,
+    "bridge_fault": false,
+    "move_log_present": false,
+    "mcp_log_present": false,
+    "disable_receipts_8": 2,
+    "hardware_shutdown_both": true,
+    "both_buses_quiet": true,
+    "shutdown_evidence_complete": true,
+    "passive": {},
+    "all_16_sampled": false,
+    "actual_can_quiet": [
+      {
+        "can0": [
+          28,
+          0,
+          0
+        ],
+        "can1": [
+          29,
+          29148,
+          29146
+        ],
+        "can2": [
+          30,
+          29148,
+          29134
+        ]
+      },
+      {
+        "can0": [
+          28,
+          0,
+          0
+        ],
+        "can1": [
+          29,
+          29148,
+          29146
+        ],
+        "can2": [
+          30,
+          29148,
+          29134
+        ]
+      }
+    ]
+  },
+  "move_started": false,
+  "trajectory_sent": false,
+  "gripper_target_sent": false,
+  "execution_allowed": false
+}

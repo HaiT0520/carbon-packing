@@ -1,0 +1,220 @@
+{
+  "execution_allowed": false,
+  "applied": false,
+  "source": "apparent width from grid projection of left 01-06 only",
+  "nominal_ratio": 0.75,
+  "apparent_ratio": 0.7281004760909406,
+  "inferred_mm": 21.880903321234957,
+  "views": {
+    "../dsh_calib_3/resume/left_01.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.9947139666432485,
+        "z_mm": 231.5541549564256,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.44529337786954015,
+        "z_mm": 231.29373154120398,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_02.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.0876514309430632,
+        "z_mm": 166.5057369774407,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.5588811327655363,
+        "z_mm": 166.21492105705582,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_03.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.9876873825150898,
+        "z_mm": 137.60345972123704,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 2.1854392280491446,
+        "z_mm": 138.3859004701368,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_04.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.9819192501574436,
+        "z_mm": 83.50335662574898,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.897083271149303,
+        "z_mm": 83.44264229456827,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_05.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.0111907198785972,
+        "z_mm": 233.23669621632573,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.5945578212259124,
+        "z_mm": 233.09381563005127,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_06.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.2830472728571403,
+        "z_mm": 233.18505122739396,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.7936572768327672,
+        "z_mm": 232.94792600611834,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_07.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.036750216755542,
+        "z_mm": 232.1232190614137,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.5167562772222241,
+        "z_mm": 231.89048085121487,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_3/resume/left_08.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 1.0343987450881877,
+        "z_mm": 190.69630192149177,
+        "delta_depth_mm": null
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.6049570977975196,
+        "z_mm": 190.5259861890675,
+        "delta_depth_mm": null
+      }
+    ],
+    "../dsh_calib_1/views/pose1/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.8030127421017433,
+        "z_mm": 831.7037572609146,
+        "delta_depth_mm": -1.7962823278348878
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.41780275576274717,
+        "z_mm": 831.2498234591937,
+        "delta_depth_mm": -2.2502161295557244
+      }
+    ],
+    "../dsh_calib_1/views/pose2/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.6702742627866828,
+        "z_mm": 823.8199171499115,
+        "delta_depth_mm": -5.680122248850125
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.39312772563372805,
+        "z_mm": 823.3389101434136,
+        "delta_depth_mm": -6.161129255347987
+      }
+    ],
+    "../dsh_calib_1/views/pose3/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.7097974657642424,
+        "z_mm": 798.8391166966263,
+        "delta_depth_mm": 0.33907877027172617
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.3925776072579949,
+        "z_mm": 798.4065934632945,
+        "delta_depth_mm": -0.09344446306010923
+      }
+    ],
+    "../dsh_calib_1/views/pose4/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.6167285785809027,
+        "z_mm": 776.5243137542626,
+        "delta_depth_mm": 1.5242769440875463
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.21586256042579663,
+        "z_mm": 776.0831021917737,
+        "delta_depth_mm": 1.083065381598658
+      }
+    ],
+    "../dsh_calib_1/views/pose5/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.5756019013206164,
+        "z_mm": 781.8626706936485,
+        "delta_depth_mm": -4.137366638993512
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.2547737568315275,
+        "z_mm": 781.4237027313993,
+        "delta_depth_mm": -4.576334601242706
+      }
+    ],
+    "../dsh_calib_1/views/pose6/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.7446409401887125,
+        "z_mm": 778.709607820404,
+        "delta_depth_mm": 1.2095708914864645
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.32756560123786405,
+        "z_mm": 778.2623326399216,
+        "delta_depth_mm": 0.7622957110040716
+      }
+    ],
+    "head-clear/observations.json": [
+      {
+        "ratio": 0.75,
+        "raw_RMS_px": 0.8362311103432268,
+        "z_mm": 855.9443228605782,
+        "delta_depth_mm": 0.9442822506431412
+      },
+      {
+        "ratio": 0.7281004760909406,
+        "raw_RMS_px": 0.45841559150836664,
+        "z_mm": 855.6779633224603,
+        "delta_depth_mm": 0.6779227125252874
+      }
+    ]
+  }
+}

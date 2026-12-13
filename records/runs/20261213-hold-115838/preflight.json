@@ -1,0 +1,1 @@
+{"ok": true, "items": [{"iface": "can2", "exists": true, "up": true, "state": "ERROR-ACTIVE", "bitrate": "1000000", "ok": true, "brought_up_by": null}, {"iface": "can1", "exists": true, "up": true, "state": "ERROR-ACTIVE", "bitrate": "1000000", "ok": true, "brought_up_by": null}], "bitrate": "1000000", "ifaces": ["can2", "can1"]}

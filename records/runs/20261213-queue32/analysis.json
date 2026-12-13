@@ -1,0 +1,491 @@
+{
+  "audit": {
+    "execution_allowed": false,
+    "driver_faults": [],
+    "motor_fault_seen": false,
+    "bridge_fault": false,
+    "move_log_present": true,
+    "mcp_log_present": false,
+    "disable_receipts_8": 2,
+    "hardware_shutdown_both": true,
+    "both_buses_quiet": true,
+    "shutdown_evidence_complete": true,
+    "passive": {},
+    "all_16_sampled": false
+  },
+  "move_started": true,
+  "trajectory_sent": false,
+  "gripper_target_sent": false,
+  "execution_allowed": false,
+  "joints": {
+    "arrival": {
+      "samples": 2569,
+      "max_gap_ms": 341.184,
+      "backwards": 0
+    },
+    "source": {
+      "samples": 2569,
+      "max_gap_ms": 340.575,
+      "backwards": 0
+    },
+    "inconsistent_arrays": 0,
+    "zero_stamps": 0,
+    "dds_send_ns": {
+      "samples": 2569,
+      "max_gap_ms": 340.507,
+      "backwards": 0
+    },
+    "dds_receive_ns": {
+      "samples": 2569,
+      "max_gap_ms": 341.222,
+      "backwards": 0
+    }
+  },
+  "reception_stalls": [
+    {
+      "host_ns": 1797135298721313710,
+      "gap_ms": 327.398,
+      "samples": [
+        {
+          "age_ms": 48.144,
+          "stamp_delta_ms": 279.944,
+          "sequence_delta": 28,
+          "delivery": {
+            "header_to_dds_ms": 0.024,
+            "dds_to_reader_ms": 47.634,
+            "reader_to_callback_ms": 0.487
+          }
+        },
+        {
+          "age_ms": 38.4,
+          "stamp_delta_ms": 10.061,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.028,
+            "dds_to_reader_ms": 37.57,
+            "reader_to_callback_ms": 0.801
+          }
+        }
+      ]
+    },
+    {
+      "host_ns": 1797135310730195786,
+      "gap_ms": 336.312,
+      "samples": [
+        {
+          "age_ms": 47.121,
+          "stamp_delta_ms": 289.987,
+          "sequence_delta": 29,
+          "delivery": {
+            "header_to_dds_ms": 0.009,
+            "dds_to_reader_ms": 43.103,
+            "reader_to_callback_ms": 4.009
+          }
+        },
+        {
+          "age_ms": 37.303,
+          "stamp_delta_ms": 10.01,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.009,
+            "dds_to_reader_ms": 33.095,
+            "reader_to_callback_ms": 4.199
+          }
+        }
+      ]
+    },
+    {
+      "host_ns": 1797135311345524807,
+      "gap_ms": 341.184,
+      "samples": [
+        {
+          "age_ms": 332.395,
+          "stamp_delta_ms": 9.309,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.18,
+            "dds_to_reader_ms": 331.961,
+            "reader_to_callback_ms": 0.254
+          }
+        },
+        {
+          "age_ms": 5.19,
+          "stamp_delta_ms": 340.575,
+          "sequence_delta": 1,
+          "delivery": {
+            "header_to_dds_ms": 0.113,
+            "dds_to_reader_ms": 4.689,
+            "reader_to_callback_ms": 0.388
+          }
+        }
+      ]
+    }
+  ],
+  "publishers": {
+    "snapshots": 165,
+    "errors": 0,
+    "peak_discovered": 1
+  },
+  "queue": {
+    "q-before-move": {
+      "time": "2026-12-13T12:15:08.034365+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 51126,
+        "drops": 0,
+        "requeues": 5,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 51126,
+        "drops": 13,
+        "requeues": 5,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-before": {
+      "time": "2026-12-13T12:14:31.499607+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29148,
+        "drops": 0,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 10,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29148,
+        "drops": 13,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-closed": {
+      "time": "2026-12-13T12:15:22.672887+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 59038,
+        "drops": 0,
+        "requeues": 6,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 59038,
+        "drops": 13,
+        "requeues": 6,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-configured": {
+      "time": "2026-12-13T12:14:31.541189+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29148,
+        "drops": 0,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29148,
+        "drops": 13,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-online": {
+      "time": "2026-12-13T12:14:31.840497+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29148,
+        "drops": 0,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29148,
+        "drops": 13,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-prestart": {
+      "time": "2026-12-13T12:14:39.646605+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29188,
+        "drops": 0,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29188,
+        "drops": 13,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-rollback": {
+      "time": "2026-12-13T12:15:22.718599+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 59038,
+        "drops": 0,
+        "requeues": 6,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 10,
+        "state": "DOWN",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 59038,
+        "drops": 13,
+        "requeues": 6,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-stopped": {
+      "time": "2026-12-13T12:15:22.490542+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 59038,
+        "drops": 0,
+        "requeues": 6,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 59038,
+        "drops": 13,
+        "requeues": 6,
+        "qlen": 0,
+        "backlog": 0
+      }
+    },
+    "q-verified": {
+      "time": "2026-12-13T12:14:38.696508+08:00",
+      "can1": {
+        "ifindex": 29,
+        "txqlen": 10,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29188,
+        "drops": 0,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      },
+      "can2": {
+        "ifindex": 30,
+        "txqlen": 32,
+        "state": "UP",
+        "errors": {
+          "restarts": 0,
+          "bus_error": 0,
+          "arbitration_lost": 0,
+          "error_warning": 0,
+          "error_passive": 0,
+          "bus_off": 0
+        },
+        "packets": 29188,
+        "drops": 13,
+        "requeues": 4,
+        "qlen": 0,
+        "backlog": 0
+      }
+    }
+  },
+  "states": [
+    "LOADING",
+    "ARMING",
+    "SWITCHING",
+    "STANDBY",
+    "FAULT"
+  ],
+  "feedback_samples": 0,
+  "can_warnings": []
+}

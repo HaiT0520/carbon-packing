@@ -1,0 +1,30 @@
+== 环境
+  - 工作空间   : ~/Projects/lite_hackthon_repo
+  - ROS_DOMAIN : 18
+  - 运行中的 lite 进程: 6 个
+
+== 1/5 停止运动
+  - 没有运行中的示例
+  ! /lite_move_controller/disable 不可用（Move 没起或已停）—— 跳过
+      waiting for service to become available...
+      failed to check service availability: rcl node's context is invalid, at ./src/rcl/node.c:404
+
+== 2/5 桥降安全档（解除源锁定 + 降级到本组最安全的一档）
+  ✓ 已降到安全档
+    已降到安全档 HOLD
+  - 等待 1s，让安全档帧下发到电机…
+
+== 3/5 电机失能
+  ✓ LiteLeftArm 已失能
+  ✓ LiteRightArm 已失能
+  ! 电机已失能：手臂会立刻失去支撑下沉，请确认已有人扶住或有支撑。
+
+== 4/5 优雅关闭（先 Move，后底层）
+  - SIGINT lite_bringup: 215328
+
+== 5/5 结果
+  ✓ 所有 lite 进程已退出
+  ✓ can0 总线已静默（TX 停在 0）
+  ✓ can1 总线已静默（TX 停在 18146）
+
+电机已失能、总线下发已停。可以断电收工。
